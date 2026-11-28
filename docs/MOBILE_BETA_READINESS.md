@@ -1532,3 +1532,16 @@ or profile deletion were performed. Private evidence: work/owner_iphone/renewal_
 The installed app's signing expiration remains an unresolved availability risk.
 Do not describe this artifact as renewed or request connection to install it as
 a renewal. Connecticut physical acceptance and all broader beta gates stay open.
+
+## November28 — signing renewal prepared after expiration
+
+After the old profile expired, a provisioning-enabled sequential release build
+succeeded with a new embedded expiration of December5 at21:17:50UTC. Deep/strict
+signature verification passed, and the bundled Connecticut artifact byte-matches
+the reviewed release. This supersedes the unsuccessful pre-expiration renewal
+attempt. Private evidence: work/owner_iphone/renewal_20261128.
+
+The owner iPhone is disconnected; the renewed build is ready but not installed.
+The currently installed profile expired November28 at21:08:17UTC. Request a
+connection only for this prepared in-place renewal; no repeated trust or sign-in
+is requested. Physical acceptance and all broader beta gates remain open.
