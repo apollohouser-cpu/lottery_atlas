@@ -1519,3 +1519,16 @@ intervention is actual physical checklist observations or an available authorize
 physical UI control path. The existing checklist in CONNECTICUT_ACCEPTANCE.md
 remains authoritative; do not repeat installation, trust, Delaware checks or
 activate a successor. All four broader beta gates remain open.
+
+## November28 — signing expiration and renewal attempt
+
+A sequential release build with provisioning updates and the existing development
+team succeeded and passed deep/strict signature verification. Its embedded profile
+still expires November28 at21:08:17UTC (16:08:17EST): renewal was not obtained.
+The first attempt lacked an explicit team; the existing signed profile supplied
+the team for the successful attempt. No fees, trust/sign-in requests, installation
+or profile deletion were performed. Private evidence: work/owner_iphone/renewal_20261128.
+
+The installed app's signing expiration remains an unresolved availability risk.
+Do not describe this artifact as renewed or request connection to install it as
+a renewal. Connecticut physical acceptance and all broader beta gates stay open.
