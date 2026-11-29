@@ -1545,3 +1545,19 @@ The owner iPhone is disconnected; the renewed build is ready but not installed.
 The currently installed profile expired November28 at21:08:17UTC. Request a
 connection only for this prepared in-place renewal; no repeated trust or sign-in
 is requested. Physical acceptance and all broader beta gates remain open.
+
+## November29 — renewed build installed; iOS launch rejected
+
+The prepared renewal was installed in place successfully on the connected owner
+iPhone. Its profile expires December5 at21:17:50UTC. Deep/strict local signature
+verification passed; application/team entitlements match the embedded profile,
+and the device is included in that profile.
+
+CLI launch failed with an iOS Security rejection listing invalid signature,
+inadequate entitlements or an untrusted profile as possible causes. The specific
+cause is not established; local verification does not prove device launch. No
+repeat trust/sign-in procedure was requested or performed. A direct owner launch
+observation and the exact on-screen error, if any, are needed to distinguish the
+cause. Private installation, launch and status evidence is retained under
+work/owner_iphone/renewal_20261128. Connecticut physical acceptance and all broader
+beta gates remain open; the missed deadline is unchanged.
