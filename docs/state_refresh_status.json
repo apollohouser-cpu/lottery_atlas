@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-01T02:24:52.149285+00:00",
+  "attemptedAt": "2026-12-02T02:54:24.098491+00:00",
   "note": "Refresh attempts are not source dates or proof of complete statewide coverage.",
   "states": [
     {
@@ -37,8 +37,8 @@
     },
     {
       "state": "Indiana",
-      "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/indiana_scratch_catalog.generated.json"
       ]
@@ -63,8 +63,8 @@
     },
     {
       "state": "South Dakota",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "retained_after_failure",
+      "message": "Importer failed validation or could not retrieve its source.",
       "files": [
         "data/south_dakota_scratch_catalog.generated.json",
         "data/south_dakota_draw_collection.generated.json"
@@ -153,8 +153,8 @@
     },
     {
       "state": "Michigan",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "retained_after_failure",
+      "message": "Importer failed validation or could not retrieve its source.",
       "files": [
         "data/michigan_scratch_catalog.generated.json"
       ]
@@ -187,8 +187,8 @@
     },
     {
       "state": "North Carolina",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "retained_after_failure",
+      "message": "Importer failed validation or could not retrieve its source.",
       "files": [
         "data/north_carolina_current_winner_activity.generated.json",
         "data/north_carolina_scratch_catalog.generated.json",
@@ -238,8 +238,8 @@
     },
     {
       "state": "Ohio",
-      "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/ohio_scratch_catalog.generated.json",
         "data/ohio_retailer_directory.generated.json",
