@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-02T02:54:24.098491+00:00",
+  "attemptedAt": "2026-12-03T07:43:30.603432+00:00",
   "note": "Refresh attempts are not source dates or proof of complete statewide coverage.",
   "states": [
     {
@@ -63,8 +63,8 @@
     },
     {
       "state": "South Dakota",
-      "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/south_dakota_scratch_catalog.generated.json",
         "data/south_dakota_draw_collection.generated.json"
@@ -137,8 +137,8 @@
     },
     {
       "state": "Delaware",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "unchanged",
+      "message": "No file changes; this does not establish a new source date.",
       "files": [
         "data/delaware_scratch_catalog.generated.json"
       ]
@@ -249,8 +249,8 @@
     },
     {
       "state": "Colorado",
-      "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/colorado_scratch_catalog.generated.json",
         "data/colorado_retailer_directory.generated.json",
@@ -282,8 +282,8 @@
     },
     {
       "state": "Missouri",
-      "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/state_winning_ticket_totals.json",
         "data/missouri_scratch_catalog.generated.json",

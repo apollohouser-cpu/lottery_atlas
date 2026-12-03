@@ -1,7 +1,7 @@
 {
   "source": "Texas Lottery official draw-specific Where Sold tables",
-  "updatedAt": "2026-12-02T02:53:55.575Z",
-  "sourceLastUpdated": "2026-12-01T12:00:00.000Z",
+  "updatedAt": "2026-12-03T07:43:09.460Z",
+  "sourceLastUpdated": "2026-12-02T12:00:00.000Z",
   "coverage": "2026 draw pages inspected through the latest source date. Only published Where Sold rows with one exact verified address join are mapped. Other prize tiers and unmatched locations are not mapped; no complete statewide retailer winner count is implied. Dates are draw dates, not claim dates. Prizes are source-listed amounts, not verified cash payouts.",
   "activities": [
     {
@@ -3117,6 +3117,78 @@
       "prizeAmount": 25000,
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158401867.html",
       "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-11-28"
+    },
+    {
+      "id": "tx-draw-c31a4a85c7f75454fd46fc9b",
+      "latitude": 33.102987071845,
+      "longitude": -96.892616778665,
+      "city": "THE COLONY",
+      "county": "Denton",
+      "state": "TX",
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "retailerName": "QUICK MART 1",
+      "retailerAddress": "7420 MAIN STREET, THE COLONY, TX 75056",
+      "coordinateSource": "U.S. Census Geocoder exact address match",
+      "drawDate": "2026-12-01T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 25000,
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402759.html",
+      "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-01"
+    },
+    {
+      "id": "tx-draw-f3e2ebb2638887f812d8a953",
+      "latitude": 33.102987071845,
+      "longitude": -96.892616778665,
+      "city": "THE COLONY",
+      "county": "Denton",
+      "state": "TX",
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "retailerName": "QUICK MART 1",
+      "retailerAddress": "7420 MAIN STREET, THE COLONY, TX 75056",
+      "coordinateSource": "U.S. Census Geocoder exact address match",
+      "drawDate": "2026-12-01T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 25000,
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402759.html",
+      "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-01"
+    },
+    {
+      "id": "tx-draw-5ff965914cabbc640730d247",
+      "latitude": 32.815203529565,
+      "longitude": -97.264447986546,
+      "city": "HALTOM CITY",
+      "county": "Tarrant",
+      "state": "TX",
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "retailerName": "MR CONVENIENCE",
+      "retailerAddress": "3624 DENTON HWY, HALTOM CITY, TX 76117",
+      "coordinateSource": "U.S. Census Geocoder exact address match",
+      "drawDate": "2026-12-02T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 25000,
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402760.html",
+      "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-02"
+    },
+    {
+      "id": "tx-draw-cd4528f3380ba581287ef64a",
+      "latitude": 29.689282374312,
+      "longitude": -98.126425406954,
+      "city": "NEW BRAUNFELS",
+      "county": "Comal",
+      "state": "TX",
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "retailerName": "HEB FOOD STORE #775",
+      "retailerAddress": "651 S. WALNUT, NEW BRAUNFELS, TX 78130",
+      "coordinateSource": "ArcGIS World Geocoder verified point address",
+      "drawDate": "2026-12-02T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 25000,
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402760.html",
+      "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-02"
     }
   ],
   "excluded": [
@@ -4450,6 +4522,14 @@
       "mappedRows": 0
     },
     {
+      "game": "powerball",
+      "gameName": "Powerball",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/Winning_Numbers/details.html_1158402760.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
       "game": "mega-millions",
       "gameName": "Mega Millions",
       "date": "2026-01-02",
@@ -5206,6 +5286,14 @@
       "gameName": "Mega Millions",
       "date": "2026-11-27",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/Winning_Numbers/details.html_1158401866.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "mega-millions",
+      "gameName": "Mega Millions",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/Winning_Numbers/details.html_1158402759.html",
       "sourceRows": 0,
       "mappedRows": 0
     },
@@ -6350,6 +6438,14 @@
       "gameName": "Lotto Texas",
       "date": "2026-11-30",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Lotto_Texas/Winning_Numbers/details.html_1158401890.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "Lotto Texas",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Lotto_Texas/Winning_Numbers/details.html_1158402760.html",
       "sourceRows": 0,
       "mappedRows": 0
     },
@@ -9408,6 +9504,22 @@
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158401890.html",
       "sourceRows": 0,
       "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "date": "2026-12-01",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402759.html",
+      "sourceRows": 2,
+      "mappedRows": 2
+    },
+    {
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402760.html",
+      "sourceRows": 2,
+      "mappedRows": 2
     },
     {
       "game": "state-draw",
@@ -18573,6 +18685,14 @@
       "game": "state-draw",
       "gameName": "All or Nothing",
       "date": "2026-12-01",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_610777711.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-01",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_747740925.html",
       "sourceRows": 0,
       "mappedRows": 0
@@ -18582,6 +18702,38 @@
       "gameName": "All or Nothing",
       "date": "2026-12-01",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_85561515.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_126112608.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_1804416036.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_582148560.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_85531724.html",
       "sourceRows": 0,
       "mappedRows": 0
     }
