@@ -1,7 +1,7 @@
 {
   "source": "Kentucky Lottery official statewide retailer finder",
-  "retrievedAt": "2026-12-04T08:09:56.021Z",
-  "coverage": "Queried every one of Kentucky's 120 counties. The official directory returned 3480 unique retailers; 3388 received exact Census or verified ArcGIS point-address coordinates. 92 unresolved addresses were excluded rather than estimated.",
+  "retrievedAt": "2026-12-04T21:00:06.585Z",
+  "coverage": "Queried every one of Kentucky's 120 counties. The official directory returned 3481 unique retailers; 3389 received exact Census or verified ArcGIS point-address coordinates. 92 unresolved addresses were excluded rather than estimated.",
   "directories": [
     {
       "state": "Kentucky",
@@ -5087,6 +5087,17 @@
           "county": "Franklin County",
           "latitude": 38.169720953766,
           "longitude": -84.81107634882,
+          "coordinateSource": "U.S. Census Geocoder exact address match"
+        },
+        {
+          "id": "ky-22f579283929c36b",
+          "name": "WAWA INC #7622",
+          "address": "8221 Alexandria Pike",
+          "city": "Alexandria",
+          "postalCode": "41001",
+          "county": "Campbell County",
+          "latitude": 38.955294543802,
+          "longitude": -84.393335957656,
           "coordinateSource": "U.S. Census Geocoder exact address match"
         },
         {
@@ -18158,6 +18169,17 @@
           "coordinateSource": "ArcGIS World Geocoder verified point address"
         },
         {
+          "id": "ky-7d2acae11030a64e",
+          "name": "RACETRAC #2723",
+          "address": "1219 Gardiner Lane",
+          "city": "Louisville",
+          "postalCode": "40213",
+          "county": "Jefferson County",
+          "latitude": 38.193408540103,
+          "longitude": -85.70475805179,
+          "coordinateSource": "U.S. Census Geocoder exact address match"
+        },
+        {
           "id": "ky-7d4b54b6af5f5bc3",
           "name": "TOWNSEND FOOD MARKET",
           "address": "1308 Us Hwy 41a S",
@@ -27087,17 +27109,6 @@
           "county": "Logan County",
           "latitude": 36.839615938657,
           "longitude": -86.891163053541,
-          "coordinateSource": "U.S. Census Geocoder exact address match"
-        },
-        {
-          "id": "ky-bbbd41624968c8e1",
-          "name": "ONE STOP GROCERY",
-          "address": "8174 State Route 207",
-          "city": "Argillite",
-          "postalCode": "41121",
-          "county": "Greenup County",
-          "latitude": 38.49014278596,
-          "longitude": -82.828797007103,
           "coordinateSource": "U.S. Census Geocoder exact address match"
         },
         {
@@ -37718,7 +37729,7 @@
           "reason": "No precise address-level coordinate passed verification"
         },
         {
-          "name": "PHILLIPS IGA",
+          "name": "PHILLIPS FAMILY GROCERY",
           "address": "67 East Main St",
           "city": "Hiseville",
           "postalCode": "42152",
