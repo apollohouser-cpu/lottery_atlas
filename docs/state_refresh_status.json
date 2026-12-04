@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-03T07:43:30.603432+00:00",
+  "attemptedAt": "2026-12-04T08:18:43.590941+00:00",
   "note": "Refresh attempts are not source dates or proof of complete statewide coverage.",
   "states": [
     {
@@ -179,8 +179,8 @@
     },
     {
       "state": "Washington",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "retained_after_failure",
+      "message": "Importer failed validation or could not retrieve its source.",
       "files": [
         "data/washington_scratch_catalog.generated.json"
       ]

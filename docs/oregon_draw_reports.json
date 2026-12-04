@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "state": "Oregon",
-  "retrievedAt": "2026-12-03T07:32:59.974Z",
+  "retrievedAt": "2026-12-04T08:06:30.687Z",
   "cadence": "Two latest finalized reports per game/session within a bounded 14-day source query. Actual source dates retained; scheduled refresh, not live results.",
   "coverage": "Six Oregon report families. Source-reported winners are not verified distinct tickets or people. No retailer allocation or complete statewide claims coverage.",
   "reports": [
@@ -562,6 +562,129 @@
       "limitations": "Source-reported Oregon prize rows, not distinct tickets or people. No cross-tier total, retailer allocation or complete claims coverage. Power Play overlap is not separately allocated; shared prizes and lifetime prizes retain source meaning. Unverified match/wager labels are omitted."
     },
     {
+      "id": "or-p4-36903",
+      "game": "Pick 4",
+      "gameCode": "p4",
+      "drawNumber": 36903,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T13:00:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T13:00:00",
+      "drawingTime": "13:00",
+      "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
+      "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
+      "winningTickets": null,
+      "sourceUrl": "https://www.oregonlottery.org/pick-4/winning-numbers/",
+      "tiers": [
+        {
+          "prizeDollars": 2500,
+          "reportedWinners": 0,
+          "sourceRows": [
+            3
+          ],
+          "prizeText": "$2,500",
+          "match": null
+        },
+        {
+          "prizeDollars": 1000,
+          "reportedWinners": 0,
+          "sourceRows": [
+            12
+          ],
+          "prizeText": "$1,000",
+          "match": null
+        },
+        {
+          "prizeDollars": 750,
+          "reportedWinners": 0,
+          "sourceRows": [
+            7
+          ],
+          "prizeText": "$750",
+          "match": null
+        },
+        {
+          "prizeDollars": 500,
+          "reportedWinners": 0,
+          "sourceRows": [
+            6
+          ],
+          "prizeText": "$500",
+          "match": null
+        },
+        {
+          "prizeDollars": 300,
+          "reportedWinners": 0,
+          "sourceRows": [
+            1,
+            2
+          ],
+          "prizeText": "$300",
+          "match": null
+        },
+        {
+          "prizeDollars": 250,
+          "reportedWinners": 0,
+          "sourceRows": [
+            5
+          ],
+          "prizeText": "$250",
+          "match": null
+        },
+        {
+          "prizeDollars": 125,
+          "reportedWinners": 3,
+          "sourceRows": [
+            4
+          ],
+          "prizeText": "$125",
+          "match": null
+        },
+        {
+          "prizeDollars": 100,
+          "reportedWinners": 0,
+          "sourceRows": [
+            9,
+            11
+          ],
+          "prizeText": "$100",
+          "match": null
+        },
+        {
+          "prizeDollars": 75,
+          "reportedWinners": 4,
+          "sourceRows": [
+            13,
+            14
+          ],
+          "prizeText": "$75",
+          "match": null
+        },
+        {
+          "prizeDollars": 50,
+          "reportedWinners": 10,
+          "sourceRows": [
+            8,
+            10
+          ],
+          "prizeText": "$50",
+          "match": null
+        },
+        {
+          "prizeDollars": 3,
+          "reportedWinners": 14,
+          "sourceRows": [
+            15,
+            16,
+            17
+          ],
+          "prizeText": "$3",
+          "match": null
+        }
+      ],
+      "multiplier": null,
+      "limitations": "Source-reported Oregon prize rows, not distinct tickets or people. No cross-tier total, retailer allocation or complete claims coverage. Power Play overlap is not separately allocated; shared prizes and lifetime prizes retain source meaning. Unverified match/wager labels are omitted."
+    },
+    {
       "id": "or-p4-36899",
       "game": "Pick 4",
       "gameCode": "p4",
@@ -685,14 +808,14 @@
       "limitations": "Source-reported Oregon prize rows, not distinct tickets or people. No cross-tier total, retailer allocation or complete claims coverage. Power Play overlap is not separately allocated; shared prizes and lifetime prizes retain source meaning. Unverified match/wager labels are omitted."
     },
     {
-      "id": "or-p4-36895",
+      "id": "or-p4-36904",
       "game": "Pick 4",
       "gameCode": "p4",
-      "drawNumber": 36895,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T13:00:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T13:00:00",
-      "drawingTime": "13:00",
+      "drawNumber": 36904,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T16:00:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T16:00:00",
+      "drawingTime": "16:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
@@ -736,7 +859,7 @@
         },
         {
           "prizeDollars": 300,
-          "reportedWinners": 0,
+          "reportedWinners": 1,
           "sourceRows": [
             1,
             2
@@ -764,7 +887,7 @@
         },
         {
           "prizeDollars": 100,
-          "reportedWinners": 3,
+          "reportedWinners": 4,
           "sourceRows": [
             9,
             11
@@ -774,7 +897,7 @@
         },
         {
           "prizeDollars": 75,
-          "reportedWinners": 0,
+          "reportedWinners": 2,
           "sourceRows": [
             13,
             14
@@ -784,7 +907,7 @@
         },
         {
           "prizeDollars": 50,
-          "reportedWinners": 1,
+          "reportedWinners": 0,
           "sourceRows": [
             8,
             10
@@ -794,7 +917,7 @@
         },
         {
           "prizeDollars": 3,
-          "reportedWinners": 17,
+          "reportedWinners": 7,
           "sourceRows": [
             15,
             16,
@@ -931,14 +1054,14 @@
       "limitations": "Source-reported Oregon prize rows, not distinct tickets or people. No cross-tier total, retailer allocation or complete claims coverage. Power Play overlap is not separately allocated; shared prizes and lifetime prizes retain source meaning. Unverified match/wager labels are omitted."
     },
     {
-      "id": "or-p4-36896",
+      "id": "or-p4-36905",
       "game": "Pick 4",
       "gameCode": "p4",
-      "drawNumber": 36896,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T16:00:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T16:00:00",
-      "drawingTime": "16:00",
+      "drawNumber": 36905,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T19:00:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T19:00:00",
+      "drawingTime": "19:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
@@ -1001,7 +1124,7 @@
         },
         {
           "prizeDollars": 125,
-          "reportedWinners": 3,
+          "reportedWinners": 0,
           "sourceRows": [
             4
           ],
@@ -1030,7 +1153,7 @@
         },
         {
           "prizeDollars": 50,
-          "reportedWinners": 4,
+          "reportedWinners": 6,
           "sourceRows": [
             8,
             10
@@ -1040,7 +1163,7 @@
         },
         {
           "prizeDollars": 3,
-          "reportedWinners": 19,
+          "reportedWinners": 9,
           "sourceRows": [
             15,
             16,
@@ -1177,14 +1300,14 @@
       "limitations": "Source-reported Oregon prize rows, not distinct tickets or people. No cross-tier total, retailer allocation or complete claims coverage. Power Play overlap is not separately allocated; shared prizes and lifetime prizes retain source meaning. Unverified match/wager labels are omitted."
     },
     {
-      "id": "or-p4-36897",
+      "id": "or-p4-36906",
       "game": "Pick 4",
       "gameCode": "p4",
-      "drawNumber": 36897,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T19:00:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T19:00:00",
-      "drawingTime": "19:00",
+      "drawNumber": 36906,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T22:00:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T22:00:00",
+      "drawingTime": "22:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
@@ -1256,7 +1379,7 @@
         },
         {
           "prizeDollars": 100,
-          "reportedWinners": 0,
+          "reportedWinners": 1,
           "sourceRows": [
             9,
             11
@@ -1266,7 +1389,7 @@
         },
         {
           "prizeDollars": 75,
-          "reportedWinners": 0,
+          "reportedWinners": 1,
           "sourceRows": [
             13,
             14
@@ -1276,7 +1399,7 @@
         },
         {
           "prizeDollars": 50,
-          "reportedWinners": 2,
+          "reportedWinners": 0,
           "sourceRows": [
             8,
             10
@@ -1286,7 +1409,7 @@
         },
         {
           "prizeDollars": 3,
-          "reportedWinners": 14,
+          "reportedWinners": 5,
           "sourceRows": [
             15,
             16,
@@ -1423,127 +1546,21 @@
       "limitations": "Source-reported Oregon prize rows, not distinct tickets or people. No cross-tier total, retailer allocation or complete claims coverage. Power Play overlap is not separately allocated; shared prizes and lifetime prizes retain source meaning. Unverified match/wager labels are omitted."
     },
     {
-      "id": "or-p4-36898",
-      "game": "Pick 4",
-      "gameCode": "p4",
-      "drawNumber": 36898,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T22:00:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T22:00:00",
-      "drawingTime": "22:00",
+      "id": "or-cp-11025",
+      "game": "Cash Pop",
+      "gameCode": "cp",
+      "drawNumber": 11025,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T06:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T07:00:00",
+      "drawingTime": "07:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
-      "sourceUrl": "https://www.oregonlottery.org/pick-4/winning-numbers/",
-      "tiers": [
-        {
-          "prizeDollars": 2500,
-          "reportedWinners": 0,
-          "sourceRows": [
-            3
-          ],
-          "prizeText": "$2,500",
-          "match": null
-        },
-        {
-          "prizeDollars": 1000,
-          "reportedWinners": 0,
-          "sourceRows": [
-            12
-          ],
-          "prizeText": "$1,000",
-          "match": null
-        },
-        {
-          "prizeDollars": 750,
-          "reportedWinners": 0,
-          "sourceRows": [
-            7
-          ],
-          "prizeText": "$750",
-          "match": null
-        },
-        {
-          "prizeDollars": 500,
-          "reportedWinners": 0,
-          "sourceRows": [
-            6
-          ],
-          "prizeText": "$500",
-          "match": null
-        },
-        {
-          "prizeDollars": 300,
-          "reportedWinners": 0,
-          "sourceRows": [
-            1,
-            2
-          ],
-          "prizeText": "$300",
-          "match": null
-        },
-        {
-          "prizeDollars": 250,
-          "reportedWinners": 0,
-          "sourceRows": [
-            5
-          ],
-          "prizeText": "$250",
-          "match": null
-        },
-        {
-          "prizeDollars": 125,
-          "reportedWinners": 4,
-          "sourceRows": [
-            4
-          ],
-          "prizeText": "$125",
-          "match": null
-        },
-        {
-          "prizeDollars": 100,
-          "reportedWinners": 0,
-          "sourceRows": [
-            9,
-            11
-          ],
-          "prizeText": "$100",
-          "match": null
-        },
-        {
-          "prizeDollars": 75,
-          "reportedWinners": 0,
-          "sourceRows": [
-            13,
-            14
-          ],
-          "prizeText": "$75",
-          "match": null
-        },
-        {
-          "prizeDollars": 50,
-          "reportedWinners": 3,
-          "sourceRows": [
-            8,
-            10
-          ],
-          "prizeText": "$50",
-          "match": null
-        },
-        {
-          "prizeDollars": 3,
-          "reportedWinners": 13,
-          "sourceRows": [
-            15,
-            16,
-            17
-          ],
-          "prizeText": "$3",
-          "match": null
-        }
-      ],
-      "multiplier": null,
-      "limitations": "Source-reported Oregon prize rows, not distinct tickets or people. No cross-tier total, retailer allocation or complete claims coverage. Power Play overlap is not separately allocated; shared prizes and lifetime prizes retain source meaning. Unverified match/wager labels are omitted."
+      "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
+      "reportedWinners": 10,
+      "publishedPayoutDollars": 705,
+      "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
       "id": "or-cp-11009",
@@ -1563,20 +1580,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-10993",
+      "id": "or-cp-11026",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 10993,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T06:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T07:00:00",
-      "drawingTime": "07:00",
+      "drawNumber": 11026,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T07:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T08:00:00",
+      "drawingTime": "08:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 6,
-      "publishedPayoutDollars": 245,
+      "reportedWinners": 5,
+      "publishedPayoutDollars": 54,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1597,20 +1614,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-10994",
+      "id": "or-cp-11027",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 10994,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T07:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T08:00:00",
-      "drawingTime": "08:00",
+      "drawNumber": 11027,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T08:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T09:00:00",
+      "drawingTime": "09:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 11,
-      "publishedPayoutDollars": 1670,
+      "reportedWinners": 7,
+      "publishedPayoutDollars": 339,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1631,20 +1648,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-10995",
+      "id": "or-cp-11028",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 10995,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T08:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T09:00:00",
-      "drawingTime": "09:00",
+      "drawNumber": 11028,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T09:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T10:00:00",
+      "drawingTime": "10:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 11,
-      "publishedPayoutDollars": 294,
+      "reportedWinners": 15,
+      "publishedPayoutDollars": 900,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1665,20 +1682,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-10996",
+      "id": "or-cp-11029",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 10996,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T09:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T10:00:00",
-      "drawingTime": "10:00",
+      "drawNumber": 11029,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T10:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T11:00:00",
+      "drawingTime": "11:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 28,
-      "publishedPayoutDollars": 1495,
+      "reportedWinners": 19,
+      "publishedPayoutDollars": 823,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1699,20 +1716,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-10997",
+      "id": "or-cp-11030",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 10997,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T10:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T11:00:00",
-      "drawingTime": "11:00",
+      "drawNumber": 11030,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T11:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T12:00:00",
+      "drawingTime": "12:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 20,
-      "publishedPayoutDollars": 436,
+      "reportedWinners": 24,
+      "publishedPayoutDollars": 620,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1733,20 +1750,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-10998",
+      "id": "or-cp-11031",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 10998,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T11:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T12:00:00",
-      "drawingTime": "12:00",
+      "drawNumber": 11031,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T12:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T13:00:00",
+      "drawingTime": "13:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 18,
-      "publishedPayoutDollars": 664,
+      "reportedWinners": 23,
+      "publishedPayoutDollars": 633,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1767,20 +1784,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-10999",
+      "id": "or-cp-11032",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 10999,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T12:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T13:00:00",
-      "drawingTime": "13:00",
+      "drawNumber": 11032,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T13:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T14:00:00",
+      "drawingTime": "14:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 29,
-      "publishedPayoutDollars": 1524,
+      "reportedWinners": 25,
+      "publishedPayoutDollars": 469,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1801,20 +1818,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11000",
+      "id": "or-cp-11033",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11000,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T13:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T14:00:00",
-      "drawingTime": "14:00",
+      "drawNumber": 11033,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T14:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T15:00:00",
+      "drawingTime": "15:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 20,
-      "publishedPayoutDollars": 936,
+      "reportedWinners": 19,
+      "publishedPayoutDollars": 647,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1835,20 +1852,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11001",
+      "id": "or-cp-11034",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11001,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T14:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T15:00:00",
-      "drawingTime": "15:00",
+      "drawNumber": 11034,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T15:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T16:00:00",
+      "drawingTime": "16:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 37,
-      "publishedPayoutDollars": 1040,
+      "reportedWinners": 34,
+      "publishedPayoutDollars": 949,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1869,20 +1886,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11002",
+      "id": "or-cp-11035",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11002,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T15:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T16:00:00",
-      "drawingTime": "16:00",
+      "drawNumber": 11035,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T16:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T17:00:00",
+      "drawingTime": "17:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 24,
-      "publishedPayoutDollars": 641,
+      "reportedWinners": 25,
+      "publishedPayoutDollars": 811,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1903,20 +1920,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11003",
+      "id": "or-cp-11036",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11003,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T16:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T17:00:00",
-      "drawingTime": "17:00",
+      "drawNumber": 11036,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T17:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T18:00:00",
+      "drawingTime": "18:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 28,
-      "publishedPayoutDollars": 978,
+      "reportedWinners": 29,
+      "publishedPayoutDollars": 1431,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1937,20 +1954,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11004",
+      "id": "or-cp-11037",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11004,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T17:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T18:00:00",
-      "drawingTime": "18:00",
+      "drawNumber": 11037,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T18:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T19:00:00",
+      "drawingTime": "19:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 34,
-      "publishedPayoutDollars": 1348,
+      "reportedWinners": 32,
+      "publishedPayoutDollars": 896,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -1971,20 +1988,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11005",
+      "id": "or-cp-11038",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11005,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T18:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T19:00:00",
-      "drawingTime": "19:00",
+      "drawNumber": 11038,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T19:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T20:00:00",
+      "drawingTime": "20:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 21,
-      "publishedPayoutDollars": 536,
+      "reportedWinners": 20,
+      "publishedPayoutDollars": 554,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -2005,20 +2022,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11006",
+      "id": "or-cp-11039",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11006,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T19:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T20:00:00",
-      "drawingTime": "20:00",
+      "drawNumber": 11039,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T20:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T21:00:00",
+      "drawingTime": "21:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 19,
-      "publishedPayoutDollars": 420,
+      "reportedWinners": 14,
+      "publishedPayoutDollars": 410,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -2039,20 +2056,20 @@
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
-      "id": "or-cp-11007",
+      "id": "or-cp-11040",
       "game": "Cash Pop",
       "gameCode": "cp",
-      "drawNumber": 11007,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T20:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T21:00:00",
-      "drawingTime": "21:00",
+      "drawNumber": 11040,
+      "drawDate": "2026-12-03",
+      "sourceDrawDateTime": "2026-12-03T21:59:00",
+      "sourceRoundedDrawDateTime": "2026-12-03T22:00:00",
+      "drawingTime": "22:00",
       "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
       "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
       "winningTickets": null,
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 16,
-      "publishedPayoutDollars": 3022,
+      "reportedWinners": 9,
+      "publishedPayoutDollars": 302,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     },
     {
@@ -2070,23 +2087,6 @@
       "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
       "reportedWinners": 17,
       "publishedPayoutDollars": 750,
-      "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
-    },
-    {
-      "id": "or-cp-11008",
-      "game": "Cash Pop",
-      "gameCode": "cp",
-      "drawNumber": 11008,
-      "drawDate": "2026-12-01",
-      "sourceDrawDateTime": "2026-12-01T21:59:00",
-      "sourceRoundedDrawDateTime": "2026-12-01T22:00:00",
-      "drawingTime": "22:00",
-      "dateBasis": "Source draw date/time; original wall-clock values retained without UTC conversion.",
-      "countUnit": "Oregon source-reported winners; distinct tickets or people not established.",
-      "winningTickets": null,
-      "sourceUrl": "https://www.oregonlottery.org/cash-pop/winning-numbers/",
-      "reportedWinners": 20,
-      "publishedPayoutDollars": 954,
       "limitations": "Aggregate report, not jackpot winners or a prize-tier breakdown. No retailer locations or complete claims coverage."
     }
   ]
