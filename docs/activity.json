@@ -1,7 +1,7 @@
 {
   "source": "Lottery Atlas verified official activity feed",
-  "updatedAt": "2026-12-04T21:09:36.862Z",
-  "sourceLastUpdated": "2026-12-04T14:09:50.000Z",
+  "updatedAt": "2026-12-05T08:12:29.163Z",
+  "sourceLastUpdated": "2026-12-04T16:25:17.000Z",
   "coverage": "Merged verified official state snapshots from January 1, 2026 through the current date for 19 states. Every published heat-map record identifies a named retailer or official winning location, has supplied coordinates, and links to an official source. Coverage varies by state and game.",
   "activities": [
     {
@@ -18043,7 +18043,7 @@
       "coordinateSource": "Colorado Lottery published retailer coordinate",
       "drawDate": "2026-08-28T12:00:00.000Z",
       "winningTickets": 1,
-      "prizeAmount": 2500,
+      "prizeAmount": 660,
       "sourceUrl": "https://www.coloradolottery.com/en/player-tools/whos-winning/?game=pick3&timeframe=180",
       "sourceLabel": "Official Colorado Lottery Who's Winning report · Pick 3 · Aug. 28, 2026"
     },
@@ -21535,7 +21535,7 @@
       "coordinateSource": "Colorado Lottery published retailer coordinate",
       "drawDate": "2026-10-13T12:00:00.000Z",
       "winningTickets": 1,
-      "prizeAmount": 800,
+      "prizeAmount": 660,
       "sourceUrl": "https://www.coloradolottery.com/en/player-tools/whos-winning/?game=pick3&timeframe=180",
       "sourceLabel": "Official Colorado Lottery Who's Winning report · Pick 3 · Oct. 13, 2026"
     },
@@ -123833,6 +123833,24 @@
       "sourceLabel": "Official New York Lottery winning-ticket release · Publication date; draw date unverified · published 2026-03-10"
     },
     {
+      "id": "ny-press-375381-ny-117859",
+      "latitude": 40.734118,
+      "longitude": -73.980883,
+      "city": "New York",
+      "county": "New York County",
+      "state": "NY",
+      "game": "powerball",
+      "gameName": "Powerball",
+      "retailerName": "GRAMERCY TOBACCO HOUSE LLC",
+      "retailerAddress": "315 1st Ave, New York, NY 10003",
+      "coordinateSource": "New York State Gaming Commission published retailer coordinate",
+      "drawDate": "2026-03-10T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 50000,
+      "sourceUrl": "https://nylottery.ny.gov/press/375381",
+      "sourceLabel": "Official New York Lottery winning-ticket release · Publication date; draw date unverified · published 2026-03-10"
+    },
+    {
       "id": "ny-press-375386-ny-113314",
       "latitude": 40.608655,
       "longitude": -74.005396,
@@ -134649,6 +134667,24 @@
       "prizeAmount": 50000,
       "sourceUrl": "https://www.ohiolottery.com/about/media-center/press-releases",
       "sourceLabel": "Official Ohio Lottery winner release · Cuyahoga County Man Wins Twice on Instant Jackpot Scratch-Off · Dec 04, 2026"
+    },
+    {
+      "id": "oh-2026-12-04-14902-oh-054559",
+      "latitude": 41.368975,
+      "longitude": -81.6374,
+      "city": "Independence",
+      "county": "Cuyahoga",
+      "state": "OH",
+      "game": "scratch-off",
+      "gameName": "Billion",
+      "retailerName": "INDEPENDENCE BEVERAGE",
+      "retailerAddress": "7103 Brecksville Rd, Independence, OH 44131",
+      "coordinateSource": "Ohio Lottery published retailer coordinate",
+      "drawDate": "2026-12-04T16:25:17.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 1000000,
+      "sourceUrl": "https://www.ohiolottery.com/about/media-center/press-releases/$1-Million-Scratch-Off-Sold-in-Independence",
+      "sourceLabel": "Official Ohio Lottery winner release · $1 Million Scratch-Off Sold in Independence · Dec 04, 2026"
     },
     {
       "id": "sc-pc5-2026-spartanburg",
@@ -700147,6 +700183,24 @@
       "prizeAmount": 500,
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/retailerswhosoldtopprizes.html_252699582.html",
       "sourceLabel": "Official Texas Lottery top-prize selling retailer · Game 2650 · claimed 12/03/26 · report as of 2026-12-03"
+    },
+    {
+      "id": "tx-draw-64d9244cbed6c8f435c8ac21",
+      "latitude": 30.219336672324,
+      "longitude": -95.679937490714,
+      "city": "MAGNOLIA",
+      "county": "Montgomery",
+      "state": "TX",
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "retailerName": "ROADTRAC #14",
+      "retailerAddress": "38614 SPUR 149 RD, MAGNOLIA, TX 77354",
+      "coordinateSource": "U.S. Census Geocoder exact address match",
+      "drawDate": "2026-12-04T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 25000,
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402762.html",
+      "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-04"
     },
     {
       "id": "va-2026-01-06-2f845caa-0427-403e-b44d-832f60df4d9e",

@@ -1,6 +1,6 @@
 {
   "source": "Texas Lottery official draw-specific Where Sold tables",
-  "updatedAt": "2026-12-04T21:09:36.862Z",
+  "updatedAt": "2026-12-05T08:12:29.163Z",
   "sourceLastUpdated": "2026-12-04T12:00:00.000Z",
   "coverage": "2026 draw pages inspected through the latest source date. Only published Where Sold rows with one exact verified address join are mapped. Other prize tiers and unmatched locations are not mapped; no complete statewide retailer winner count is implied. Dates are draw dates, not claim dates. Prizes are source-listed amounts, not verified cash payouts.",
   "activities": [
@@ -3189,6 +3189,24 @@
       "prizeAmount": 25000,
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402760.html",
       "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-02"
+    },
+    {
+      "id": "tx-draw-64d9244cbed6c8f435c8ac21",
+      "latitude": 30.219336672324,
+      "longitude": -95.679937490714,
+      "city": "MAGNOLIA",
+      "county": "Montgomery",
+      "state": "TX",
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "retailerName": "ROADTRAC #14",
+      "retailerAddress": "38614 SPUR 149 RD, MAGNOLIA, TX 77354",
+      "coordinateSource": "U.S. Census Geocoder exact address match",
+      "drawDate": "2026-12-04T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 25000,
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402762.html",
+      "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-04"
     }
   ],
   "excluded": [
@@ -5294,6 +5312,14 @@
       "gameName": "Mega Millions",
       "date": "2026-12-01",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/Winning_Numbers/details.html_1158402759.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "mega-millions",
+      "gameName": "Mega Millions",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/Winning_Numbers/details.html_1158402762.html",
       "sourceRows": 0,
       "mappedRows": 0
     },
@@ -9536,6 +9562,14 @@
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402761.html",
       "sourceRows": 0,
       "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402762.html",
+      "sourceRows": 1,
+      "mappedRows": 1
     },
     {
       "game": "state-draw",
@@ -18797,7 +18831,23 @@
       "game": "state-draw",
       "gameName": "All or Nothing",
       "date": "2026-12-04",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_524890258.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-04",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_85472142.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-04",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_935459234.html",
       "sourceRows": 0,
       "mappedRows": 0
     }
