@@ -1561,3 +1561,18 @@ observation and the exact on-screen error, if any, are needed to distinguish the
 cause. Private installation, launch and status evidence is retained under
 work/owner_iphone/renewal_20261128. Connecticut physical acceptance and all broader
 beta gates remain open; the missed deadline is unchanged.
+
+## December5 — expired installed profile; next renewal prepared
+
+The installed November29 build's profile expired December5 at21:17:50UTC.
+A sequential release build using the existing signing setup obtained a new
+profile expiring December12 at21:55:40UTC. Deep/strict signature verification
+passed, and the bundled Connecticut coverage byte-matches the reviewed release.
+Private evidence: work/owner_iphone/renewal_20261205.
+
+The phone is disconnected; this renewal is prepared but not installed. Connection
+is needed for the prepared in-place update. The earlier iOS Security launch
+rejection remains unexplained; successful local signing does not establish
+physical launch or acceptance. No trust/sign-in procedure was repeated. Connecticut
+remains the sole active state, with its original missed deadline unchanged, and
+all four broader beta gates remain open.
