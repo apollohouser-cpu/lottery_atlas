@@ -1576,3 +1576,18 @@ rejection remains unexplained; successful local signing does not establish
 physical launch or acceptance. No trust/sign-in procedure was repeated. Connecticut
 remains the sole active state, with its original missed deadline unchanged, and
 all four broader beta gates remain open.
+
+## December6 — renewal installed; Security launch rejection persists
+
+The connected owner iPhone received the prepared December5 renewal in place.
+Deep/strict signature verification passed again immediately before installation;
+the bundled Connecticut coverage still matches the reviewed release. Installation
+succeeded. The profile expires December12 at21:55:40UTC.
+
+CLI launch again failed with the iOS Security rejection listing invalid signature,
+inadequate entitlements or an untrusted profile as possible causes. The precise
+cause remains unconfirmed; renewal did not resolve the observed launch failure.
+Private evidence: work/owner_iphone/renewal_20261205. The owner may disconnect;
+no repeated trust/sign-in procedure or acceptance claim is implied. The outstanding
+request for a direct launch observation remains pending. Connecticut physical
+acceptance and all four broader beta gates stay open; no deadline is extended.
