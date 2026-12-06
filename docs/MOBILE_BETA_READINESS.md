@@ -1591,3 +1591,17 @@ Private evidence: work/owner_iphone/renewal_20261205. The owner may disconnect;
 no repeated trust/sign-in procedure or acceptance claim is implied. The outstanding
 request for a direct launch observation remains pending. Connecticut physical
 acceptance and all four broader beta gates stay open; no deadline is extended.
+
+## December6 — direct launch recovered after owner connection report
+
+The owner reported that Finder displayed the connected iPhone. Xcode's device
+inventory confirmed the physical iPhone available over USB, although CoreDevice's
+tunnel status said disconnected. A direct CLI launch of the already installed
+renewal then succeeded. Tunnel status alone must not be used to conclude that
+the phone is absent or to request another cable change.
+
+This supersedes the latest CLI launch failure; its earlier Security cause remains
+unconfirmed. No reinstall or trust/sign-in change was performed. Private evidence:
+work/owner_iphone/renewal_20261205/finder_direct_launch.json. Actual on-screen
+launch confirmation and Connecticut physical acceptance remain pending; no broader
+beta gate or state acceptance is inferred from this command result.
