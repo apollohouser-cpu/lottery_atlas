@@ -1,8 +1,55 @@
 {
   "schemaVersion": 1,
   "state": "KS",
-  "retrievedAt": "2026-12-06T20:34:56.526967+00:00",
+  "retrievedAt": "2026-12-07T08:19:04.989237+00:00",
   "reports": [
+    {
+      "id": "2by2:446a750f-0c8e-46d0-ae92-684b34880c56",
+      "family": "2by2",
+      "group": "2by2",
+      "session": "Drawing",
+      "drawNumber": null,
+      "sourceExternalId": "446a750f-0c8e-46d0-ae92-684b34880c56",
+      "multiplier": null,
+      "sourceDrawTimestamp": "2026-12-07T03:15:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-06",
+      "drawTimeZone": "America/Chicago",
+      "numbers": [
+        "7",
+        "16"
+      ],
+      "specialNumbers": [
+        "4",
+        "20"
+      ],
+      "sourceWarnings": [
+        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp.",
+        "Tuesday doubling applies only to qualifying consecutive-day plays; the result multiplier is not a universal payout."
+      ],
+      "sourceNumberOrder": [
+        {
+          "value": "7",
+          "type": "NORMAL"
+        },
+        {
+          "value": "16",
+          "type": "NORMAL"
+        },
+        {
+          "value": "4",
+          "type": "SPECIAL"
+        },
+        {
+          "value": "20",
+          "type": "SPECIAL"
+        }
+      ],
+      "teams": [],
+      "sourceUrl": "https://playonkansas.com/games/draw-games/2-by-2",
+      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
+      "scheduleKey": "2-by-2"
+    },
     {
       "id": "2by2:7fb4a9eb-61da-42d0-9631-44f66b088efd",
       "family": "2by2",
@@ -51,87 +98,40 @@
       "scheduleKey": "2-by-2"
     },
     {
-      "id": "2by2:36e584cf-f062-4d3b-9454-b0059b5ddb6b",
-      "family": "2by2",
-      "group": "2by2",
-      "session": "Drawing",
-      "drawNumber": null,
-      "sourceExternalId": "36e584cf-f062-4d3b-9454-b0059b5ddb6b",
-      "multiplier": null,
-      "sourceDrawTimestamp": "2026-12-05T03:15:00Z",
-      "sourceDrawingDate": "2026-12-05",
-      "drawDate": "2026-12-04",
-      "drawTimeZone": "America/Chicago",
-      "numbers": [
-        "16",
-        "19"
-      ],
-      "specialNumbers": [
-        "2",
-        "14"
-      ],
-      "sourceWarnings": [
-        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp.",
-        "Tuesday doubling applies only to qualifying consecutive-day plays; the result multiplier is not a universal payout."
-      ],
-      "sourceNumberOrder": [
-        {
-          "value": "16",
-          "type": "NORMAL"
-        },
-        {
-          "value": "19",
-          "type": "NORMAL"
-        },
-        {
-          "value": "2",
-          "type": "SPECIAL"
-        },
-        {
-          "value": "14",
-          "type": "SPECIAL"
-        }
-      ],
-      "teams": [],
-      "sourceUrl": "https://playonkansas.com/games/draw-games/2-by-2",
-      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
-      "scheduleKey": "2-by-2"
-    },
-    {
-      "id": "keno:3723525",
+      "id": "keno:3723702",
       "family": "Keno",
       "group": "keno",
       "session": "Frequent",
-      "drawNumber": "3723525",
-      "sourceExternalId": "3723525",
+      "drawNumber": "3723702",
+      "sourceExternalId": "3723702",
       "multiplier": null,
-      "sourceDrawTimestamp": "2026-12-06T20:16:00Z",
-      "sourceDrawingDate": "2026-12-06",
-      "drawDate": "2026-12-06",
+      "sourceDrawTimestamp": "2026-12-07T08:04:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-07",
       "drawTimeZone": "America/Chicago",
       "numbers": [
         "1",
-        "11",
-        "14",
+        "2",
+        "5",
+        "6",
         "16",
-        "17",
-        "20",
-        "30",
-        "31",
-        "34",
-        "40",
-        "49",
-        "50",
+        "18",
+        "29",
+        "37",
+        "45",
+        "47",
+        "53",
+        "54",
         "55",
-        "57",
-        "60",
-        "61",
-        "64",
-        "66",
+        "59",
+        "68",
+        "70",
+        "72",
+        "74",
         "80"
       ],
       "specialNumbers": [
-        "59"
+        "49"
       ],
       "sourceWarnings": [],
       "sourceNumberOrder": [
@@ -140,11 +140,15 @@
           "type": "NORMAL"
         },
         {
-          "value": "11",
+          "value": "2",
           "type": "NORMAL"
         },
         {
-          "value": "14",
+          "value": "5",
+          "type": "NORMAL"
+        },
+        {
+          "value": "6",
           "type": "NORMAL"
         },
         {
@@ -152,35 +156,35 @@
           "type": "NORMAL"
         },
         {
-          "value": "17",
+          "value": "18",
           "type": "NORMAL"
         },
         {
-          "value": "20",
+          "value": "29",
           "type": "NORMAL"
         },
         {
-          "value": "30",
+          "value": "37",
           "type": "NORMAL"
         },
         {
-          "value": "31",
+          "value": "45",
           "type": "NORMAL"
         },
         {
-          "value": "34",
-          "type": "NORMAL"
-        },
-        {
-          "value": "40",
+          "value": "47",
           "type": "NORMAL"
         },
         {
           "value": "49",
+          "type": "SPECIAL"
+        },
+        {
+          "value": "53",
           "type": "NORMAL"
         },
         {
-          "value": "50",
+          "value": "54",
           "type": "NORMAL"
         },
         {
@@ -188,27 +192,23 @@
           "type": "NORMAL"
         },
         {
-          "value": "57",
-          "type": "NORMAL"
-        },
-        {
           "value": "59",
-          "type": "SPECIAL"
-        },
-        {
-          "value": "60",
           "type": "NORMAL"
         },
         {
-          "value": "61",
+          "value": "68",
           "type": "NORMAL"
         },
         {
-          "value": "64",
+          "value": "70",
           "type": "NORMAL"
         },
         {
-          "value": "66",
+          "value": "72",
+          "type": "NORMAL"
+        },
+        {
+          "value": "74",
           "type": "NORMAL"
         },
         {
@@ -222,65 +222,57 @@
       "scheduleKey": "keno"
     },
     {
-      "id": "keno:3723524",
+      "id": "keno:3723701",
       "family": "Keno",
       "group": "keno",
       "session": "Frequent",
-      "drawNumber": "3723524",
-      "sourceExternalId": "3723524",
+      "drawNumber": "3723701",
+      "sourceExternalId": "3723701",
       "multiplier": null,
-      "sourceDrawTimestamp": "2026-12-06T20:12:00Z",
-      "sourceDrawingDate": "2026-12-06",
-      "drawDate": "2026-12-06",
+      "sourceDrawTimestamp": "2026-12-07T08:00:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-07",
       "drawTimeZone": "America/Chicago",
       "numbers": [
-        "6",
-        "7",
-        "10",
-        "12",
-        "17",
-        "26",
+        "1",
+        "3",
+        "4",
+        "16",
         "29",
         "32",
+        "36",
         "38",
-        "42",
-        "44",
-        "49",
+        "46",
+        "51",
         "52",
-        "57",
+        "62",
         "63",
-        "69",
-        "71",
-        "73",
-        "75"
+        "65",
+        "66",
+        "72",
+        "74",
+        "76",
+        "77"
       ],
       "specialNumbers": [
-        "51"
+        "49"
       ],
       "sourceWarnings": [],
       "sourceNumberOrder": [
         {
-          "value": "6",
+          "value": "1",
           "type": "NORMAL"
         },
         {
-          "value": "7",
+          "value": "3",
           "type": "NORMAL"
         },
         {
-          "value": "10",
+          "value": "4",
           "type": "NORMAL"
         },
         {
-          "value": "12",
-          "type": "NORMAL"
-        },
-        {
-          "value": "17",
-          "type": "NORMAL"
-        },
-        {
-          "value": "26",
+          "value": "16",
           "type": "NORMAL"
         },
         {
@@ -292,31 +284,31 @@
           "type": "NORMAL"
         },
         {
+          "value": "36",
+          "type": "NORMAL"
+        },
+        {
           "value": "38",
           "type": "NORMAL"
         },
         {
-          "value": "42",
-          "type": "NORMAL"
-        },
-        {
-          "value": "44",
+          "value": "46",
           "type": "NORMAL"
         },
         {
           "value": "49",
-          "type": "NORMAL"
+          "type": "SPECIAL"
         },
         {
           "value": "51",
-          "type": "SPECIAL"
+          "type": "NORMAL"
         },
         {
           "value": "52",
           "type": "NORMAL"
         },
         {
-          "value": "57",
+          "value": "62",
           "type": "NORMAL"
         },
         {
@@ -324,19 +316,27 @@
           "type": "NORMAL"
         },
         {
-          "value": "69",
+          "value": "65",
           "type": "NORMAL"
         },
         {
-          "value": "71",
+          "value": "66",
           "type": "NORMAL"
         },
         {
-          "value": "73",
+          "value": "72",
           "type": "NORMAL"
         },
         {
-          "value": "75",
+          "value": "74",
+          "type": "NORMAL"
+        },
+        {
+          "value": "76",
+          "type": "NORMAL"
+        },
+        {
+          "value": "77",
           "type": "NORMAL"
         }
       ],
@@ -570,6 +570,62 @@
       "scheduleKey": "megamillions"
     },
     {
+      "id": "millionaire-for-life:77aed147-39f6-4511-be90-384a444e4ba0",
+      "family": "Millionaire for Life",
+      "group": "millionaire-for-life",
+      "session": "Drawing",
+      "drawNumber": null,
+      "sourceExternalId": "77aed147-39f6-4511-be90-384a444e4ba0",
+      "multiplier": null,
+      "sourceDrawTimestamp": "2026-12-07T04:15:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-06",
+      "drawTimeZone": "America/Chicago",
+      "numbers": [
+        "10",
+        "17",
+        "38",
+        "41",
+        "54"
+      ],
+      "specialNumbers": [
+        "5"
+      ],
+      "sourceWarnings": [
+        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
+      ],
+      "sourceNumberOrder": [
+        {
+          "value": "10",
+          "type": "NORMAL"
+        },
+        {
+          "value": "17",
+          "type": "NORMAL"
+        },
+        {
+          "value": "38",
+          "type": "NORMAL"
+        },
+        {
+          "value": "41",
+          "type": "NORMAL"
+        },
+        {
+          "value": "54",
+          "type": "NORMAL"
+        },
+        {
+          "value": "5",
+          "type": "SPECIAL"
+        }
+      ],
+      "teams": [],
+      "sourceUrl": "https://playonkansas.com/games/draw-games/millionaire-for-life",
+      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
+      "scheduleKey": "millionaire-for-life"
+    },
+    {
       "id": "millionaire-for-life:41d58eab-b4db-4632-b2ee-5b181ac54350",
       "family": "Millionaire for Life",
       "group": "millionaire-for-life",
@@ -626,60 +682,44 @@
       "scheduleKey": "millionaire-for-life"
     },
     {
-      "id": "millionaire-for-life:c3f8f130-02d0-4166-bdea-0876bbb0d49b",
-      "family": "Millionaire for Life",
-      "group": "millionaire-for-life",
-      "session": "Drawing",
-      "drawNumber": null,
-      "sourceExternalId": "c3f8f130-02d0-4166-bdea-0876bbb0d49b",
+      "id": "pick3-evening:16305",
+      "family": "Pick 3",
+      "group": "pick3-evening",
+      "session": "Evening",
+      "drawNumber": "16305",
+      "sourceExternalId": "16305",
       "multiplier": null,
-      "sourceDrawTimestamp": "2026-12-05T04:15:00Z",
-      "sourceDrawingDate": "2026-12-05",
-      "drawDate": "2026-12-04",
+      "sourceDrawTimestamp": "2026-12-07T03:10:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-06",
       "drawTimeZone": "America/Chicago",
       "numbers": [
-        "1",
-        "20",
-        "25",
-        "45",
-        "46"
-      ],
-      "specialNumbers": [
+        "7",
+        "7",
         "3"
       ],
+      "specialNumbers": [],
       "sourceWarnings": [
         "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
       ],
       "sourceNumberOrder": [
         {
-          "value": "1",
+          "value": "7",
           "type": "NORMAL"
         },
         {
-          "value": "20",
-          "type": "NORMAL"
-        },
-        {
-          "value": "25",
-          "type": "NORMAL"
-        },
-        {
-          "value": "45",
-          "type": "NORMAL"
-        },
-        {
-          "value": "46",
+          "value": "7",
           "type": "NORMAL"
         },
         {
           "value": "3",
-          "type": "SPECIAL"
+          "type": "NORMAL"
         }
       ],
       "teams": [],
-      "sourceUrl": "https://playonkansas.com/games/draw-games/millionaire-for-life",
+      "sourceUrl": "https://playonkansas.com/games/draw-games/pick-3",
       "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
-      "scheduleKey": "millionaire-for-life"
+      "scheduleKey": "pick-3"
     },
     {
       "id": "pick3-evening:16303",
@@ -709,46 +749,6 @@
         },
         {
           "value": "1",
-          "type": "NORMAL"
-        },
-        {
-          "value": "3",
-          "type": "NORMAL"
-        }
-      ],
-      "teams": [],
-      "sourceUrl": "https://playonkansas.com/games/draw-games/pick-3",
-      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
-      "scheduleKey": "pick-3"
-    },
-    {
-      "id": "pick3-evening:16301",
-      "family": "Pick 3",
-      "group": "pick3-evening",
-      "session": "Evening",
-      "drawNumber": "16301",
-      "sourceExternalId": "16301",
-      "multiplier": null,
-      "sourceDrawTimestamp": "2026-12-05T03:10:00Z",
-      "sourceDrawingDate": "2026-12-05",
-      "drawDate": "2026-12-04",
-      "drawTimeZone": "America/Chicago",
-      "numbers": [
-        "5",
-        "6",
-        "3"
-      ],
-      "specialNumbers": [],
-      "sourceWarnings": [
-        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
-      ],
-      "sourceNumberOrder": [
-        {
-          "value": "5",
-          "type": "NORMAL"
-        },
-        {
-          "value": "6",
           "type": "NORMAL"
         },
         {
@@ -1062,21 +1062,64 @@
       "scheduleKey": "powerball"
     },
     {
-      "id": "racetrax:864322",
+      "id": "racetrax:864477",
       "family": "Racetrax",
       "group": "racetrax",
       "session": "Frequent",
-      "drawNumber": "864322",
-      "sourceExternalId": "864322",
-      "multiplier": 3,
-      "sourceDrawTimestamp": "2026-12-06T20:17:00Z",
-      "sourceDrawingDate": "2026-12-06",
-      "drawDate": "2026-12-06",
+      "drawNumber": "864477",
+      "sourceExternalId": "864477",
+      "multiplier": 4,
+      "sourceDrawTimestamp": "2026-12-07T07:54:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-07",
+      "drawTimeZone": "America/Chicago",
+      "numbers": [
+        "4",
+        "3",
+        "7",
+        "9"
+      ],
+      "specialNumbers": [],
+      "sourceWarnings": [],
+      "sourceNumberOrder": [
+        {
+          "value": "4",
+          "type": "FIRST"
+        },
+        {
+          "value": "3",
+          "type": "SECOND"
+        },
+        {
+          "value": "7",
+          "type": "THIRD"
+        },
+        {
+          "value": "9",
+          "type": "FOURTH"
+        }
+      ],
+      "teams": [],
+      "sourceUrl": "https://playonkansas.com/games/draw-games/racetrax",
+      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
+      "scheduleKey": "racetrax"
+    },
+    {
+      "id": "racetrax:864476",
+      "family": "Racetrax",
+      "group": "racetrax",
+      "session": "Frequent",
+      "drawNumber": "864476",
+      "sourceExternalId": "864476",
+      "multiplier": 1,
+      "sourceDrawTimestamp": "2026-12-07T07:50:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-07",
       "drawTimeZone": "America/Chicago",
       "numbers": [
         "2",
-        "3",
         "6",
+        "3",
         "1"
       ],
       "specialNumbers": [],
@@ -1087,50 +1130,7 @@
           "type": "FIRST"
         },
         {
-          "value": "3",
-          "type": "SECOND"
-        },
-        {
           "value": "6",
-          "type": "THIRD"
-        },
-        {
-          "value": "1",
-          "type": "FOURTH"
-        }
-      ],
-      "teams": [],
-      "sourceUrl": "https://playonkansas.com/games/draw-games/racetrax",
-      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
-      "scheduleKey": "racetrax"
-    },
-    {
-      "id": "racetrax:864321",
-      "family": "Racetrax",
-      "group": "racetrax",
-      "session": "Frequent",
-      "drawNumber": "864321",
-      "sourceExternalId": "864321",
-      "multiplier": 3,
-      "sourceDrawTimestamp": "2026-12-06T20:12:00Z",
-      "sourceDrawingDate": "2026-12-06",
-      "drawDate": "2026-12-06",
-      "drawTimeZone": "America/Chicago",
-      "numbers": [
-        "1",
-        "4",
-        "3",
-        "12"
-      ],
-      "specialNumbers": [],
-      "sourceWarnings": [],
-      "sourceNumberOrder": [
-        {
-          "value": "1",
-          "type": "FIRST"
-        },
-        {
-          "value": "4",
           "type": "SECOND"
         },
         {
@@ -1138,7 +1138,7 @@
           "type": "THIRD"
         },
         {
-          "value": "12",
+          "value": "1",
           "type": "FOURTH"
         }
       ],
@@ -1260,6 +1260,80 @@
       "scheduleKey": "super-kansas-cash"
     },
     {
+      "id": "xs-os:5f5ed536-068f-425a-a696-a2b5f7ae71c2",
+      "family": "Powerball Xs & Os",
+      "group": "xs-os",
+      "session": "Drawing",
+      "drawNumber": null,
+      "sourceExternalId": "5f5ed536-068f-425a-a696-a2b5f7ae71c2",
+      "multiplier": null,
+      "sourceDrawTimestamp": "2026-12-07T03:00:00Z",
+      "sourceDrawingDate": "2026-12-07",
+      "drawDate": "2026-12-06",
+      "drawTimeZone": "America/Chicago",
+      "numbers": [
+        "1",
+        "4",
+        "5",
+        "7",
+        "8",
+        "16",
+        "17",
+        "23"
+      ],
+      "specialNumbers": [],
+      "sourceWarnings": [
+        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
+      ],
+      "sourceNumberOrder": [
+        {
+          "value": "1",
+          "type": "NORMAL"
+        },
+        {
+          "value": "4",
+          "type": "NORMAL"
+        },
+        {
+          "value": "5",
+          "type": "NORMAL"
+        },
+        {
+          "value": "7",
+          "type": "NORMAL"
+        },
+        {
+          "value": "8",
+          "type": "NORMAL"
+        },
+        {
+          "value": "16",
+          "type": "NORMAL"
+        },
+        {
+          "value": "17",
+          "type": "NORMAL"
+        },
+        {
+          "value": "23",
+          "type": "NORMAL"
+        }
+      ],
+      "teams": [
+        "ARI",
+        "BUF",
+        "CAR",
+        "CIN",
+        "CLE",
+        "KC",
+        "LV",
+        "NO"
+      ],
+      "sourceUrl": "https://playonkansas.com/games/draw-games/powerball-xs-and-os",
+      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
+      "scheduleKey": "powerball-xs-and-os"
+    },
+    {
       "id": "xs-os:45e2e909-ad8c-4517-b1d9-9f6849195a01",
       "family": "Powerball Xs & Os",
       "group": "xs-os",
@@ -1328,80 +1402,6 @@
         "PHI",
         "SEA",
         "TB"
-      ],
-      "sourceUrl": "https://playonkansas.com/games/draw-games/powerball-xs-and-os",
-      "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
-      "scheduleKey": "powerball-xs-and-os"
-    },
-    {
-      "id": "xs-os:d405fbdc-84e9-4bb0-a5a9-58ad2f05b8fc",
-      "family": "Powerball Xs & Os",
-      "group": "xs-os",
-      "session": "Drawing",
-      "drawNumber": null,
-      "sourceExternalId": "d405fbdc-84e9-4bb0-a5a9-58ad2f05b8fc",
-      "multiplier": null,
-      "sourceDrawTimestamp": "2026-11-23T03:00:00Z",
-      "sourceDrawingDate": "2026-11-23",
-      "drawDate": "2026-11-22",
-      "drawTimeZone": "America/Chicago",
-      "numbers": [
-        "5",
-        "7",
-        "9",
-        "12",
-        "16",
-        "20",
-        "21",
-        "26"
-      ],
-      "specialNumbers": [],
-      "sourceWarnings": [
-        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
-      ],
-      "sourceNumberOrder": [
-        {
-          "value": "5",
-          "type": "NORMAL"
-        },
-        {
-          "value": "7",
-          "type": "NORMAL"
-        },
-        {
-          "value": "9",
-          "type": "NORMAL"
-        },
-        {
-          "value": "12",
-          "type": "NORMAL"
-        },
-        {
-          "value": "16",
-          "type": "NORMAL"
-        },
-        {
-          "value": "20",
-          "type": "NORMAL"
-        },
-        {
-          "value": "21",
-          "type": "NORMAL"
-        },
-        {
-          "value": "26",
-          "type": "NORMAL"
-        }
-      ],
-      "teams": [
-        "CAR",
-        "CIN",
-        "DAL",
-        "GB",
-        "KC",
-        "MIA",
-        "MIN",
-        "PHI"
       ],
       "sourceUrl": "https://playonkansas.com/games/draw-games/powerball-xs-and-os",
       "coverage": "Drawn numbers only. Kansas winner counts and actual payouts are not established by this source; prize schedules are separate.",
