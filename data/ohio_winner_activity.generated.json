@@ -1,9 +1,9 @@
 {
   "source": "Ohio Lottery official press release API and active retailer directory",
   "sourceUrl": "https://www.ohiolottery.com/about/media-center/press-releases",
-  "updatedAt": "2026-12-05T08:03:36.877Z",
-  "sourceLastUpdated": "2026-12-04T16:25:17.000Z",
-  "coverage": "159 physical retailer-level Ohio Lottery winner releases from January 1, 2026 through the current official publication date, each matched to exactly one active official retailer address. Dates are release publication dates, not verified draw or claim dates; publication times do not establish when tickets won.",
+  "updatedAt": "2026-12-08T02:10:47.963Z",
+  "sourceLastUpdated": "2026-12-07T09:49:27.000Z",
+  "coverage": "162 physical retailer-level Ohio Lottery winner releases from January 1, 2026 through the current official publication date, each matched to exactly one active official retailer address. Dates are release publication dates, not verified draw or claim dates; publication times do not establish when tickets won.",
   "activities": [
     {
       "id": "oh-2026-01-05-14477-oh-028109",
@@ -2866,6 +2866,60 @@
       "prizeAmount": 1000000,
       "sourceUrl": "https://www.ohiolottery.com/about/media-center/press-releases/$1-Million-Scratch-Off-Sold-in-Independence",
       "sourceLabel": "Official Ohio Lottery winner release · $1 Million Scratch-Off Sold in Independence · Dec 04, 2026"
+    },
+    {
+      "id": "oh-2026-12-07-14903-oh-052768",
+      "latitude": 41.654935,
+      "longitude": -81.373853,
+      "city": "Mentor",
+      "county": "Lake",
+      "state": "OH",
+      "game": "scratch-off",
+      "gameName": "Casino Cash",
+      "retailerName": "MENTOR FOOD MART",
+      "retailerAddress": "7488 Mentor Ave, Mentor, OH 44060",
+      "coordinateSource": "Ohio Lottery published retailer coordinate",
+      "drawDate": "2026-12-07T09:13:24.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 50000,
+      "sourceUrl": "https://www.ohiolottery.com/about/media-center/press-releases",
+      "sourceLabel": "Official Ohio Lottery winner release · Euclid Man Grateful for Big Win Just Before Thanksgiving · Dec 07, 2026"
+    },
+    {
+      "id": "oh-2026-12-07-14904-oh-054084",
+      "latitude": 41.16162,
+      "longitude": -81.86216,
+      "city": "Medina",
+      "county": "Medina",
+      "state": "OH",
+      "game": "scratch-off",
+      "gameName": "Ohio Scratch-Off (game name unverified)",
+      "retailerName": "WAL-MART SUPERCENTER #1894",
+      "retailerAddress": "4141 Pearl Rd, Medina, OH 44256",
+      "coordinateSource": "Ohio Lottery published retailer coordinate",
+      "drawDate": "2026-12-07T09:39:09.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 484145,
+      "sourceUrl": "https://www.ohiolottery.com/about/media-center/press-releases",
+      "sourceLabel": "Official Ohio Lottery winner release · Accidental Purchase Leads to Huge Lottery Win Right Before Thanksgiving · Dec 07, 2026"
+    },
+    {
+      "id": "oh-2026-12-07-14905-oh-080593",
+      "latitude": 40.798445,
+      "longitude": -81.93675,
+      "city": "Wooster",
+      "county": "Wayne",
+      "state": "OH",
+      "game": "powerball",
+      "gameName": "Powerball",
+      "retailerName": "SPEEDWAY #9219",
+      "retailerAddress": "110 S Bever St, Wooster, OH 44691",
+      "coordinateSource": "Ohio Lottery published retailer coordinate",
+      "drawDate": "2026-12-07T09:49:27.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 100000,
+      "sourceUrl": "https://www.ohiolottery.com/about/media-center/press-releases/Powerball-Winner-in-Wooster",
+      "sourceLabel": "Official Ohio Lottery winner release · Powerball Winner in Wooster · Dec 07, 2026"
     }
   ],
   "excluded": [
@@ -3303,6 +3357,11 @@
       "articleID": 14900,
       "title": "PICK 5 Winner in Columbus",
       "reason": "Not a mappable winner release"
+    },
+    {
+      "articleID": 14906,
+      "title": "$10,000 Winner in Middleburg Heights",
+      "reason": "No exact official retailer address matched"
     }
   ]
 }
