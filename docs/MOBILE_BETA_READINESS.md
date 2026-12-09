@@ -1605,3 +1605,17 @@ unconfirmed. No reinstall or trust/sign-in change was performed. Private evidenc
 work/owner_iphone/renewal_20261205/finder_direct_launch.json. Actual on-screen
 launch confirmation and Connecticut physical acceptance remain pending; no broader
 beta gate or state acceptance is inferred from this command result.
+
+## December9 — both apps updated in place
+
+On the connected owner iPhone, Draw Atlas and Lottery Atlas were installed in
+place and both direct CLI launches succeeded. Lottery Atlas passed deep/strict
+signature verification; its bundled Connecticut coverage and Scratch catalog
+byte-match the repository artifacts. Its profile still expires December12 at
+21:55:40UTC; this build did not extend signing validity. Private evidence:
+work/owner_iphone/both_update_20261209.
+
+Draw Atlas includes verified South Carolina drawing history January1–December8,
+2026. Installation and CLI launch do not establish on-screen review or lifecycle
+acceptance. Connecticut physical acceptance and all four broader beta gates remain
+open, with the original missed deadline unchanged.
