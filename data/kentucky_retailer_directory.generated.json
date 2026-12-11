@@ -1,7 +1,7 @@
 {
   "source": "Kentucky Lottery official statewide retailer finder",
-  "retrievedAt": "2026-12-10T22:53:57.259Z",
-  "coverage": "Queried every one of Kentucky's 120 counties. The official directory returned 3481 unique retailers; 3390 received exact Census or verified ArcGIS point-address coordinates. 91 unresolved addresses were excluded rather than estimated.",
+  "retrievedAt": "2026-12-11T15:16:08.566Z",
+  "coverage": "Queried every one of Kentucky's 120 counties. The official directory returned 3484 unique retailers; 3392 received exact Census or verified ArcGIS point-address coordinates. 92 unresolved addresses were excluded rather than estimated.",
   "directories": [
     {
       "state": "Kentucky",
@@ -35483,6 +35483,17 @@
           "coordinateSource": "U.S. Census Geocoder exact address match"
         },
         {
+          "id": "ky-f467aa08cff7fe20",
+          "name": "185 QUICK MART",
+          "address": "1341 Ky Highway 185",
+          "city": "Bowling Green",
+          "postalCode": "42101",
+          "county": "Warren County",
+          "latitude": 37.008542323955,
+          "longitude": -86.44312216269,
+          "coordinateSource": "ArcGIS World Geocoder verified point address"
+        },
+        {
           "id": "ky-f48331a63040cc5a",
           "name": "CIRCLE K #3219",
           "address": "3220 Leitchfield Road",
@@ -36935,6 +36946,17 @@
           "coordinateSource": "U.S. Census Geocoder exact address match"
         },
         {
+          "id": "ky-fd8fbb30df66b4d1",
+          "name": "M & M GROCERY",
+          "address": "398 East Fifth Street",
+          "city": "Lexington",
+          "postalCode": "40508",
+          "county": "Fayette County",
+          "latitude": 38.047920613481,
+          "longitude": -84.483560684701,
+          "coordinateSource": "U.S. Census Geocoder exact address match"
+        },
+        {
           "id": "ky-fda592f2fde49612",
           "name": "KROGER L-766 FUEL",
           "address": "200 East Brannon Rd",
@@ -37305,6 +37327,14 @@
           "city": "Gray Hawk",
           "postalCode": "40434",
           "county": "Jackson County",
+          "reason": "No precise address-level coordinate passed verification"
+        },
+        {
+          "name": "AUGGIE DOGGIE",
+          "address": "6547 E Hwy 60",
+          "city": "Garfield",
+          "postalCode": "40140",
+          "county": "Breckinridge County",
           "reason": "No precise address-level coordinate passed verification"
         },
         {
