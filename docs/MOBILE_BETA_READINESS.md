@@ -1619,3 +1619,16 @@ Draw Atlas includes verified South Carolina drawing history January1–December8
 2026. Installation and CLI launch do not establish on-screen review or lifecycle
 acceptance. Connecticut physical acceptance and all four broader beta gates remain
 open, with the original missed deadline unchanged.
+
+## December12 — renewal prepared; device transport blocked installation
+
+The installed profile expired December12 at21:55:40UTC. A new sequential signed
+release build passed deep/strict signature verification and preserves the exact
+Connecticut coverage/catalog bytes. Its profile expires December19 at23:30:34UTC.
+Private evidence: work/owner_iphone/renewal_20261212.
+
+Xcode listed one available physical iPhone, but the in-place installation attempt
+failed because CoreDevice could not establish a connection and reported the peer
+no longer reachable. The renewal is prepared, not installed; no launch was
+attempted and no trust/sign-in change was requested. Reconnection is needed for
+this prepared install. Physical acceptance and all broader beta gates remain open.
