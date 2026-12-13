@@ -1,6 +1,6 @@
 {
   "state": "SC",
-  "retrievedAt": "2026-12-13T04:44:15.024938+00:00",
+  "retrievedAt": "2026-12-13T21:56:39.234352+00:00",
   "coverage": "Recent official SC statewide reports for all seven supported draw games, with variants and sessions preserved. Not retailer claims.",
   "reports": [
     {
@@ -948,6 +948,100 @@
     },
     {
       "gameName": "Powerball",
+      "drawDate": "2026-12-12",
+      "drawingSession": null,
+      "sourceUrl": "https://www.sceducationlottery.com/Games/Powerball",
+      "sourcePublicationDate": null,
+      "headers": [
+        "Match",
+        "Powerball\u00ae Winners Without PowerPlay\u00ae",
+        "Powerball\u00ae Winners with PowerPlay\u00ae (x2)",
+        "Double Play\u00ae Winners",
+        "Total Winners"
+      ],
+      "tiers": [
+        [
+          "Jackpot(Match 5 + Powerball\u00ae)",
+          "0",
+          "--",
+          "0",
+          "0"
+        ],
+        [
+          "Match 5",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Match 4 + Powerball\u00ae",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Match 4",
+          "4",
+          "2",
+          "3",
+          "9"
+        ],
+        [
+          "Match 3 + Powerball\u00ae",
+          "9",
+          "6",
+          "3",
+          "18"
+        ],
+        [
+          "Match 3",
+          "171",
+          "122",
+          "96",
+          "389"
+        ],
+        [
+          "Match 2 + Powerball\u00ae",
+          "146",
+          "110",
+          "99",
+          "355"
+        ],
+        [
+          "Match 1 + Powerball\u00ae",
+          "1,132",
+          "810",
+          "664",
+          "2,606"
+        ],
+        [
+          "Match Powerball\u00ae Only",
+          "2,631",
+          "2,118",
+          "1,573",
+          "6,322"
+        ]
+      ],
+      "reportedTotals": [
+        "Total Winning Tickets",
+        "4,093",
+        "3,168",
+        "2,438",
+        "9,699"
+      ],
+      "reportedWinners": 9699,
+      "reportedPayout": null,
+      "tableNote": "Base play, Power Play and Double Play are separate source columns. The published combined total includes Double Play; it is not a base Powerball-only count. Jackpot Power Play dash means not applicable. Exact payout is not supplied. Statewide only; no retailer or county allocation. Do not add to claim counts.",
+      "variantWinners": {
+        "base": 4093,
+        "powerPlay": 3168,
+        "doublePlay": 2438
+      }
+    },
+    {
+      "gameName": "Powerball",
       "drawDate": "2026-12-09",
       "drawingSession": null,
       "sourceUrl": "https://www.sceducationlottery.com/Games/Powerball",
@@ -1320,100 +1414,6 @@
         "base": 3086,
         "powerPlay": 2512,
         "doublePlay": 2117
-      }
-    },
-    {
-      "gameName": "Powerball",
-      "drawDate": "2026-11-30",
-      "drawingSession": null,
-      "sourceUrl": "https://www.sceducationlottery.com/Games/Powerball",
-      "sourcePublicationDate": null,
-      "headers": [
-        "Match",
-        "Powerball\u00ae Winners Without PowerPlay\u00ae",
-        "Powerball\u00ae Winners with PowerPlay\u00ae (x2)",
-        "Double Play\u00ae Winners",
-        "Total Winners"
-      ],
-      "tiers": [
-        [
-          "Jackpot(Match 5 + Powerball\u00ae)",
-          "0",
-          "--",
-          "0",
-          "0"
-        ],
-        [
-          "Match 5",
-          "0",
-          "0",
-          "0",
-          "0"
-        ],
-        [
-          "Match 4 + Powerball\u00ae",
-          "0",
-          "0",
-          "0",
-          "0"
-        ],
-        [
-          "Match 4",
-          "0",
-          "0",
-          "1",
-          "1"
-        ],
-        [
-          "Match 3 + Powerball\u00ae",
-          "2",
-          "2",
-          "3",
-          "7"
-        ],
-        [
-          "Match 3",
-          "111",
-          "92",
-          "56",
-          "259"
-        ],
-        [
-          "Match 2 + Powerball\u00ae",
-          "117",
-          "98",
-          "53",
-          "268"
-        ],
-        [
-          "Match 1 + Powerball\u00ae",
-          "816",
-          "671",
-          "507",
-          "1,994"
-        ],
-        [
-          "Match Powerball\u00ae Only",
-          "1,916",
-          "1,651",
-          "1,319",
-          "4,886"
-        ]
-      ],
-      "reportedTotals": [
-        "Total Winning Tickets",
-        "2,962",
-        "2,514",
-        "1,939",
-        "7,415"
-      ],
-      "reportedWinners": 7415,
-      "reportedPayout": null,
-      "tableNote": "Base play, Power Play and Double Play are separate source columns. The published combined total includes Double Play; it is not a base Powerball-only count. Jackpot Power Play dash means not applicable. Exact payout is not supplied. Statewide only; no retailer or county allocation. Do not add to claim counts.",
-      "variantWinners": {
-        "base": 2962,
-        "powerPlay": 2514,
-        "doublePlay": 1939
       }
     },
     {

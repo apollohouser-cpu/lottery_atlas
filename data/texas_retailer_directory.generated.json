@@ -1,7 +1,7 @@
 {
   "source": "Official State of Texas Lottery sales-by-retailer open dataset",
-  "retrievedAt": "2026-12-08T18:42:31.686Z",
-  "coverage": "20594 current official retailer licenses; 20198 have exact Census or verified ArcGIS coordinates and 396 unresolved addresses are excluded from the map.",
+  "retrievedAt": "2026-12-13T21:55:33.094Z",
+  "coverage": "20594 current official retailer licenses; 20197 have exact Census or verified ArcGIS coordinates and 397 unresolved addresses are excluded from the map.",
   "directories": [
     {
       "state": "Texas",
@@ -204960,17 +204960,6 @@
           "coordinateSource": "U.S. Census Geocoder exact address match"
         },
         {
-          "id": "tx-1436206",
-          "name": "FUEL UP 102",
-          "address": "2287 State Highway 71",
-          "city": "Marble Falls",
-          "postalCode": "78657",
-          "county": "Llano County",
-          "latitude": 30.515716685726,
-          "longitude": -98.330809377133,
-          "coordinateSource": "ArcGIS World Geocoder verified numbered street address"
-        },
-        {
           "id": "tx-1436207",
           "name": "SUPER FAST FOODMART",
           "address": "26939 Clay Rd",
@@ -205549,8 +205538,8 @@
           "city": "Manvel",
           "postalCode": "77578",
           "county": "Brazoria County",
-          "longitude": -95.347890469873,
           "latitude": 29.529595761341,
+          "longitude": -95.347890469873,
           "coordinateSource": "ArcGIS World Geocoder verified point address"
         },
         {
@@ -212369,8 +212358,8 @@
           "city": "Houston",
           "postalCode": "77045",
           "county": "Harris County",
-          "longitude": -95.464497579012,
           "latitude": 29.628763021728,
+          "longitude": -95.464497579012,
           "coordinateSource": "ArcGIS World Geocoder verified point address"
         },
         {
@@ -212523,8 +212512,8 @@
           "city": "Houston",
           "postalCode": "77070",
           "county": "Harris County",
-          "longitude": -95.564004505928,
           "latitude": 29.958797793895,
+          "longitude": -95.564004505928,
           "coordinateSource": "U.S. Census Geocoder exact address match"
         },
         {
@@ -212567,8 +212556,8 @@
           "city": "Waxahachie",
           "postalCode": "75165",
           "county": "Ellis County",
-          "longitude": -96.841312263553,
           "latitude": 32.418881120355,
+          "longitude": -96.841312263553,
           "coordinateSource": "ArcGIS World Geocoder verified point address"
         },
         {
@@ -220531,8 +220520,8 @@
           "city": "Mcallen",
           "postalCode": "78504",
           "county": "Hidalgo County",
-          "longitude": -98.247936432365,
           "latitude": 26.241996538007,
+          "longitude": -98.247936432365,
           "coordinateSource": "ArcGIS World Geocoder verified point address"
         },
         {
@@ -225326,6 +225315,15 @@
           "city": "Blessing",
           "postalCode": "77419",
           "county": "Matagorda County",
+          "reason": "No precise address-level coordinate passed verification"
+        },
+        {
+          "id": "tx-1436206",
+          "name": "FUEL UP 102",
+          "address": "2287 E Highway 71",
+          "city": "Marble Falls",
+          "postalCode": "78657",
+          "county": "Llano County",
           "reason": "No precise address-level coordinate passed verification"
         },
         {
