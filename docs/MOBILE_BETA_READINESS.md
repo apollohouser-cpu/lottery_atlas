@@ -1632,3 +1632,16 @@ failed because CoreDevice could not establish a connection and reported the peer
 no longer reachable. The renewal is prepared, not installed; no launch was
 attempted and no trust/sign-in change was requested. Reconnection is needed for
 this prepared install. Physical acceptance and all broader beta gates remain open.
+
+## December13 — prepared renewal installed and launched
+
+After the owner reported reconnection, the prepared December12 release passed
+fresh deep/strict signature verification and installed in place successfully.
+Direct CLI launch succeeded. The profile expires December19 at23:30:34UTC.
+This resolves the December12 installation transport failure; no trust/sign-in
+change or uninstall was performed. Private retry evidence remains under
+work/owner_iphone/renewal_20261212.
+
+CLI launch does not establish on-screen review or offline retention. The owner
+has not performed the offline check; Connecticut physical acceptance and all
+four broader beta gates remain pending. No deadline is extended.
