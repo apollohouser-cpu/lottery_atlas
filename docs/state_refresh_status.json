@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-15T14:14:12.944859+00:00",
+  "attemptedAt": "2026-12-16T08:46:17.070437+00:00",
   "note": "Refresh attempts are not source dates or proof of complete statewide coverage.",
   "states": [
     {
@@ -97,8 +97,8 @@
     },
     {
       "state": "Maryland",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "unchanged",
+      "message": "No file changes; this does not establish a new source date.",
       "files": [
         "data/maryland_scratch_catalog.generated.json"
       ]
@@ -137,8 +137,8 @@
     },
     {
       "state": "Delaware",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "unchanged",
+      "message": "No file changes; this does not establish a new source date.",
       "files": [
         "data/delaware_scratch_catalog.generated.json"
       ]
@@ -197,8 +197,8 @@
     },
     {
       "state": "Kentucky",
-      "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/kentucky_scratch_catalog.generated.json",
         "data/kentucky_retailer_directory.generated.json",
