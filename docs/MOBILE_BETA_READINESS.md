@@ -1645,3 +1645,14 @@ work/owner_iphone/renewal_20261212.
 CLI launch does not establish on-screen review or offline retention. The owner
 has not performed the offline check; Connecticut physical acceptance and all
 four broader beta gates remain pending. No deadline is extended.
+
+## December 18 — iPhone renewal installed
+
+The signed release passed deep and strict signature verification. Both Connecticut
+assets matched the preceding build byte for byte. The owner iPhone was available
+over USB. In-place installation and command-line launch succeeded. The new
+profile expires December 25, 2026 at 23:37:53 UTC. Private evidence is in
+`work/owner_iphone/renewal_20261218`.
+
+Connecticut physical observations and native cache verification remain pending.
+All four broader beta gates remain open.
