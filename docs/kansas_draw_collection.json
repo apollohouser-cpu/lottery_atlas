@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "state": "KS",
-  "retrievedAt": "2026-12-18T05:28:12.363492+00:00",
+  "retrievedAt": "2026-12-18T12:51:19.872781+00:00",
   "reports": [
     {
       "id": "2by2:72789399-7c6e-43b7-a707-9800199b8c44",
@@ -98,47 +98,45 @@
       "scheduleKey": "2-by-2"
     },
     {
-      "id": "keno:3727428",
+      "id": "keno:3727518",
       "family": "Keno",
       "group": "keno",
       "session": "Frequent",
-      "drawNumber": "3727428",
-      "sourceExternalId": "3727428",
+      "drawNumber": "3727518",
+      "sourceExternalId": "3727518",
       "multiplier": null,
-      "sourceDrawTimestamp": "2026-12-18T05:16:00Z",
+      "sourceDrawTimestamp": "2026-12-18T12:24:00Z",
       "sourceDrawingDate": "2026-12-18",
-      "drawDate": "2026-12-17",
+      "drawDate": "2026-12-18",
       "drawTimeZone": "America/Chicago",
       "numbers": [
-        "2",
+        "3",
         "4",
-        "11",
-        "14",
+        "7",
+        "15",
         "16",
-        "18",
-        "21",
-        "23",
-        "30",
+        "20",
+        "24",
         "34",
-        "44",
-        "51",
-        "52",
-        "61",
+        "46",
+        "50",
+        "60",
         "63",
-        "67",
-        "70",
-        "72",
+        "68",
+        "69",
+        "71",
+        "75",
+        "76",
+        "77",
         "80"
       ],
       "specialNumbers": [
-        "45"
+        "10"
       ],
-      "sourceWarnings": [
-        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
-      ],
+      "sourceWarnings": [],
       "sourceNumberOrder": [
         {
-          "value": "2",
+          "value": "3",
           "type": "NORMAL"
         },
         {
@@ -146,11 +144,15 @@
           "type": "NORMAL"
         },
         {
-          "value": "11",
+          "value": "7",
           "type": "NORMAL"
         },
         {
-          "value": "14",
+          "value": "10",
+          "type": "SPECIAL"
+        },
+        {
+          "value": "15",
           "type": "NORMAL"
         },
         {
@@ -158,19 +160,11 @@
           "type": "NORMAL"
         },
         {
-          "value": "18",
+          "value": "20",
           "type": "NORMAL"
         },
         {
-          "value": "21",
-          "type": "NORMAL"
-        },
-        {
-          "value": "23",
-          "type": "NORMAL"
-        },
-        {
-          "value": "30",
+          "value": "24",
           "type": "NORMAL"
         },
         {
@@ -178,23 +172,15 @@
           "type": "NORMAL"
         },
         {
-          "value": "44",
+          "value": "46",
           "type": "NORMAL"
         },
         {
-          "value": "45",
-          "type": "SPECIAL"
-        },
-        {
-          "value": "51",
+          "value": "50",
           "type": "NORMAL"
         },
         {
-          "value": "52",
-          "type": "NORMAL"
-        },
-        {
-          "value": "61",
+          "value": "60",
           "type": "NORMAL"
         },
         {
@@ -202,15 +188,27 @@
           "type": "NORMAL"
         },
         {
-          "value": "67",
+          "value": "68",
           "type": "NORMAL"
         },
         {
-          "value": "70",
+          "value": "69",
           "type": "NORMAL"
         },
         {
-          "value": "72",
+          "value": "71",
+          "type": "NORMAL"
+        },
+        {
+          "value": "75",
+          "type": "NORMAL"
+        },
+        {
+          "value": "76",
+          "type": "NORMAL"
+        },
+        {
+          "value": "77",
           "type": "NORMAL"
         },
         {
@@ -224,59 +222,61 @@
       "scheduleKey": "keno"
     },
     {
-      "id": "keno:3727427",
+      "id": "keno:3727517",
       "family": "Keno",
       "group": "keno",
       "session": "Frequent",
-      "drawNumber": "3727427",
-      "sourceExternalId": "3727427",
+      "drawNumber": "3727517",
+      "sourceExternalId": "3727517",
       "multiplier": null,
-      "sourceDrawTimestamp": "2026-12-18T05:12:00Z",
+      "sourceDrawTimestamp": "2026-12-18T12:20:00Z",
       "sourceDrawingDate": "2026-12-18",
-      "drawDate": "2026-12-17",
+      "drawDate": "2026-12-18",
       "drawTimeZone": "America/Chicago",
       "numbers": [
-        "7",
-        "8",
-        "15",
+        "9",
+        "11",
+        "14",
+        "21",
         "23",
-        "37",
+        "28",
+        "29",
+        "32",
+        "35",
         "42",
-        "43",
-        "46",
+        "45",
         "49",
         "50",
         "53",
-        "54",
-        "61",
-        "62",
         "63",
-        "65",
-        "68",
-        "71",
-        "72"
+        "72",
+        "78",
+        "79",
+        "80"
       ],
       "specialNumbers": [
-        "6"
+        "13"
       ],
-      "sourceWarnings": [
-        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
-      ],
+      "sourceWarnings": [],
       "sourceNumberOrder": [
         {
-          "value": "6",
+          "value": "9",
+          "type": "NORMAL"
+        },
+        {
+          "value": "11",
+          "type": "NORMAL"
+        },
+        {
+          "value": "13",
           "type": "SPECIAL"
         },
         {
-          "value": "7",
+          "value": "14",
           "type": "NORMAL"
         },
         {
-          "value": "8",
-          "type": "NORMAL"
-        },
-        {
-          "value": "15",
+          "value": "21",
           "type": "NORMAL"
         },
         {
@@ -284,7 +284,19 @@
           "type": "NORMAL"
         },
         {
-          "value": "37",
+          "value": "28",
+          "type": "NORMAL"
+        },
+        {
+          "value": "29",
+          "type": "NORMAL"
+        },
+        {
+          "value": "32",
+          "type": "NORMAL"
+        },
+        {
+          "value": "35",
           "type": "NORMAL"
         },
         {
@@ -292,11 +304,7 @@
           "type": "NORMAL"
         },
         {
-          "value": "43",
-          "type": "NORMAL"
-        },
-        {
-          "value": "46",
+          "value": "45",
           "type": "NORMAL"
         },
         {
@@ -312,35 +320,23 @@
           "type": "NORMAL"
         },
         {
-          "value": "54",
-          "type": "NORMAL"
-        },
-        {
-          "value": "61",
-          "type": "NORMAL"
-        },
-        {
-          "value": "62",
-          "type": "NORMAL"
-        },
-        {
           "value": "63",
           "type": "NORMAL"
         },
         {
-          "value": "65",
-          "type": "NORMAL"
-        },
-        {
-          "value": "68",
-          "type": "NORMAL"
-        },
-        {
-          "value": "71",
-          "type": "NORMAL"
-        },
-        {
           "value": "72",
+          "type": "NORMAL"
+        },
+        {
+          "value": "78",
+          "type": "NORMAL"
+        },
+        {
+          "value": "79",
+          "type": "NORMAL"
+        },
+        {
+          "value": "80",
           "type": "NORMAL"
         }
       ],
@@ -1066,42 +1062,40 @@
       "scheduleKey": "powerball"
     },
     {
-      "id": "racetrax:867783",
+      "id": "racetrax:867862",
       "family": "Racetrax",
       "group": "racetrax",
       "session": "Frequent",
-      "drawNumber": "867783",
-      "sourceExternalId": "867783",
-      "multiplier": 3,
-      "sourceDrawTimestamp": "2026-12-18T05:17:00Z",
+      "drawNumber": "867862",
+      "sourceExternalId": "867862",
+      "multiplier": 5,
+      "sourceDrawTimestamp": "2026-12-18T12:24:00Z",
       "sourceDrawingDate": "2026-12-18",
-      "drawDate": "2026-12-17",
+      "drawDate": "2026-12-18",
       "drawTimeZone": "America/Chicago",
       "numbers": [
+        "10",
         "1",
-        "2",
-        "11",
-        "3"
+        "12",
+        "6"
       ],
       "specialNumbers": [],
-      "sourceWarnings": [
-        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
-      ],
+      "sourceWarnings": [],
       "sourceNumberOrder": [
         {
-          "value": "1",
+          "value": "10",
           "type": "FIRST"
         },
         {
-          "value": "2",
+          "value": "1",
           "type": "SECOND"
         },
         {
-          "value": "11",
+          "value": "12",
           "type": "THIRD"
         },
         {
-          "value": "3",
+          "value": "6",
           "type": "FOURTH"
         }
       ],
@@ -1111,42 +1105,40 @@
       "scheduleKey": "racetrax"
     },
     {
-      "id": "racetrax:867782",
+      "id": "racetrax:867861",
       "family": "Racetrax",
       "group": "racetrax",
       "session": "Frequent",
-      "drawNumber": "867782",
-      "sourceExternalId": "867782",
+      "drawNumber": "867861",
+      "sourceExternalId": "867861",
       "multiplier": 1,
-      "sourceDrawTimestamp": "2026-12-18T05:12:00Z",
+      "sourceDrawTimestamp": "2026-12-18T12:20:00Z",
       "sourceDrawingDate": "2026-12-18",
-      "drawDate": "2026-12-17",
+      "drawDate": "2026-12-18",
       "drawTimeZone": "America/Chicago",
       "numbers": [
         "4",
-        "8",
-        "9",
-        "6"
+        "2",
+        "7",
+        "3"
       ],
       "specialNumbers": [],
-      "sourceWarnings": [
-        "Source drawingDate uses the UTC date; local draw date is derived in America/Chicago from the preserved timestamp."
-      ],
+      "sourceWarnings": [],
       "sourceNumberOrder": [
         {
           "value": "4",
           "type": "FIRST"
         },
         {
-          "value": "8",
+          "value": "2",
           "type": "SECOND"
         },
         {
-          "value": "9",
+          "value": "7",
           "type": "THIRD"
         },
         {
-          "value": "6",
+          "value": "3",
           "type": "FOURTH"
         }
       ],
