@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:33:37.049Z",
+  "updatedAt": "2026-12-18T22:07:43.212Z",
   "sourceUrl": "https://www.kylottery.com/apps/draw_games/pastwinning.html",
   "endpoint": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml",
   "coverage": "Latest returned Kentucky draw per reviewed game/session. Power Play is a subset; Double Play and Cash Ball EZ stay separate. Includes both Pick 3 and Pick 4 sessions. Keno, Cash Pop and instant-game layouts are not included. No retailer locations or complete historical claims archive. Source publication dates unavailable. Refresh attempted every six hours; agency publication cadence unconfirmed.",
@@ -731,19 +731,19 @@
     {
       "gameNumber": 16,
       "gameName": "Pick 3",
-      "drawId": 22775,
+      "drawId": 22777,
       "drawingSession": "MIDDAY",
-      "drawDate": "2026-12-17",
+      "drawDate": "2026-12-18",
       "sourcePublicationDate": null,
-      "reportedWinners": 1710,
-      "reportedPayout": 158560,
+      "reportedWinners": 1315,
+      "reportedPayout": 113840,
       "prizeBasis": "Source-listed tier amounts; not verified cash claims or retailer locations.",
       "tiers": [
         [
           "FRONT PAIR",
           "$30",
-          "10",
-          "$300"
+          "6",
+          "$180"
         ],
         [
           "BACK PAIR",
@@ -760,14 +760,14 @@
         [
           "STRAIGHT",
           "$300",
-          "92",
-          "$27,600"
+          "32",
+          "$9,600"
         ],
         [
           "BOX 6",
           "$50",
-          "1,424",
-          "$71,200"
+          "1,131",
+          "$56,550"
         ],
         [
           "BOX 3",
@@ -778,8 +778,8 @@
         [
           "STRAIGHT/BOX 6",
           "$350",
-          "96",
-          "$33,600"
+          "85",
+          "$29,750"
         ],
         [
           "STRAIGHT/BOX 3",
@@ -790,8 +790,8 @@
         [
           "SUPER STRAIGHT 6",
           "$300",
-          "86",
-          "$25,800"
+          "59",
+          "$17,700"
         ],
         [
           "SUPER STRAIGHT 3",
@@ -811,8 +811,8 @@
       "reportedTotals": [
         "Total",
         "",
-        "1,710",
-        "$158,560"
+        "1,315",
+        "$113,840"
       ],
       "tableNote": "Source-listed tier amounts; not verified cash claims or retailer locations."
     },
@@ -907,31 +907,31 @@
     {
       "gameNumber": 17,
       "gameName": "Pick 4",
-      "drawId": 21203,
+      "drawId": 21205,
       "drawingSession": "MIDDAY",
-      "drawDate": "2026-12-17",
+      "drawDate": "2026-12-18",
       "sourcePublicationDate": null,
-      "reportedWinners": 209,
-      "reportedPayout": 196900,
+      "reportedWinners": 84,
+      "reportedPayout": 13400,
       "prizeBasis": "Source-listed tier amounts; not verified cash claims or retailer locations.",
       "tiers": [
         [
           "STRAIGHT",
           "$2,500",
-          "12",
-          "$30,000"
-        ],
-        [
-          "BOX 24",
-          "$100",
           "0",
           "$0"
         ],
         [
+          "BOX 24",
+          "$100",
+          "82",
+          "$8,200"
+        ],
+        [
           "BOX 12",
           "$200",
-          "146",
-          "$29,200"
+          "0",
+          "$0"
         ],
         [
           "BOX 6",
@@ -948,14 +948,14 @@
         [
           "STRAIGHT/BOX 24",
           "$2,600",
-          "0",
-          "$0"
+          "2",
+          "$5,200"
         ],
         [
           "STRAIGHT/BOX 12",
           "$2,700",
-          "51",
-          "$137,700"
+          "0",
+          "$0"
         ],
         [
           "STRAIGHT/BOX 6",
@@ -981,8 +981,8 @@
       "reportedTotals": [
         "Total",
         "",
-        "209",
-        "$196,900"
+        "84",
+        "$13,400"
       ],
       "tableNote": "Source-listed tier amounts; not verified cash claims or retailer locations."
     },
@@ -1944,13 +1944,13 @@
       "GAME_NUMBER": [
         16
       ],
-      "DRAW_ID": 22775,
+      "DRAW_ID": 22777,
       "PAYOUT": "$0",
       "TIER_LIST": [
         [
           {
             "TIER_ID": 1,
-            "TIER_WINNER_COUNT": 10,
+            "TIER_WINNER_COUNT": 6,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 30,
             "TIER_DESCRIPTION": "FRONT PAIR"
@@ -1971,14 +1971,14 @@
           },
           {
             "TIER_ID": 4,
-            "TIER_WINNER_COUNT": 92,
+            "TIER_WINNER_COUNT": 32,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 300,
             "TIER_DESCRIPTION": "STRAIGHT"
           },
           {
             "TIER_ID": 5,
-            "TIER_WINNER_COUNT": 1424,
+            "TIER_WINNER_COUNT": 1131,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 50,
             "TIER_DESCRIPTION": "BOX 6"
@@ -1992,7 +1992,7 @@
           },
           {
             "TIER_ID": 7,
-            "TIER_WINNER_COUNT": 96,
+            "TIER_WINNER_COUNT": 85,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 350,
             "TIER_DESCRIPTION": "STRAIGHT/BOX 6"
@@ -2006,7 +2006,7 @@
           },
           {
             "TIER_ID": 9,
-            "TIER_WINNER_COUNT": 86,
+            "TIER_WINNER_COUNT": 59,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 300,
             "TIER_DESCRIPTION": "SUPER STRAIGHT 6"
@@ -2023,22 +2023,22 @@
       "DRAW_VALUES": [
         {
           "DRAW_NUMBER_POSITION": 1,
-          "DRAW_VALUE": 6
+          "DRAW_VALUE": 1
         },
         {
           "DRAW_NUMBER_POSITION": 2,
-          "DRAW_VALUE": 3
+          "DRAW_VALUE": 7
         },
         {
           "DRAW_NUMBER_POSITION": 3,
-          "DRAW_VALUE": 1
+          "DRAW_VALUE": 4
         }
       ],
       "SPECIAL_ARGS": {
-        "TOTAL_WINNERS": 1710,
-        "TOTAL_PRIZE": "$   158,560"
+        "TOTAL_WINNERS": 1315,
+        "TOTAL_PRIZE": "$   113,840"
       },
-      "DRAW_DATE": 1797483600000,
+      "DRAW_DATE": 1797570000000,
       "GAME_NAME": [
         "PICK3"
       ]
@@ -2152,27 +2152,27 @@
       "GAME_NUMBER": [
         17
       ],
-      "DRAW_ID": 21203,
+      "DRAW_ID": 21205,
       "PAYOUT": "$0",
       "TIER_LIST": [
         [
           {
             "TIER_ID": 1,
-            "TIER_WINNER_COUNT": 12,
+            "TIER_WINNER_COUNT": 0,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 2500,
             "TIER_DESCRIPTION": "STRAIGHT"
           },
           {
             "TIER_ID": 2,
-            "TIER_WINNER_COUNT": 0,
+            "TIER_WINNER_COUNT": 82,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 100,
             "TIER_DESCRIPTION": "BOX 24"
           },
           {
             "TIER_ID": 3,
-            "TIER_WINNER_COUNT": 146,
+            "TIER_WINNER_COUNT": 0,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 200,
             "TIER_DESCRIPTION": "BOX 12"
@@ -2193,14 +2193,14 @@
           },
           {
             "TIER_ID": 6,
-            "TIER_WINNER_COUNT": 0,
+            "TIER_WINNER_COUNT": 2,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 2600,
             "TIER_DESCRIPTION": "STRAIGHT/BOX 24"
           },
           {
             "TIER_ID": 7,
-            "TIER_WINNER_COUNT": 51,
+            "TIER_WINNER_COUNT": 0,
             "TIER_SPECIAL_DRAW": 0,
             "TIER_JACKPOT": 2700,
             "TIER_DESCRIPTION": "STRAIGHT/BOX 12"
@@ -2224,7 +2224,7 @@
       "DRAW_VALUES": [
         {
           "DRAW_NUMBER_POSITION": 1,
-          "DRAW_VALUE": 1
+          "DRAW_VALUE": 6
         },
         {
           "DRAW_NUMBER_POSITION": 2,
@@ -2232,18 +2232,18 @@
         },
         {
           "DRAW_NUMBER_POSITION": 3,
-          "DRAW_VALUE": 3
+          "DRAW_VALUE": 8
         },
         {
           "DRAW_NUMBER_POSITION": 4,
-          "DRAW_VALUE": 0
+          "DRAW_VALUE": 2
         }
       ],
       "SPECIAL_ARGS": {
-        "TOTAL_WINNERS": 209,
-        "TOTAL_PRIZE": "$   196,900"
+        "TOTAL_WINNERS": 84,
+        "TOTAL_PRIZE": "$    13,400"
       },
-      "DRAW_DATE": 1797483600000,
+      "DRAW_DATE": 1797570000000,
       "GAME_NAME": [
         "PICK4"
       ]
@@ -2351,31 +2351,31 @@
     }
   ],
   "aggregateSnapshot": {
-    "updatedAt": "2026-12-18T12:55:46.731Z",
+    "updatedAt": "2026-12-18T22:07:43.212Z",
     "sourceUrl": "https://www.kylottery.com/apps/draw_games/pastwinning.html",
     "cadence": "Atlas refresh attempts every six hours; not a live four-minute results service. Agency publication cadence unconfirmed.",
     "reports": [
       {
         "gameNumber": 22,
         "gameName": "Keno",
-        "drawId": 1443356,
+        "drawId": 1443494,
         "drawDate": "2026-12-18",
         "drawTime": null,
         "sourcePublicationDate": null,
-        "reportedWinners": 16,
-        "reportedPayout": 40,
+        "reportedWinners": 102,
+        "reportedPayout": 220,
         "tiers": null,
         "coverage": "Source-reported totals for this draw only. Prize tiers, exact draw time and retailer locations are unavailable in this response. These totals cannot be independently reconciled against tiers. Not a daily total, complete history or live feed."
       },
       {
         "gameNumber": 19,
         "gameName": "Cash Pop",
-        "drawId": 774749,
+        "drawId": 774887,
         "drawDate": "2026-12-18",
         "drawTime": null,
         "sourcePublicationDate": null,
-        "reportedWinners": 0,
-        "reportedPayout": 0,
+        "reportedWinners": 3,
+        "reportedPayout": 55,
         "tiers": null,
         "coverage": "Source-reported totals for this draw only. Prize tiers, exact draw time and retailer locations are unavailable in this response. These totals cannot be independently reconciled against tiers. Not a daily total, complete history or live feed."
       }
@@ -2385,30 +2385,30 @@
         "GAME_NUMBER": [
           22
         ],
-        "DRAW_ID": 1443356,
+        "DRAW_ID": 1443494,
         "TIER_LIST": [
           []
         ],
         "DRAW_VALUES": [
           {
             "DRAW_NUMBER_POSITION": 1,
-            "DRAW_VALUE": 9
+            "DRAW_VALUE": 3
           },
           {
             "DRAW_NUMBER_POSITION": 2,
-            "DRAW_VALUE": 10
+            "DRAW_VALUE": 9
           },
           {
             "DRAW_NUMBER_POSITION": 3,
-            "DRAW_VALUE": 11
+            "DRAW_VALUE": 14
           },
           {
             "DRAW_NUMBER_POSITION": 4,
-            "DRAW_VALUE": 18
+            "DRAW_VALUE": 15
           },
           {
             "DRAW_NUMBER_POSITION": 5,
-            "DRAW_VALUE": 20
+            "DRAW_VALUE": 23
           },
           {
             "DRAW_NUMBER_POSITION": 6,
@@ -2416,19 +2416,19 @@
           },
           {
             "DRAW_NUMBER_POSITION": 7,
-            "DRAW_VALUE": 26
+            "DRAW_VALUE": 34
           },
           {
             "DRAW_NUMBER_POSITION": 8,
-            "DRAW_VALUE": 29
+            "DRAW_VALUE": 38
           },
           {
             "DRAW_NUMBER_POSITION": 9,
-            "DRAW_VALUE": 42
+            "DRAW_VALUE": 39
           },
           {
             "DRAW_NUMBER_POSITION": 10,
-            "DRAW_VALUE": 45
+            "DRAW_VALUE": 41
           },
           {
             "DRAW_NUMBER_POSITION": 11,
@@ -2436,47 +2436,47 @@
           },
           {
             "DRAW_NUMBER_POSITION": 12,
-            "DRAW_VALUE": 51
-          },
-          {
-            "DRAW_NUMBER_POSITION": 13,
             "DRAW_VALUE": 57
           },
           {
+            "DRAW_NUMBER_POSITION": 13,
+            "DRAW_VALUE": 58
+          },
+          {
             "DRAW_NUMBER_POSITION": 14,
-            "DRAW_VALUE": 61
+            "DRAW_VALUE": 59
           },
           {
             "DRAW_NUMBER_POSITION": 15,
-            "DRAW_VALUE": 66
+            "DRAW_VALUE": 60
           },
           {
             "DRAW_NUMBER_POSITION": 16,
-            "DRAW_VALUE": 68
+            "DRAW_VALUE": 65
           },
           {
             "DRAW_NUMBER_POSITION": 17,
-            "DRAW_VALUE": 70
+            "DRAW_VALUE": 66
           },
           {
             "DRAW_NUMBER_POSITION": 18,
-            "DRAW_VALUE": 71
+            "DRAW_VALUE": 67
           },
           {
             "DRAW_NUMBER_POSITION": 19,
-            "DRAW_VALUE": 74
+            "DRAW_VALUE": 71
           },
           {
             "DRAW_NUMBER_POSITION": 20,
-            "DRAW_VALUE": 76
+            "DRAW_VALUE": 73
           }
         ],
         "DRAW_DATE": 1797570000000,
         "SPECIAL_ARGS": {
           "MULTIPLIER": 2,
-          "BULLSEYE": 70,
-          "TOTAL_WINNERS": 16,
-          "TOTAL_PRIZE": "$     40.00"
+          "BULLSEYE": 38,
+          "TOTAL_WINNERS": 102,
+          "TOTAL_PRIZE": "$    220.00"
         },
         "GAME_NAME": [
           "KENO"
@@ -2486,19 +2486,19 @@
         "GAME_NUMBER": [
           19
         ],
-        "DRAW_ID": 774749,
+        "DRAW_ID": 774887,
         "TIER_LIST": [
           []
         ],
         "DRAW_VALUES": [
           {
             "DRAW_NUMBER_POSITION": 1,
-            "DRAW_VALUE": 7
+            "DRAW_VALUE": 13
           }
         ],
         "SPECIAL_ARGS": {
-          "TOTAL_WINNERS": 0,
-          "TOTAL_PRIZE": "$      0.00"
+          "TOTAL_WINNERS": 3,
+          "TOTAL_PRIZE": "$     55.00"
         },
         "DRAW_DATE": 1797570000000,
         "GAME_NAME": [
