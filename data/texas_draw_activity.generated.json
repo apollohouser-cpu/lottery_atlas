@@ -1,6 +1,6 @@
 {
   "source": "Texas Lottery official draw-specific Where Sold tables",
-  "updatedAt": "2026-12-18T22:14:34.734Z",
+  "updatedAt": "2026-12-19T05:29:43.272Z",
   "sourceLastUpdated": "2026-12-18T12:00:00.000Z",
   "coverage": "2026 draw pages inspected through the latest source date. Only published Where Sold rows with one exact verified address join are mapped. Other prize tiers and unmatched locations are not mapped; no complete statewide retailer winner count is implied. Dates are draw dates, not claim dates. Prizes are source-listed amounts, not verified cash payouts.",
   "activities": [
@@ -3315,6 +3315,24 @@
       "prizeAmount": 25000,
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402796.html",
       "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-17"
+    },
+    {
+      "id": "tx-draw-6de0d68bd9f146d166bf226f",
+      "latitude": 27.835356244916,
+      "longitude": -97.567825583328,
+      "city": "CORPUS CHRISTI",
+      "county": "Nueces",
+      "state": "TX",
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "retailerName": "TIMES MARKET #21",
+      "retailerAddress": "10221 LEOPARD ST, CORPUS CHRISTI, TX 78410",
+      "coordinateSource": "U.S. Census Geocoder exact address match",
+      "drawDate": "2026-12-18T12:00:00.000Z",
+      "winningTickets": 1,
+      "prizeAmount": 25000,
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402797.html",
+      "sourceLabel": "Official Texas Lottery Where Sold · 5 of 5 · draw 2026-12-18"
     }
   ],
   "excluded": [
@@ -9916,6 +9934,14 @@
       "gameName": "Cash Five",
       "date": "2026-12-17",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402796.html",
+      "sourceRows": 1,
+      "mappedRows": 1
+    },
+    {
+      "game": "state-draw",
+      "gameName": "Cash Five",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/Cash_Five/Winning_Numbers/details.html_1158402797.html",
       "sourceRows": 1,
       "mappedRows": 1
     },
@@ -19556,6 +19582,22 @@
       "gameName": "All or Nothing",
       "date": "2026-12-18",
       "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_1744943081.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_477130027.html",
+      "sourceRows": 0,
+      "mappedRows": 0
+    },
+    {
+      "game": "state-draw",
+      "gameName": "All or Nothing",
+      "date": "2026-12-18",
+      "sourceUrl": "https://www.texaslottery.com/export/sites/lottery/Games/All_or_Nothing/Winning_Numbers/details.html_66639653.html",
       "sourceRows": 0,
       "mappedRows": 0
     },
