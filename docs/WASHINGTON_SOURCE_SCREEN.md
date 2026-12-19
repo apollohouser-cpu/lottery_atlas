@@ -125,3 +125,15 @@ This does not activate Washington development or change South Carolina priority.
 ## October 3 correspondence follow-through
 
 Acknowledged receipt of the September retailer workbook without claiming content review or complete fulfillment. January 18, 2027 remains the estimated remaining response date. Workbook audit remains pending; no fees authorized. Gmail confirmed sent in the existing thread: 1a1008e389cfc3d3.
+
+## December 18 — Box delivery proposed
+
+Washington began receiving responses from its vendor and proposed Box because
+of the volume of records. The attachment contained access instructions only.
+The original thread and prior Sent replies were checked. A reply requesting a
+no-cost Box invitation was confirmed in Sent. No fees or paid work were authorized.
+
+The invitation and remaining records are pending. The instructions describe
+account verification and two-factor authentication. No account was created.
+January 18, 2027 remains the last estimated response date. The agency supplied
+no new deadline. Audit the files privately when received.
