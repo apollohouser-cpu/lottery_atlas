@@ -1656,3 +1656,23 @@ profile expires December 25, 2026 at 23:37:53 UTC. Private evidence is in
 
 Connecticut physical observations and native cache verification remain pending.
 All four broader beta gates remain open.
+
+## December 20 — iPhone feed update
+
+The owner iPhone received the Lottery Atlas release built from 19b5857 over
+USB. Signature verification, in-place installation and command-line launch
+succeeded. All 109 checked bundled data files matched the checkout. Both
+Connecticut assets were unchanged. The signing profile still expires December
+25 at 23:37:53 UTC.
+
+The December 20 05:21 UTC refresh retained the prior files for 17 states
+after source or validation failures. Those files matched the preceding
+revision byte for byte. The owner has already been informed.
+
+Draw Atlas also installed and launched with the reviewed catalog. The update
+includes South Carolina and Powerball through December 19 and Mega Millions
+through December 18. Its renewed profile expires December 27 at 07:17:53 UTC.
+
+Connecticut physical testing and native cache verification remain pending.
+Wait for the owner to report opening Connecticut online before checking the
+cache again. All four broader beta gates remain open.
