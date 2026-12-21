@@ -640,3 +640,16 @@ intervention is actual physical checklist observations or an available authorize
 physical UI control path. The existing checklist in CONNECTICUT_ACCEPTANCE.md
 remains authoritative; do not repeat installation, trust, Delaware checks or
 activate a successor. All four broader beta gates remain open.
+
+## December 21 — local cache regression check
+
+The deployed coverage file matched the bundled release byte for byte.
+A new test writes the reviewed release to a temporary file, recreates the
+loader, and checks offline, truncated and altered responses. Each failure
+retained the file without rewriting it and preserved the November 22
+observation date and November 21 Scratch source date.
+
+All 60 Connecticut tooling tests and 25 Flutter tests passed, including
+the two local presentation checks with the reviewed candidate. The file
+test uses desktop storage. Physical iOS navigation, Larger Text, offline
+restart, failed refresh and native cache verification remain open.

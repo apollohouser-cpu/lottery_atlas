@@ -24,6 +24,52 @@ void main() {
     },
   );
 
+  test(
+    'reviewed Connecticut release survives restart and failed refreshes on disk',
+    () async {
+      final release = await File(
+        'docs/connecticut_coverage.json',
+      ).readAsString();
+      final bundle = await File(
+        'data/connecticut_coverage.generated.json',
+      ).readAsString();
+      expect(release, bundle);
+      final directory = await Directory.systemTemp.createTemp('ct-coverage-');
+      addTearDown(() => directory.delete(recursive: true));
+      final file = File('${directory.path}/coverage.json');
+      var writes = 0;
+      ConnecticutCoverageLoader restart(Future<String> Function() fetch) =>
+          ConnecticutCoverageLoader(
+            reviewedSha256: ConnecticutCoverageLoader.releasedSha256,
+            readBundle: () async => bundle,
+            readCache: () async =>
+                await file.exists() ? await file.readAsString() : null,
+            writeCache: (value) async {
+              writes++;
+              await file.writeAsString(value, flush: true);
+            },
+            fetchRemote: fetch,
+          );
+
+      final online = await restart(() async => release).load();
+      expect(online.origin, 'remote');
+      expect(online.persistenceFailed, isFalse);
+      for (final fetch in <Future<String> Function()>[
+        () async => throw const SocketException('offline'),
+        () async => release.substring(0, release.length ~/ 2),
+        () async => '$release ',
+      ]) {
+        final retained = await restart(fetch).load();
+        expect(retained.origin, 'cache');
+        expect(retained.refreshFailed, isTrue);
+        expect(retained.data['observedDate'], '2026-11-22');
+        expect(retained.data['scratchCatalog']['sourceDate'], '2026-11-21');
+        expect(await file.readAsString(), release);
+        expect(writes, 1);
+      }
+    },
+  );
+
   // Synthetic transport fixture only; no Connecticut source claims or release.
   final raw = jsonEncode({
     'schemaVersion': 1,
