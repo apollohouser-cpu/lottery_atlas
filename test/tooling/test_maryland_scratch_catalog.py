@@ -1,7 +1,9 @@
 import importlib.util
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 import unittest
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location('md', Path(__file__).resolve().parents[2] / 'tooling/import_maryland_scratch_catalog.py')
 m = importlib.util.module_from_spec(spec)
@@ -53,6 +55,22 @@ class MarylandTest(unittest.TestCase):
                     '<ul>' + card() + card() + '</ul>']:
             with self.subTest(raw=raw), self.assertRaises(ValueError):
                 m.parse_catalog(raw, TODAY)
+
+    def test_duplicate_cash_tiers_leave_published_bytes_and_dates_intact(self):
+        raw = card().replace('250.00 (SPIN)', '$250').encode()
+        with TemporaryDirectory() as folder:
+            target = Path(folder) / 'catalog.json'
+            prior = b'{"catalogs":[{"sourceDate":"2026-09-19"}]}\n'
+            target.write_bytes(prior)
+            with patch('sys.argv', ['importer', str(target)]), \
+                    patch.object(m, 'datetime', wraps=datetime) as clock, \
+                    patch.object(m.subprocess, 'run') as fetch:
+                clock.now.return_value = datetime(2026, 9, 21)
+                fetch.return_value.stdout = raw
+                with self.assertRaisesRegex(ValueError, 'Duplicate tier label'):
+                    m.main()
+            self.assertEqual(target.read_bytes(), prior)
+            self.assertFalse(target.with_suffix('.tmp').exists())
 
     def test_changed_schema_dates_and_prize_labels_rejected(self):
         for raw in [card().replace('Remaining*', 'Claimed'),

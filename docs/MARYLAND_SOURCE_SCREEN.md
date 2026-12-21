@@ -126,3 +126,12 @@ These are agency-identified alternatives, not newly audited/imported draw report
 or retailer-level claims. The previously delivered directory still requires a
 private content audit. No further duplicate clarification is needed; public-source
 implementation can proceed in its assigned state scope without paying for records.
+
+## December 21, 2026 — Scratch inventory retained
+
+The [official finder](https://www.mdlottery.com/games/scratch-offs/) showed
+two $50 rows with different starting and remaining counts for Multiply Your
+Money (game 805) in its December 20 inventory. An isolated retry reproduced
+the duplicate label. The importer rejected the update without combining
+or relabeling either row. The December 19 Maryland file remained byte-for-byte
+unchanged, and the combined catalog retained the same Maryland data.
