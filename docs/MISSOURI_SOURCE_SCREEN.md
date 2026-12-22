@@ -840,3 +840,10 @@ The December 22 00:57 UTC refresh retained the prior Missouri reports,
 Scratch catalog and winning-ticket totals byte for byte. Separate checks of
 the Scratch catalog and Show Me Cash totals passed. The Cash Pop mismatch
 still prevents publishing a new Missouri snapshot.
+
+## December 22, 2026 — Cash Pop refresh recovered
+
+The replacement refresh passed the existing date and session checks
+and published 28 reports. The two Early Bird reports cover December 21
+and 22. No mismatched Prime Time row was relabeled. This successful
+refresh does not establish that future requests will always match.

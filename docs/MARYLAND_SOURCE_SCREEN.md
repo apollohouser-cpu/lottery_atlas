@@ -135,3 +135,10 @@ Money (game 805) in its December 20 inventory. An isolated retry reproduced
 the duplicate label. The importer rejected the update without combining
 or relabeling either row. The December 19 Maryland file remained byte-for-byte
 unchanged, and the combined catalog retained the same Maryland data.
+
+## December 22, 2026 — Scratch refresh recovered
+
+The replacement refresh published the December 21 inventory. Game 805
+again lists separate $50,000 and $50 tiers, each once. The original
+validation passed without assigning a value to either ambiguous December
+20 row. The live combined catalog matched the published file.
