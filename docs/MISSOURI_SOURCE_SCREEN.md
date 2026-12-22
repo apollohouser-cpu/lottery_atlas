@@ -827,3 +827,16 @@ Nine states are ready for supported-coverage testing; 36 lottery states remain.
 No successor is activated in this acceptance. Select the next state from the
 readiness ledger with a fresh explicit deadline; continue independent mobile
 beta preparation. This does not approve national public release.
+
+## December 21, 2026 — Cash Pop session mismatch recurred
+
+The December 21 Early Bird request returned a report headed Prime Time.
+The type-first query, date-first query and form submission all returned
+the wrong session on recheck. The October workaround therefore cannot
+guarantee the requested session. The printed date and session checks remain
+in force. No rows were reassigned and no missing counts were inferred.
+
+The December 22 00:57 UTC refresh retained the prior Missouri reports,
+Scratch catalog and winning-ticket totals byte for byte. Separate checks of
+the Scratch catalog and Show Me Cash totals passed. The Cash Pop mismatch
+still prevents publishing a new Missouri snapshot.
