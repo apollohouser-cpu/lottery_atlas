@@ -137,3 +137,11 @@ The invitation and remaining records are pending. The instructions describe
 account verification and two-factor authentication. No account was created.
 January 18, 2027 remains the last estimated response date. The agency supplied
 no new deadline. Audit the files privately when received.
+
+## December 21 — Box invitation received
+
+Washington reported sending documents through Box and asked for confirmation.
+The invitation arrived separately. A reply confirmed receipt of the invitation
+only, and the original thread shows it in Sent. Access to the shared folder,
+file retrieval and private content review remain pending. No records have been
+integrated from this notice. The agency provided no revised deadline or fee.
