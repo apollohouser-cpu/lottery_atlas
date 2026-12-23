@@ -65,3 +65,11 @@ resubmission or reply was made. Existing public-source coverage remains
 unchanged. The complete notification thread is retained privately under
 work/agency_email_checks/indiana_20261116; private portal links and identifiers
 are not published.
+
+## December 22, 2026 — future on-sale dates
+
+The official table listed games 2647, 2648 and 2649 with January 5, 2027
+on-sale dates. None appeared in the previous inventory. The scheduled
+refresh retained the previous file byte for byte and an isolated retry
+reproduced the future-date rejection. The source verification date remains
+unknown. Do not treat these listings as current retail availability.

@@ -847,3 +847,10 @@ The replacement refresh passed the existing date and session checks
 and published 28 reports. The two Early Bird reports cover December 21
 and 22. No mismatched Prime Time row was relabeled. This successful
 refresh does not establish that future requests will always match.
+
+## December 22, 2026 — evening refresh retained
+
+The 23:26 UTC refresh preserved all three Missouri files from the earlier
+successful refresh. An isolated retry reproduced a Cash Pop date or session
+mismatch. Show Me Cash totals and the Scratch catalog validated separately.
+The earlier recovery remains valid for that snapshot only.
