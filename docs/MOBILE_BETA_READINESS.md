@@ -1693,3 +1693,10 @@ screen test for North Carolina Pick 3, North Carolina and Texas Scratch
 entries sharing a synthetic ID, and an unknown state. This verifies the
 navigation request. Check the resulting map and restart behavior on the
 next physical build. No installation or device acceptance is claimed.
+
+A follow-up Flutter widget test exercised the full Favorites-to-map path at
+390 × 844. From South Carolina it opened North Carolina Pick 3, Texas Scratch
+and North Carolina Pick 3 again. Each visit left exactly the expected synthetic
+record in the map ranking snapshot, despite same-name records in both states
+and other games in both categories. The test client blocks network tiles.
+This adds local routing evidence only. Physical checks remain pending.
