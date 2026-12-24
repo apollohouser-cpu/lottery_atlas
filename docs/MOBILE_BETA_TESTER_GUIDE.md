@@ -1,20 +1,22 @@
 # Lottery Atlas mobile beta tester guide — draft
 
-Prepared October 7, 2026. Distribution is not yet open. This guide becomes an
-invitation only after a signed build passes mobile acceptance and a verified
-installation link and feedback destination are added. No tester invitation has
-been sent. October 20–27 is a provisional planning window, not a launch promise.
+Updated December 23, 2026. This is a planning draft. Distribution remains
+closed. The owner’s private iPhone build is for development testing only.
 
 ## What to test
 
 Lottery Atlas helps explore available lottery reports, catalogs and retailer
-information with source dates and coverage limits. Supported state coverage has
-been accepted for Texas, Kentucky, South Carolina, Virginia, New York, Ohio,
-Colorado, Oregon, Missouri, North Carolina, Louisiana, Kansas, Nebraska, South
-Dakota and Iowa (15 states as of October 22). Broader phone testing and signed
-distribution remain separate requirements.
-Other states are unfinished; their presence on the map is not evidence that
-national coverage is complete. Ten-year history is outside this beta scope.
+information with source dates and coverage limits. As of December 23, the
+following 23 states have accepted coverage within their documented limits.
+
+Arizona, Colorado, Delaware, Idaho, Iowa, Kansas, Kentucky, Louisiana,
+Missouri, Montana, Nebraska, New Mexico, New York, North Carolina, North
+Dakota, Ohio, Oklahoma, Oregon, South Carolina, South Dakota, Texas,
+Virginia, and Wyoming.
+
+Connecticut is awaiting physical verification. Keep its owner checks separate
+from the future beta sessions below. Map visibility alone does not establish
+coverage. Ten-year history is outside this beta scope.
 
 Read the source and scope notes for each screen. An empty result describes the
 selected data and filters; it does not prove that there were no statewide wins.
@@ -34,6 +36,26 @@ Use synthetic ticket numbers and labels when testing saved entries. Keep real
 tickets, account details and private correspondence out of screenshots and
 feedback. Use the designated beta installation route once supplied; the earlier
 unsigned iOS build and debug-signed Android release archive are not beta releases.
+
+## Cross-state phone session
+
+Use the same build throughout this route. Record a pass, failure or untested
+result for each transition. If a source is unavailable, record the displayed
+date and fallback separately from whether the navigation worked.
+
+| Transition | What to check |
+| --- | --- |
+| Texas to South Carolina | Choose a Texas county and a month. Switch states and inspect the timeline and Top Five. Check that no Texas county or entries carry over. Sparse South Carolina activity does not establish zero wins. |
+| South Carolina to Kansas | Open Pick 3, switch between Midday and Evening, and return from the official source. Check the state, session and date together. |
+| Kansas to Iowa | Switch from a drawing to Scratch, then inspect InstaPlay and PullTab. Check the product label and source date on each detail screen, including after rotation. |
+| Iowa to Missouri | Leave the inventory and open the directory. Check the two-city coverage note and return from the wider search. No Iowa filter should restrict the directory. |
+| Missouri back to Texas | Reopen the original month and county. Compare the labels and dates with the first observation. Note any refresh before comparing counts. |
+
+Use a synthetic saved entry for the restart and deletion checks below. Switch
+states before reopening it and confirm its game identity. Delete only the test
+entry, restart again and confirm that other saved entries are still present.
+Keep a separate record for each device and build. These checks cover shared
+phone behavior and do not change state acceptance decisions.
 
 ## First-session checklist
 
@@ -89,7 +111,7 @@ landscape, persistence, enlarged text and network recovery still need evidence;
 this list is a test handoff, not a claim they passed. Use the first-session
 checklist above for accepted-state mobile testing as well.
 
-## Current Iowa reading path — October 22
+## Historical Iowa reading path — October 22
 
 Iowa is accepted for bounded draws and separate Scratch, InstaPlay and PullTab
 inventories. Use the fixed Previous page and Next page buttons to read long
