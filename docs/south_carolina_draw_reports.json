@@ -1,6 +1,6 @@
 {
   "state": "SC",
-  "retrievedAt": "2026-12-23T23:09:30.766947+00:00",
+  "retrievedAt": "2026-12-24T06:23:01.712879+00:00",
   "coverage": "Recent official SC statewide reports for all seven supported draw games, with variants and sessions preserved. Not retailer claims.",
   "reports": [
     {
@@ -630,6 +630,54 @@
     },
     {
       "gameName": "Palmetto Cash 5",
+      "drawDate": "2026-12-23",
+      "drawingSession": null,
+      "sourceUrl": "https://www.sceducationlottery.com/Games/PalmettoCash5",
+      "sourcePublicationDate": null,
+      "headers": [
+        "Match",
+        "Prizes",
+        "Winners",
+        "Total"
+      ],
+      "tiers": [
+        [
+          "Match 5",
+          "Jackpot",
+          "0",
+          "0"
+        ],
+        [
+          "Match 4",
+          "$300",
+          "16",
+          "16"
+        ],
+        [
+          "Match 3",
+          "$5",
+          "463",
+          "463"
+        ],
+        [
+          "Match 2",
+          "$1",
+          "5,376",
+          "5,376"
+        ]
+      ],
+      "reportedTotals": [
+        "Total Winning Tickets",
+        "",
+        "5,855",
+        "5,855"
+      ],
+      "reportedWinners": 5855,
+      "reportedPayout": null,
+      "tableNote": "Source-listed tier amounts retained. Multiplier distribution and exact payout are not supplied; winner and total columns are not added together. Statewide only; no retailer or county allocation. Do not add to claim counts."
+    },
+    {
+      "gameName": "Palmetto Cash 5",
       "drawDate": "2026-12-22",
       "drawingSession": null,
       "sourceUrl": "https://www.sceducationlottery.com/Games/PalmettoCash5",
@@ -773,52 +821,25 @@
       "tableNote": "Source-listed tier amounts retained. Multiplier distribution and exact payout are not supplied; winner and total columns are not added together. Statewide only; no retailer or county allocation. Do not add to claim counts."
     },
     {
-      "gameName": "Palmetto Cash 5",
-      "drawDate": "2026-12-19",
-      "drawingSession": null,
-      "sourceUrl": "https://www.sceducationlottery.com/Games/PalmettoCash5",
+      "gameName": "CASH POP",
+      "drawDate": "2026-12-23",
+      "drawingSession": "Evening",
+      "sourceUrl": "https://www.sceducationlottery.com/Games/CashPOP",
       "sourcePublicationDate": null,
       "headers": [
-        "Match",
-        "Prizes",
-        "Winners",
-        "Total"
+        "Scope",
+        "Reported winners",
+        "Reported payout"
       ],
-      "tiers": [
-        [
-          "Match 5",
-          "Jackpot",
-          "0",
-          "0"
-        ],
-        [
-          "Match 4",
-          "$300",
-          "11",
-          "11"
-        ],
-        [
-          "Match 3",
-          "$5",
-          "356",
-          "356"
-        ],
-        [
-          "Match 2",
-          "$1",
-          "4,427",
-          "4,427"
-        ]
-      ],
+      "tiers": [],
       "reportedTotals": [
-        "Total Winning Tickets",
-        "",
-        "4,794",
-        "4,794"
+        "Session total",
+        "4,259",
+        "$188,887.00"
       ],
-      "reportedWinners": 4794,
-      "reportedPayout": null,
-      "tableNote": "Source-listed tier amounts retained. Multiplier distribution and exact payout are not supplied; winner and total columns are not added together. Statewide only; no retailer or county allocation. Do not add to claim counts."
+      "reportedWinners": 4259,
+      "reportedPayout": 188887.0,
+      "tableNote": "Official statewide session totals only; no actual prize-tier breakdown or retailer allocation. Odds tables are not winner counts. Do not add to claim records."
     },
     {
       "gameName": "CASH POP",
@@ -926,25 +947,98 @@
       "tableNote": "Official statewide session totals only; no actual prize-tier breakdown or retailer allocation. Odds tables are not winner counts. Do not add to claim records."
     },
     {
-      "gameName": "CASH POP",
-      "drawDate": "2026-12-20",
-      "drawingSession": "Evening",
-      "sourceUrl": "https://www.sceducationlottery.com/Games/CashPOP",
+      "gameName": "Powerball",
+      "drawDate": "2026-12-23",
+      "drawingSession": null,
+      "sourceUrl": "https://www.sceducationlottery.com/Games/Powerball",
       "sourcePublicationDate": null,
       "headers": [
-        "Scope",
-        "Reported winners",
-        "Reported payout"
+        "Match",
+        "Powerball\u00ae Winners Without PowerPlay\u00ae",
+        "Powerball\u00ae Winners with PowerPlay\u00ae (x2)",
+        "Double Play\u00ae Winners",
+        "Total Winners"
       ],
-      "tiers": [],
+      "tiers": [
+        [
+          "Jackpot(Match 5 + Powerball\u00ae)",
+          "0",
+          "--",
+          "0",
+          "0"
+        ],
+        [
+          "Match 5",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Match 4 + Powerball\u00ae",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "Match 4",
+          "0",
+          "1",
+          "1",
+          "2"
+        ],
+        [
+          "Match 3 + Powerball\u00ae",
+          "5",
+          "3",
+          "4",
+          "12"
+        ],
+        [
+          "Match 3",
+          "160",
+          "110",
+          "88",
+          "358"
+        ],
+        [
+          "Match 2 + Powerball\u00ae",
+          "120",
+          "80",
+          "70",
+          "270"
+        ],
+        [
+          "Match 1 + Powerball\u00ae",
+          "1,041",
+          "741",
+          "568",
+          "2,350"
+        ],
+        [
+          "Match Powerball\u00ae Only",
+          "2,905",
+          "2,002",
+          "1,481",
+          "6,388"
+        ]
+      ],
       "reportedTotals": [
-        "Session total",
-        "1,634",
-        "$57,730.00"
+        "Total Winning Tickets",
+        "4,232",
+        "2,937",
+        "2,212",
+        "9,381"
       ],
-      "reportedWinners": 1634,
-      "reportedPayout": 57730.0,
-      "tableNote": "Official statewide session totals only; no actual prize-tier breakdown or retailer allocation. Odds tables are not winner counts. Do not add to claim records."
+      "reportedWinners": 9381,
+      "reportedPayout": null,
+      "tableNote": "Base play, Power Play and Double Play are separate source columns. The published combined total includes Double Play; it is not a base Powerball-only count. Jackpot Power Play dash means not applicable. Exact payout is not supplied. Statewide only; no retailer or county allocation. Do not add to claim counts.",
+      "variantWinners": {
+        "base": 4232,
+        "powerPlay": 2937,
+        "doublePlay": 2212
+      }
     },
     {
       "gameName": "Powerball",
@@ -1323,97 +1417,107 @@
       }
     },
     {
-      "gameName": "Powerball",
-      "drawDate": "2026-12-12",
-      "drawingSession": null,
-      "sourceUrl": "https://www.sceducationlottery.com/Games/Powerball",
+      "gameName": "Pick 3 Plus FIREBALL",
+      "drawDate": "2026-12-23",
+      "drawingSession": "Evening",
+      "sourceUrl": "https://www.sceducationlottery.com/Games/Pick3",
       "sourcePublicationDate": null,
       "headers": [
-        "Match",
-        "Powerball\u00ae Winners Without PowerPlay\u00ae",
-        "Powerball\u00ae Winners with PowerPlay\u00ae (x2)",
-        "Double Play\u00ae Winners",
-        "Total Winners"
+        "Play Type",
+        "Base Game Winners",
+        "Base Game Odds",
+        "Fireball Winners",
+        "Fireball Odds",
+        "Total"
       ],
       "tiers": [
         [
-          "Jackpot(Match 5 + Powerball\u00ae)",
+          "Straight",
+          "139",
+          "1 in 1,000",
+          "8",
+          "1 in 333",
+          "147"
+        ],
+        [
+          "3-Way Box",
           "0",
-          "--",
+          "1 in 333",
           "0",
+          "1 in 122",
           "0"
         ],
         [
-          "Match 5",
+          "6-Way Box",
+          "697",
+          "1 in 167",
+          "214",
+          "1 in 62",
+          "911"
+        ],
+        [
+          "Straight/Box 3-Way",
           "0",
+          "1 in 333",
           "0",
-          "0",
+          "1 in 122",
           "0"
         ],
         [
-          "Match 4 + Powerball\u00ae",
+          "Straight/Box 6-Way",
+          "89",
+          "1 in 167",
+          "32",
+          "1 in 62",
+          "121"
+        ],
+        [
+          "3-Way Combo",
           "0",
+          "1 in 333",
           "0",
-          "0",
+          "1 in 122",
           "0"
         ],
         [
-          "Match 4",
-          "4",
-          "2",
-          "3",
-          "9"
+          "6-Way Combo",
+          "94",
+          "1 in 167",
+          "11",
+          "1 in 62",
+          "105"
         ],
         [
-          "Match 3 + Powerball\u00ae",
-          "9",
-          "6",
-          "3",
-          "18"
+          "Front Pair",
+          "13",
+          "1 in 100",
+          "0",
+          "1 in 36",
+          "13"
         ],
         [
-          "Match 3",
-          "171",
-          "122",
-          "96",
-          "389"
-        ],
-        [
-          "Match 2 + Powerball\u00ae",
-          "146",
-          "110",
-          "99",
-          "355"
-        ],
-        [
-          "Match 1 + Powerball\u00ae",
-          "1,132",
-          "810",
-          "664",
-          "2,606"
-        ],
-        [
-          "Match Powerball\u00ae Only",
-          "2,631",
-          "2,118",
-          "1,573",
-          "6,322"
+          "Back Pair",
+          "0",
+          "1 in 100",
+          "1",
+          "1 in 36",
+          "1"
         ]
       ],
       "reportedTotals": [
-        "Total Winning Tickets",
-        "4,093",
-        "3,168",
-        "2,438",
-        "9,699"
+        "Total",
+        "1,032",
+        "",
+        "266",
+        "",
+        "1,298"
       ],
-      "reportedWinners": 9699,
+      "reportedWinners": 1298,
       "reportedPayout": null,
-      "tableNote": "Base play, Power Play and Double Play are separate source columns. The published combined total includes Double Play; it is not a base Powerball-only count. Jackpot Power Play dash means not applicable. Exact payout is not supplied. Statewide only; no retailer or county allocation. Do not add to claim counts.",
+      "tableNote": "Source winner counts are based on 50-cent wagers, not verified distinct tickets. Base and FIREBALL counts are separate; odds are not prize amounts. Payout is not supplied. Statewide only; no retailer or county allocation. Do not add to claim counts.",
       "variantWinners": {
-        "base": 4093,
-        "powerPlay": 3168,
-        "doublePlay": 2438
+        "base": 1032,
+        "fireball": 266
       }
     },
     {
@@ -1937,10 +2041,10 @@
       }
     },
     {
-      "gameName": "Pick 3 Plus FIREBALL",
-      "drawDate": "2026-12-20",
+      "gameName": "Pick 4 Plus FIREBALL",
+      "drawDate": "2026-12-23",
       "drawingSession": "Evening",
-      "sourceUrl": "https://www.sceducationlottery.com/Games/Pick3",
+      "sourceUrl": "https://www.sceducationlottery.com/Games/Pick4",
       "sourcePublicationDate": null,
       "headers": [
         "Play Type",
@@ -1953,91 +2057,123 @@
       "tiers": [
         [
           "Straight",
-          "261",
-          "1 in 1,000",
-          "8",
-          "1 in 333",
-          "269"
+          "2",
+          "1 in 10,000",
+          "2",
+          "1 in 2,500",
+          "4"
         ],
         [
-          "3-Way Box",
+          "4-Way Box",
           "0",
-          "1 in 333",
+          "1 in 2,500",
           "0",
-          "1 in 122",
+          "1 in 699",
           "0"
         ],
         [
           "6-Way Box",
-          "942",
-          "1 in 167",
-          "185",
-          "1 in 62",
-          "1,127"
+          "0",
+          "1 in 1,667",
+          "0",
+          "1 in 472",
+          "0"
         ],
         [
-          "Straight/Box 3-Way",
+          "12-Way Box",
           "0",
-          "1 in 333",
+          "1 in 833",
           "0",
-          "1 in 122",
+          "1 in 240",
+          "0"
+        ],
+        [
+          "24-Way Box",
+          "271",
+          "1 in 417",
+          "237",
+          "1 in 123",
+          "508"
+        ],
+        [
+          "Straight/Box 4-Way",
+          "0",
+          "1 in 2,500",
+          "0",
+          "1 in 699",
           "0"
         ],
         [
           "Straight/Box 6-Way",
-          "212",
-          "1 in 167",
-          "37",
-          "1 in 62",
-          "249"
+          "0",
+          "1 in 1,667",
+          "0",
+          "1 in 472",
+          "0"
         ],
         [
-          "3-Way Combo",
+          "Straight/Box 12-Way",
           "0",
-          "1 in 333",
+          "1 in 833",
           "0",
-          "1 in 122",
+          "1 in 240",
+          "0"
+        ],
+        [
+          "Straight/Box 24-Way",
+          "10",
+          "1 in 417",
+          "5",
+          "1 in 123",
+          "15"
+        ],
+        [
+          "4-Way Combo",
+          "0",
+          "1 in 2,500",
+          "0",
+          "1 in 699",
           "0"
         ],
         [
           "6-Way Combo",
-          "142",
-          "1 in 167",
-          "17",
-          "1 in 62",
-          "159"
+          "0",
+          "1 in 1,667",
+          "0",
+          "1 in 472",
+          "0"
         ],
         [
-          "Front Pair",
-          "3",
-          "1 in 100",
-          "1",
-          "1 in 36",
-          "4"
+          "12-Way Combo",
+          "0",
+          "1 in 833",
+          "0",
+          "1 in 240",
+          "0"
         ],
         [
-          "Back Pair",
-          "13",
-          "1 in 100",
-          "9",
-          "1 in 36",
-          "22"
+          "24-Way Combo",
+          "0",
+          "1 in 417",
+          "0",
+          "1 in 123",
+          "0"
         ]
       ],
       "reportedTotals": [
         "Total",
-        "1,573",
+        "283",
         "",
-        "257",
+        "244",
         "",
-        "1,830"
+        "527"
       ],
-      "reportedWinners": 1830,
+      "reportedWinners": 527,
       "reportedPayout": null,
       "tableNote": "Source winner counts are based on 50-cent wagers, not verified distinct tickets. Base and FIREBALL counts are separate; odds are not prize amounts. Payout is not supplied. Statewide only; no retailer or county allocation. Do not add to claim counts.",
       "variantWinners": {
-        "base": 1573,
-        "fireball": 257
+        "base": 283,
+        "fireball": 244
       }
     },
     {
@@ -2718,142 +2854,6 @@
       "variantWinners": {
         "base": 185,
         "fireball": 70
-      }
-    },
-    {
-      "gameName": "Pick 4 Plus FIREBALL",
-      "drawDate": "2026-12-20",
-      "drawingSession": "Evening",
-      "sourceUrl": "https://www.sceducationlottery.com/Games/Pick4",
-      "sourcePublicationDate": null,
-      "headers": [
-        "Play Type",
-        "Base Game Winners",
-        "Base Game Odds",
-        "Fireball Winners",
-        "Fireball Odds",
-        "Total"
-      ],
-      "tiers": [
-        [
-          "Straight",
-          "49",
-          "1 in 10,000",
-          "2",
-          "1 in 2,500",
-          "51"
-        ],
-        [
-          "4-Way Box",
-          "0",
-          "1 in 2,500",
-          "0",
-          "1 in 699",
-          "0"
-        ],
-        [
-          "6-Way Box",
-          "0",
-          "1 in 1,667",
-          "0",
-          "1 in 472",
-          "0"
-        ],
-        [
-          "12-Way Box",
-          "0",
-          "1 in 833",
-          "67",
-          "1 in 240",
-          "67"
-        ],
-        [
-          "24-Way Box",
-          "391",
-          "1 in 417",
-          "44",
-          "1 in 123",
-          "435"
-        ],
-        [
-          "Straight/Box 4-Way",
-          "0",
-          "1 in 2,500",
-          "0",
-          "1 in 699",
-          "0"
-        ],
-        [
-          "Straight/Box 6-Way",
-          "0",
-          "1 in 1,667",
-          "0",
-          "1 in 472",
-          "0"
-        ],
-        [
-          "Straight/Box 12-Way",
-          "0",
-          "1 in 833",
-          "6",
-          "1 in 240",
-          "6"
-        ],
-        [
-          "Straight/Box 24-Way",
-          "30",
-          "1 in 417",
-          "2",
-          "1 in 123",
-          "32"
-        ],
-        [
-          "4-Way Combo",
-          "0",
-          "1 in 2,500",
-          "0",
-          "1 in 699",
-          "0"
-        ],
-        [
-          "6-Way Combo",
-          "0",
-          "1 in 1,667",
-          "0",
-          "1 in 472",
-          "0"
-        ],
-        [
-          "12-Way Combo",
-          "0",
-          "1 in 833",
-          "0",
-          "1 in 240",
-          "0"
-        ],
-        [
-          "24-Way Combo",
-          "0",
-          "1 in 417",
-          "0",
-          "1 in 123",
-          "0"
-        ]
-      ],
-      "reportedTotals": [
-        "Total",
-        "470",
-        "",
-        "121",
-        "",
-        "591"
-      ],
-      "reportedWinners": 591,
-      "reportedPayout": null,
-      "tableNote": "Source winner counts are based on 50-cent wagers, not verified distinct tickets. Base and FIREBALL counts are separate; odds are not prize amounts. Payout is not supplied. Statewide only; no retailer or county allocation. Do not add to claim counts.",
-      "variantWinners": {
-        "base": 470,
-        "fireball": 121
       }
     }
   ]
