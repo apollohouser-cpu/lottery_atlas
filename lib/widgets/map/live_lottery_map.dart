@@ -492,6 +492,14 @@ class _LiveLotteryMapState extends State<LiveLotteryMap>
     switch (request.kind) {
       case MapFocusKind.state:
         _focusStateByName(request.stateName);
+        final game = request.game;
+        if (game != null && _selectedStateName == request.stateName) {
+          if (game.scratch) {
+            _showStateScratchGameOnMap(game.name);
+          } else {
+            _showStateDrawGameOnMap(game.name);
+          }
+        }
       case MapFocusKind.county:
         final countyId = request.countyId;
         if (countyId == null) return;
@@ -554,6 +562,7 @@ class _LiveLotteryMapState extends State<LiveLotteryMap>
     setState(() {
       _filterState = _filterState.copyWith(game: LotteryGame.scratchOff);
       _selectedStateName = 'South Carolina';
+      _selectedStateActivityGameName = null;
       _selectedCountyId = null;
       _selectedCityName = null;
       _hoveredCountyId = null;
@@ -573,6 +582,7 @@ class _LiveLotteryMapState extends State<LiveLotteryMap>
       // heat map, while the state view and its dropdown stay available.
       _filterState = _filterState.copyWith(game: selection.game);
       _selectedStateName = 'South Carolina';
+      _selectedStateActivityGameName = null;
       _selectedCountyId = null;
       _selectedCityName = null;
       _hoveredCountyId = null;

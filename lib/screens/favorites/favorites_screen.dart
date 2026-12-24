@@ -104,6 +104,27 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
   }
 
   void _openFavoriteGame(FavoriteLotteryGame game) {
+    final scratch = game.kind == FavoriteLotteryGameKind.scratchOff;
+    if (scratch || game.kind == FavoriteLotteryGameKind.stateDraw) {
+      final state = game.stateName;
+      if (state == null) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('This saved game has no recognized state.'),
+          ),
+        );
+        return;
+      }
+      if (state != 'South Carolina') {
+        MapFocusService.focusGame(
+          state,
+          scratch ? game.name : game.gameId,
+          scratch: scratch,
+        );
+        Navigator.of(context).popUntil((route) => route.isFirst);
+        return;
+      }
+    }
     switch (game.kind) {
       case FavoriteLotteryGameKind.scratchOff:
         Navigator.of(context).push(

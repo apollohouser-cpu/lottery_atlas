@@ -4,7 +4,7 @@ import 'package:latlong2/latlong.dart';
 enum MapFocusKind { state, county, city, retailer }
 
 class MapFocusRequest {
-  const MapFocusRequest.state(this.stateName)
+  const MapFocusRequest.state(this.stateName, {this.game})
     : kind = MapFocusKind.state,
       countyId = null,
       city = null,
@@ -15,6 +15,7 @@ class MapFocusRequest {
     required this.stateName,
     required this.countyId,
   }) : kind = MapFocusKind.county,
+       game = null,
        city = null,
        location = null,
        retailerId = null;
@@ -25,16 +26,19 @@ class MapFocusRequest {
     required this.location,
     this.countyId,
   }) : kind = MapFocusKind.city,
+       game = null,
        retailerId = null;
 
   const MapFocusRequest.retailer({
     required this.stateName,
     required this.retailerId,
   }) : kind = MapFocusKind.retailer,
+       game = null,
        countyId = null,
        city = null,
        location = null;
 
+  final ({String name, bool scratch})? game;
   final MapFocusKind kind;
   final String stateName;
   final String? countyId;
@@ -52,6 +56,17 @@ class MapFocusService {
 
   static void focusState(String stateName) {
     requestedFocus.value = MapFocusRequest.state(stateName);
+  }
+
+  static void focusGame(
+    String stateName,
+    String name, {
+    required bool scratch,
+  }) {
+    requestedFocus.value = MapFocusRequest.state(
+      stateName,
+      game: (name: name, scratch: scratch),
+    );
   }
 
   static void focusCounty({

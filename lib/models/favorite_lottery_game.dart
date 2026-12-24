@@ -1,5 +1,7 @@
 import 'dart:convert';
 
+import 'state_model.dart';
+
 /// The destination to use when a saved game is opened from Favorites.
 ///
 /// `draw` remains for previously saved game filters, while the more specific
@@ -20,6 +22,24 @@ class FavoriteLotteryGame {
   final String name;
   final String subtitle;
   final FavoriteLotteryGameKind kind;
+
+  /// Resolve existing saved keys without relying on display text or migrating storage.
+  String? get stateName {
+    for (final state in allStates) {
+      final slug = state.name.toLowerCase().replaceAll(' ', '-');
+      for (final token in [slug, state.abbreviation.toLowerCase()]) {
+        if (kind == FavoriteLotteryGameKind.scratchOff &&
+            key == '$token-scratch:$gameId') {
+          return state.name;
+        }
+        if (kind == FavoriteLotteryGameKind.stateDraw &&
+            key.startsWith('state-draw:$token:')) {
+          return state.name;
+        }
+      }
+    }
+    return null;
+  }
 
   Map<String, dynamic> toJson() => {
     'key': key,

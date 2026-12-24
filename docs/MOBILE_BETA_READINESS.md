@@ -1676,3 +1676,20 @@ through December 18. Its renewed profile expires December 27 at 07:17:53 UTC.
 Connecticut physical testing and native cache verification remain pending.
 Wait for the owner to report opening Connecticut online before checking the
 cache again. All four broader beta gates remain open.
+
+## December 24 — cross-state Favorites routing repair
+
+Opening a saved Scratch game always opened South Carolina. Saved state
+drawings also went through South Carolina’s filter, so a matching name
+could open the wrong state and an unmatched name could do nothing.
+
+Favorites now resolves the state from existing saved keys. Other states
+use their map game filters. South Carolina retains its dedicated routes and
+clears a prior state's game-name filter. An unrecognized key shows a message.
+No saved entries were rewritten.
+
+Static analysis passed. All 33 focused tests passed, including a Favorites
+screen test for North Carolina Pick 3, North Carolina and Texas Scratch
+entries sharing a synthetic ID, and an unknown state. This verifies the
+navigation request. Check the resulting map and restart behavior on the
+next physical build. No installation or device acceptance is claimed.
