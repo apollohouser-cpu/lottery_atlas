@@ -255,3 +255,16 @@ intervention is actual physical checklist observations or an available authorize
 physical UI control path. The existing checklist in CONNECTICUT_ACCEPTANCE.md
 remains authoritative; do not repeat installation, trust, Delaware checks or
 activate a successor. All four broader beta gates remain open.
+
+## December 24 — shared Scratch cache safeguard
+
+A synthetic download containing disputed game 1725 displaced the verified
+Connecticut catalog in the shared cache despite the dedicated screen exclusion.
+The shared loader now rejects that state's incoming snapshot and keeps the
+prior catalog and timestamps. It also removes the disputed row when reading
+legacy cache entries. The regression test verifies that Pennsylvania can
+still use the same number and advance independently.
+
+The published Connecticut data did not contain the disputed game. This was
+a local failure-injection test. All 47 focused Flutter tests passed. The
+change awaits the next phone build and physical verification.

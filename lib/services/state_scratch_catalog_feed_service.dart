@@ -204,6 +204,17 @@ class StateScratchCatalogFeedService {
         continue;
       }
 
+      // A conflicting cash value invalidates the incoming Connecticut
+      // snapshot. Keep the last verified state and its date in the merge.
+      // Other states may legitimately use the same game number.
+      if (stateName == 'Connecticut' &&
+          downloaded &&
+          rawGames.whereType<Map>().any(
+            (g) => g['id']?.toString().trim() == '1725',
+          )) {
+        continue;
+      }
+
       final games = <StateScratchGame>[];
       final gameIds = <String>{};
       for (final rawGame in rawGames) {
@@ -213,6 +224,8 @@ class StateScratchCatalogFeedService {
           payload['stateName'] ??= stateName;
           final game = StateScratchGame.fromJson(payload);
           if (game.stateName != stateName || !gameIds.add(game.id)) continue;
+          // Also protect users restoring an older, unverified cache.
+          if (stateName == 'Connecticut' && game.id == '1725') continue;
           games.add(game);
         } on FormatException {
           // One malformed ticket must not discard a state-wide official file.

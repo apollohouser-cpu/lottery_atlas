@@ -193,6 +193,80 @@ void main() {
   );
 
   test(
+    'disputed CT download preserves cached state while other states advance',
+    () async {
+      final store = SharedPreferencesAsync();
+      const key = 'lottery_atlas.state_scratch_catalogs.v1';
+      Future<void> load(String body) =>
+          StateScratchCatalogFeedService.loadConfiguredFeed(
+            client: MockClient((_) async => http.Response(body, 200)),
+          );
+      Future<Map> cached(String state) async {
+        final payload = jsonDecode((await store.getString(key))!);
+        return (payload['catalogs'] as List).singleWhere(
+              (c) => c['state'] == state,
+            )
+            as Map;
+      }
+
+      await load(
+        File(
+          'data/connecticut_scratch_catalog.generated.json',
+        ).readAsStringSync(),
+      );
+      final before = await cached('Connecticut');
+      final invalid = {
+        ...before,
+        'updatedAt': '2099-01-01T00:00:00Z',
+        'games': [
+          before['games'].first,
+          {...before['games'].first as Map, 'id': '1725'},
+        ],
+      };
+      await load(
+        jsonEncode({
+          'catalogs': [
+            invalid,
+            {
+              'state': 'Pennsylvania',
+              'source': 'https://example.org/pa',
+              'timestampScope': 'state',
+              'updatedAt': '2099-01-01T00:00:00Z',
+              'games': [
+                {
+                  'id': '1725',
+                  'name': 'Test game',
+                  'cost': 5,
+                  'topPrize': 200000,
+                },
+              ],
+            },
+          ],
+        }),
+      );
+      expect(await cached('Connecticut'), before);
+      expect((await cached('Pennsylvania'))['games'].single['id'], '1725');
+
+      // Simulate an older client having cached the disputed row.
+      await store.setString(
+        key,
+        jsonEncode({
+          'catalogs': [invalid],
+        }),
+      );
+      await StateScratchCatalogFeedService.loadConfiguredFeed(
+        client: MockClient((_) async => http.Response('offline', 503)),
+      );
+      final restored = await cached('Connecticut');
+      expect(restored['games'], [before['games'].first]);
+      expect(
+        StateScratchCatalogRegistry.gamesFor('Connecticut').single.id,
+        before['games'].first['id'],
+      );
+    },
+  );
+
+  test(
     'Maryland offline catalog retains BIG SPIN and claim deadlines',
     () async {
       await StateScratchCatalogFeedService.loadConfiguredFeed(
