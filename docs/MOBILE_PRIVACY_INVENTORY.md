@@ -120,3 +120,22 @@ Private build hashes, merged XML and compiled permission output are retained in
 work/mobile_privacy_20261028. This debug-artifact check supplements the source
 inventory; final signed-release manifests, runtime traffic, user-data deletion,
 signing and distribution gates remain open. Android ordinary app remains running.
+
+## December 24 — signed iPhone development build
+
+The local iPhone app bundle (1.0.0, build 1) passed deep, strict signature
+verification. Its Info.plist contains no usage-description keys, explicit
+App Transport Security settings or file-sharing key. The local-network
+debugging description observed in the earlier simulator build is absent.
+
+The three embedded component manifests match the earlier declarations.
+Shared Preferences lists UserDefaults (1C8F.1). Flutter lists FileTimestamp
+(0A2A.1 and C617.1) and SystemBootTime (35F9.1). URL Launcher lists no
+accessed API categories. Each declares tracking false and empty lists for
+tracking domains and collected data types. No app-level manifest was present
+at the bundle root.
+
+This inspection covers the local signed development artifact only. The
+distribution archive needs its own review. Runtime network behavior, backup
+and restore, and deletion still require device evidence. No phone connection
+or settings changes were involved.
