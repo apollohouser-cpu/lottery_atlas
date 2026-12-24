@@ -653,3 +653,14 @@ All 60 Connecticut tooling tests and 25 Flutter tests passed, including
 the two local presentation checks with the reviewed candidate. The file
 test uses desktop storage. Physical iOS navigation, Larger Text, offline
 restart, failed refresh and native cache verification remain open.
+
+## December 24 — local Scratch navigation regression
+
+A Flutter test opens an annuity game from the reviewed bundled catalog,
+simulates a failed source launch, changes the viewport from portrait to
+landscape and retries. Both attempts target the selected game's official
+URL. The inventory date stays visible when scrolled back into view, and
+returning to the portrait catalog leaves the selected entry reachable.
+All 26 focused Flutter tests passed. The launcher was a test double.
+Physical browser return, rotation, Larger Text, offline restart, failed
+refresh and native cache checks remain open.
