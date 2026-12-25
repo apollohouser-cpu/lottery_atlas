@@ -1714,3 +1714,9 @@ at a02a638 through December 24 midday in South Carolina, December 23 for
 Powerball and December 22 for Mega Millions. The evening archive was still
 pending at preparation. Neither renewal has been installed. Physical acceptance
 and native cache verification remain open.
+
+The subsequent Draw Atlas rebuild at 75b4b6f supersedes the midday bundle.
+All seven South Carolina game/session histories now run through December 24,
+including the evening draws. The signed catalog matched the 2,353 South
+Carolina records and retained the renewed profile. Both apps still await
+in-place installation.
