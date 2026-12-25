@@ -1700,3 +1700,17 @@ and North Carolina Pick 3 again. Each visit left exactly the expected synthetic
 record in the map ranking snapshot, despite same-name records in both states
 and other games in both categories. The test client blocks network tiles.
 This adds local routing evidence only. Physical checks remain pending.
+
+## December 25 UTC — both iPhone renewals prepared
+
+Both release builds passed strict signature verification and retain their
+existing app identities and device eligibility. The renewed profiles expire
+January 1, 2027 at 00:03 UTC. The original local profiles were restored after
+the builds. Private evidence is under work/owner_iphone/renewal_20261225.
+
+Lottery Atlas includes the Favorites and Connecticut cache repairs. All 109
+checked JSON assets matched revision fe547b1. Draw Atlas matched the catalog
+at a02a638 through December 24 midday in South Carolina, December 23 for
+Powerball and December 22 for Mega Millions. The evening archive was still
+pending at preparation. Neither renewal has been installed. Physical acceptance
+and native cache verification remain open.
