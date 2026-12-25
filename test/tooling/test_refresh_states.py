@@ -35,6 +35,30 @@ class RefreshStatesTest(unittest.TestCase):
             self.assertEqual(result[0]['status'], 'retained_after_failure')
             self.assertEqual(result[1]['status'], 'updated')
 
+    def test_kentucky_reports_failed_step_without_arguments_or_stderr(self):
+        jobs = json.loads((ROOT/'tooling/state_refresh_jobs.json').read_text())
+        job = next(j for j in jobs if j['state'] == 'Kentucky')
+        self.assertEqual(len(job['commands']), 4)
+        for step, cmd in enumerate(job['commands'], start=1):
+            with self.subTest(step=step), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                (root/'data').mkdir()
+                before = b'{"sourceDate":"2026-12-01"}\n'
+                for name in job['outputs']:
+                    (root/name).write_bytes(before)
+
+                def run(command, **kwargs):
+                    (root/command[2]).write_text('{}')
+                    return subprocess.CompletedProcess(
+                        command, int(command == cmd), stderr='private diagnostic')
+
+                rows, fatal = m.refresh([job], root, run)
+                self.assertFalse(fatal)
+                self.assertEqual(rows[0]['message'],
+                                 f'Step {step} of 4 failed. Importer failed validation or could not retrieve its source.')
+                for name in job['outputs']:
+                    self.assertEqual((root/name).read_bytes(), before)
+
     def test_timeout_without_baseline_blocks_publish_and_removes_partial_file(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

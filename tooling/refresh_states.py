@@ -20,7 +20,8 @@ def refresh(jobs, root, run=subprocess.run):
             for value in before.values():
                 json.loads(value)
         failure = None
-        for command in job['commands']:
+        commands = job['commands']
+        for step, command in enumerate(commands, start=1):
             print(f"Refreshing {job['state']}: {command[1]}", flush=True)
             try:
                 result = run(command, cwd=root, timeout=1200, check=False)
@@ -33,6 +34,10 @@ def refresh(jobs, root, run=subprocess.run):
             except OSError:
                 failure = 'Importer could not be started.'
                 break
+        # Report only the position in the public job definition. Command
+        # arguments and subprocess output can contain private details.
+        if failure and len(commands) > 1:
+            failure = f'Step {step} of {len(commands)} failed. {failure}'
         if failure is None:
             try:
                 for p in paths:
