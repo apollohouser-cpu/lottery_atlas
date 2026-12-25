@@ -1,11 +1,11 @@
 {
-  "attemptedAt": "2026-12-25T14:03:03.336292+00:00",
+  "attemptedAt": "2026-12-25T23:08:54.920796+00:00",
   "note": "Refresh attempts are not source dates or proof of complete statewide coverage.",
   "states": [
     {
       "state": "Montana",
       "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "message": "Step 1 of 2 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/montana_coverage.generated.json"
       ]
@@ -29,7 +29,7 @@
     {
       "state": "Iowa",
       "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "message": "Step 1 of 2 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/iowa_coverage.generated.json",
         "data/iowa_scratch_catalog.generated.json"
@@ -55,7 +55,7 @@
     {
       "state": "Nebraska",
       "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "message": "Step 1 of 2 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/nebraska_scratch_catalog.generated.json",
         "data/nebraska_draw_collection.generated.json"
@@ -89,7 +89,7 @@
     {
       "state": "Louisiana",
       "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "message": "Step 1 of 2 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/louisiana_scratch_catalog.generated.json",
         "data/louisiana_draw_reports.generated.json"
@@ -97,16 +97,16 @@
     },
     {
       "state": "Maryland",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "unchanged",
+      "message": "No file changes; this does not establish a new source date.",
       "files": [
         "data/maryland_scratch_catalog.generated.json"
       ]
     },
     {
       "state": "Connecticut",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "unchanged",
+      "message": "No file changes; this does not establish a new source date.",
       "files": [
         "data/connecticut_scratch_catalog.generated.json"
       ]
@@ -121,8 +121,8 @@
     },
     {
       "state": "Vermont",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "unchanged",
+      "message": "No file changes; this does not establish a new source date.",
       "files": [
         "data/vermont_scratch_catalog.generated.json"
       ]
@@ -188,7 +188,7 @@
     {
       "state": "North Carolina",
       "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "message": "Step 2 of 3 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/north_carolina_current_winner_activity.generated.json",
         "data/north_carolina_scratch_catalog.generated.json",
@@ -197,8 +197,8 @@
     },
     {
       "state": "Kentucky",
-      "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/kentucky_scratch_catalog.generated.json",
         "data/kentucky_retailer_directory.generated.json",
@@ -217,7 +217,7 @@
     {
       "state": "Virginia",
       "status": "retained_after_failure",
-      "message": "Importer failed validation or could not retrieve its source.",
+      "message": "Step 4 of 4 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/virginia_scratch_catalog.generated.json",
         "data/virginia_retailer_directory.generated.json",
@@ -282,8 +282,8 @@
     },
     {
       "state": "Missouri",
-      "status": "updated",
-      "message": "Import completed; source dates remain in each dataset.",
+      "status": "retained_after_failure",
+      "message": "Step 3 of 3 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/state_winning_ticket_totals.json",
         "data/missouri_scratch_catalog.generated.json",
