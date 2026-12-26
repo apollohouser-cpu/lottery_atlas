@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-26T06:09:32.332567+00:00",
+  "attemptedAt": "2026-12-26T13:24:13.787708+00:00",
   "note": "Refresh attempts are not source dates or proof of complete statewide coverage.",
   "states": [
     {
@@ -89,7 +89,7 @@
     {
       "state": "Louisiana",
       "status": "retained_after_failure",
-      "message": "Step 1 of 2 failed. Importer failed validation or could not retrieve its source.",
+      "message": "Step 2 of 2 failed. Importer failed validation or could not retrieve its source.",
       "files": [
         "data/louisiana_scratch_catalog.generated.json",
         "data/louisiana_draw_reports.generated.json"
@@ -105,8 +105,8 @@
     },
     {
       "state": "Connecticut",
-      "status": "unchanged",
-      "message": "No file changes; this does not establish a new source date.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/connecticut_scratch_catalog.generated.json"
       ]
@@ -121,8 +121,8 @@
     },
     {
       "state": "Vermont",
-      "status": "unchanged",
-      "message": "No file changes; this does not establish a new source date.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/vermont_scratch_catalog.generated.json"
       ]
@@ -171,8 +171,8 @@
     },
     {
       "state": "Wisconsin",
-      "status": "unchanged",
-      "message": "No file changes; this does not establish a new source date.",
+      "status": "updated",
+      "message": "Import completed; source dates remain in each dataset.",
       "files": [
         "data/wisconsin_scratch_catalog.generated.json"
       ]
