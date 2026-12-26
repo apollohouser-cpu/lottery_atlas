@@ -1720,3 +1720,17 @@ All seven South Carolina game/session histories now run through December 24,
 including the evening draws. The signed catalog matched the 2,353 South
 Carolina records and retained the renewed profile. Both apps still await
 in-place installation.
+
+## December 26 UTC — prepared builds and installed profile
+
+The signing profile for the installed Lottery Atlas build expired December 25
+at 23:37 UTC. Launch after expiry has not been tested. Both replacements
+passed local signature verification and still await in-place installation.
+
+The prepared Lottery Atlas build matches all 109 checked JSON assets at
+cc30594. The Draw Atlas build matches 82c242d with 2,357 South Carolina
+drawings. December 25 added four evening results. The last scheduled midday
+drawings were December 24. National results in this build run through
+December 23 for Powerball and December 22 for Mega Millions.
+
+Connecticut physical testing and native cache verification remain open.
