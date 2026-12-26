@@ -1728,9 +1728,9 @@ at 23:37 UTC. Launch after expiry has not been tested. Both replacements
 passed local signature verification and still await in-place installation.
 
 The prepared Lottery Atlas build matches all 109 checked JSON assets at
-cc30594. The Draw Atlas build matches 82c242d with 2,357 South Carolina
+41192c8. The Draw Atlas build matches 04bd46a with 2,357 South Carolina
 drawings. December 25 added four evening results. The last scheduled midday
 drawings were December 24. National results in this build run through
-December 23 for Powerball and December 22 for Mega Millions.
+December 23 for Powerball and December 25 for Mega Millions.
 
 Connecticut physical testing and native cache verification remain open.
