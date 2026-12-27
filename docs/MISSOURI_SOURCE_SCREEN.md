@@ -854,3 +854,11 @@ The 23:26 UTC refresh preserved all three Missouri files from the earlier
 successful refresh. An isolated retry reproduced a Cash Pop date or session
 mismatch. Show Me Cash totals and the Scratch catalog validated separately.
 The earlier recovery remains valid for that snapshot only.
+
+## December 26–27 UTC — Cash Pop session mismatch and recovery
+
+The December 26 evening refresh retained all three Missouri files. A private
+retry returned Matinee for both Early Bird and Late Morning on December 26
+with either query parameter order. No rows were relabeled. The December 27
+refresh passed the session checks and published all five sessions for both
+December 25 and 26. The live reports matched the reviewed files at 6a89e8c.

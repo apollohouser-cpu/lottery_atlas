@@ -1734,3 +1734,11 @@ drawings were December 24. National results in this build run through
 December 23 for Powerball and December 25 for Mega Millions.
 
 Connecticut physical testing and native cache verification remain open.
+
+## December 27 UTC — replacement builds refreshed
+
+The signed Lottery Atlas replacement matched all 109 checked JSON assets at
+6a89e8c. The Draw Atlas replacement matched df66a58, including 2,364 South
+Carolina drawings across seven game sessions through December 26. Powerball
+runs through December 26 and Mega Millions through December 25. Neither
+replacement has been installed. Connecticut physical checks remain open.
