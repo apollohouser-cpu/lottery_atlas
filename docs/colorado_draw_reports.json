@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "state": "Colorado",
-  "retrievedAt": "2026-12-28T06:53:19.610Z",
+  "retrievedAt": "2026-12-28T22:39:53.792Z",
   "cadence": "Two recent complete published reports per family; Cash 5 skips dates with wholly unpublished EZ Match sections within eight official linked dates. Displayed draw dates remain the actual selected dates. Pick 3 keeps the newest Midday and Evening reports. Scheduled refresh, not a live feed.",
   "coverage": "Colorado source-reported tier winners across six current draw families, separate variants and wager units. EZ Match players and dollars remain separate. No distinct-ticket aggregate or retailer allocation.",
   "reports": [
@@ -1326,6 +1326,46 @@
       "limitations": "Source-reported winners, not verified distinct tickets. Variants are separate; no combined total or retailer allocation. Draw date has no verified event time. EZ Match players and dollars are separate from Cash 5 draw tiers."
     },
     {
+      "id": "co-cash5-2026-12-27",
+      "game": "Cash 5",
+      "drawDate": "2026-12-27",
+      "sourceUrl": "https://www.coloradolottery.com/en/games/cash5/drawings/2026-12-27/",
+      "tiers": [
+        {
+          "match": "5 of 5",
+          "variant": "Base",
+          "reportedWinners": 0,
+          "prizeLabel": "$20,000"
+        },
+        {
+          "match": "4 of 5",
+          "variant": "Base",
+          "reportedWinners": 9,
+          "prizeLabel": "$200"
+        },
+        {
+          "match": "3 of 5",
+          "variant": "Base",
+          "reportedWinners": 470,
+          "prizeLabel": "$10"
+        },
+        {
+          "match": "2 of 5",
+          "variant": "Base",
+          "reportedWinners": 4135,
+          "prizeLabel": "$1"
+        }
+      ],
+      "ezMatch": {
+        "date": "2026-12-27",
+        "reportedPlayers": 790,
+        "publishedPayoutDollars": 2454,
+        "periodLabel": "4:30 AM–11:59 PM on draw date"
+      },
+      "prizeNotes": [],
+      "limitations": "Source-reported winners, not verified distinct tickets. Variants are separate; no combined total or retailer allocation. Draw date has no verified event time. EZ Match players and dollars are separate from Cash 5 draw tiers."
+    },
+    {
       "id": "co-cash5-2026-12-26",
       "game": "Cash 5",
       "drawDate": "2026-12-26",
@@ -1366,57 +1406,17 @@
       "limitations": "Source-reported winners, not verified distinct tickets. Variants are separate; no combined total or retailer allocation. Draw date has no verified event time. EZ Match players and dollars are separate from Cash 5 draw tiers."
     },
     {
-      "id": "co-cash5-2026-12-24",
-      "game": "Cash 5",
-      "drawDate": "2026-12-24",
-      "sourceUrl": "https://www.coloradolottery.com/en/games/cash5/drawings/2026-12-24/",
-      "tiers": [
-        {
-          "match": "5 of 5",
-          "variant": "Base",
-          "reportedWinners": 0,
-          "prizeLabel": "$20,000"
-        },
-        {
-          "match": "4 of 5",
-          "variant": "Base",
-          "reportedWinners": 23,
-          "prizeLabel": "$200"
-        },
-        {
-          "match": "3 of 5",
-          "variant": "Base",
-          "reportedWinners": 649,
-          "prizeLabel": "$10"
-        },
-        {
-          "match": "2 of 5",
-          "variant": "Base",
-          "reportedWinners": 5725,
-          "prizeLabel": "$1"
-        }
-      ],
-      "ezMatch": {
-        "date": "2026-12-24",
-        "reportedPlayers": 1144,
-        "publishedPayoutDollars": 3562,
-        "periodLabel": "4:30 AM–11:59 PM on draw date"
-      },
-      "prizeNotes": [],
-      "limitations": "Source-reported winners, not verified distinct tickets. Variants are separate; no combined total or retailer allocation. Draw date has no verified event time. EZ Match players and dollars are separate from Cash 5 draw tiers."
-    },
-    {
-      "id": "co-pick3-2026-12-27-MD",
+      "id": "co-pick3-2026-12-28-MD",
       "game": "Pick 3",
-      "drawDate": "2026-12-27",
+      "drawDate": "2026-12-28",
       "drawingSession": "Midday",
-      "sourceUrl": "https://www.coloradolottery.com/en/games/pick3/drawings/2026-12-27:MD/",
+      "sourceUrl": "https://www.coloradolottery.com/en/games/pick3/drawings/2026-12-28:MD/",
       "tiers": [
         {
           "match": "Exact Order",
           "variant": "Base",
           "wagerDollars": 0.5,
-          "reportedWinners": 1,
+          "reportedWinners": 2,
           "prizeLabel": "$250",
           "available": true
         },
@@ -1424,7 +1424,7 @@
           "match": "Exact Order",
           "variant": "Base",
           "wagerDollars": 1,
-          "reportedWinners": 5,
+          "reportedWinners": 1,
           "prizeLabel": "$500",
           "available": true
         },
@@ -1448,7 +1448,7 @@
           "match": "Any Order",
           "variant": "Base",
           "wagerDollars": 0.5,
-          "reportedWinners": 14,
+          "reportedWinners": 7,
           "prizeLabel": "$40",
           "available": true
         },
@@ -1456,7 +1456,7 @@
           "match": "Any Order",
           "variant": "Base",
           "wagerDollars": 1,
-          "reportedWinners": 11,
+          "reportedWinners": 10,
           "prizeLabel": "$80",
           "available": true
         },
@@ -1464,7 +1464,7 @@
           "match": "Any Order",
           "variant": "Base",
           "wagerDollars": 2,
-          "reportedWinners": 9,
+          "reportedWinners": 3,
           "prizeLabel": "$160",
           "available": true
         },
@@ -1472,7 +1472,7 @@
           "match": "Any Order",
           "variant": "Base",
           "wagerDollars": 5,
-          "reportedWinners": 0,
+          "reportedWinners": 1,
           "prizeLabel": "$400",
           "available": true
         },
@@ -1496,7 +1496,7 @@
           "match": "Combined Exact Order",
           "variant": "Base",
           "wagerDollars": 2,
-          "reportedWinners": 1,
+          "reportedWinners": 5,
           "prizeLabel": "$580",
           "available": true
         },
@@ -1520,7 +1520,7 @@
           "match": "Combined Any Order",
           "variant": "Base",
           "wagerDollars": 1,
-          "reportedWinners": 39,
+          "reportedWinners": 59,
           "prizeLabel": "$40",
           "available": true
         },
@@ -1528,7 +1528,7 @@
           "match": "Combined Any Order",
           "variant": "Base",
           "wagerDollars": 2,
-          "reportedWinners": 10,
+          "reportedWinners": 8,
           "prizeLabel": "$80",
           "available": true
         },
@@ -1544,7 +1544,7 @@
           "match": "Front Pair",
           "variant": "Base",
           "wagerDollars": 0.5,
-          "reportedWinners": 1,
+          "reportedWinners": 0,
           "prizeLabel": "$30",
           "available": true
         },
@@ -1552,7 +1552,7 @@
           "match": "Front Pair",
           "variant": "Base",
           "wagerDollars": 1,
-          "reportedWinners": 0,
+          "reportedWinners": 1,
           "prizeLabel": "$60",
           "available": true
         },
@@ -1560,7 +1560,7 @@
           "match": "Front Pair",
           "variant": "Base",
           "wagerDollars": 2,
-          "reportedWinners": 0,
+          "reportedWinners": 2,
           "prizeLabel": "$120",
           "available": true
         },
@@ -1568,7 +1568,7 @@
           "match": "Front Pair",
           "variant": "Base",
           "wagerDollars": 5,
-          "reportedWinners": 0,
+          "reportedWinners": 1,
           "prizeLabel": "$300",
           "available": true
         },
@@ -1576,7 +1576,7 @@
           "match": "Back Pair",
           "variant": "Base",
           "wagerDollars": 0.5,
-          "reportedWinners": 0,
+          "reportedWinners": 3,
           "prizeLabel": "$30",
           "available": true
         },
@@ -1584,7 +1584,7 @@
           "match": "Back Pair",
           "variant": "Base",
           "wagerDollars": 1,
-          "reportedWinners": 1,
+          "reportedWinners": 2,
           "prizeLabel": "$60",
           "available": true
         },
@@ -1592,7 +1592,7 @@
           "match": "Back Pair",
           "variant": "Base",
           "wagerDollars": 2,
-          "reportedWinners": 0,
+          "reportedWinners": 3,
           "prizeLabel": "$120",
           "available": true
         },
