@@ -268,3 +268,14 @@ still use the same number and advance independently.
 The published Connecticut data did not contain the disputed game. This was
 a local failure-injection test. All 47 focused Flutter tests passed. The
 change awaits the next phone build and physical verification.
+
+## December 28 — inventory date regression guard
+
+The importer now compares each returning game's detail date with its own
+previous date before writing. A test with one stale detail among 29 newer
+ones preserved the entire original file and timestamp. A same-day correction
+then passed. All 61 focused Python tests passed. This was a simulated failure.
+
+A separate official collection advanced inventory from December 26 to 27
+for the same 83 games. Game 1725 remains excluded. Other states' catalog
+entries were unchanged. These are inventory dates, not claim dates.

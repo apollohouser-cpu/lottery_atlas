@@ -175,6 +175,13 @@ def main():
     result = dict(source='Connecticut official detail-verified Scratch inventory', updatedAt=now.isoformat(), catalogs=[catalog])
     if args.output.exists():
         old = json.loads(args.output.read_text())
+        # Each detail page has its own inventory date, even in a mixed-date catalog.
+        previous = {g['id']: date.fromisoformat(g['sourceDate'])
+                    for g in old['catalogs'][0]['games']}
+        for game in games:
+            prior = previous.get(game['id'])
+            if prior and date.fromisoformat(game['sourceDate']) < prior:
+                raise ValueError(f"Inventory date regressed for game {game['id']}")
         if old.get('catalogs') == result['catalogs']:
             result['updatedAt'] = old['updatedAt']
     temp = args.output.with_suffix('.tmp')

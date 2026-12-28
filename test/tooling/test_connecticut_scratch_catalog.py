@@ -5,6 +5,7 @@ import json
 import unittest
 from unittest.mock import patch
 import subprocess
+import tempfile
 
 spec = importlib.util.spec_from_file_location('ct', Path(__file__).resolve().parents[2] / 'tooling/import_connecticut_scratch_catalog.py')
 m = importlib.util.module_from_spec(spec)
@@ -78,6 +79,25 @@ class ConnecticutTest(unittest.TestCase):
 
 
 class ConnecticutFetchTest(unittest.TestCase):
+    def test_one_stale_detail_preserves_snapshot_and_same_day_correction_is_allowed(self):
+        games = [dict(id=str(i), sourceDate='2026-09-20', remaining=2) for i in range(30)]
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder) / 'catalog.json'
+            original = json.dumps(dict(updatedAt='2026-09-21T10:00:00Z',
+                                       catalogs=[dict(games=games)]), indent=4).encode()
+            target.write_bytes(original)
+            incoming = [dict(g, sourceDate='2026-09-21') for g in games]
+            incoming[2].update(sourceDate='2026-09-19', remaining=1)
+            with patch('sys.argv', ['import', str(target)]), patch.object(m, 'fetch', return_value=b''), \
+                    patch.object(m, 'listing', return_value=[dict(gameNo=i) for i in range(30)]), \
+                    patch.object(m, 'detail', side_effect=lambda raw, g, day: incoming[g['gameNo']]):
+                with self.assertRaisesRegex(ValueError, 'Inventory date regressed'):
+                    m.main()
+                self.assertEqual(target.read_bytes(), original)
+                incoming[2]['sourceDate'] = '2026-09-20'
+                m.main()
+                self.assertEqual(json.loads(target.read_bytes())['catalogs'][0]['games'], incoming)
+
     def test_connection_and_dns_failures_recover(self):
         failures = [subprocess.CalledProcessError(code, ['curl']) for code in [7, 6]]
         response = subprocess.CompletedProcess(['curl'], 0, stdout=b'verified page')
