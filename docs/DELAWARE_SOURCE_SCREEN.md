@@ -1485,3 +1485,18 @@ dates and six structure exclusions425/443/501/509/518/528 remain. No geographic
 activity, complete history, retailer inventory or statewide claims total is inferred.
 There are23 accepted states and22 unfinished. No successor is activated by this
 record. All four broader mobile beta gates remain open.
+
+## December 28 — blank detail images blocked the weekly inventory
+
+The current grid explicitly supplied empty detail image fields for Cash
+Wheel (530) and Did I Win? (532). Both matched the December 28 weekly report
+by number, name, price and top prize. The inventory importer now omits the
+image for those two empty fields and discloses the limitation. It rejects
+unknown image sources, missing attributes and older report timestamps.
+Product evidence still requires a reviewed image. The six original structure
+exclusions and accepted coverage are unchanged.
+
+The failed scheduled run retained the December 21 snapshot. A separate
+validated retry kept all 37 previous identities and added the two matched
+games. All 79 focused Python tests passed. This updates top-prize inventory
+only. The scheduled status report records the last automated attempt.

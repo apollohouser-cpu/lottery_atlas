@@ -2,6 +2,8 @@ import importlib.util
 from datetime import date, datetime
 from pathlib import Path
 import unittest
+from unittest.mock import patch
+import tempfile
 
 spec = importlib.util.spec_from_file_location('de', Path(__file__).resolve().parents[2] / 'tooling/import_delaware_scratch_catalog.py')
 m = importlib.util.module_from_spec(spec)
@@ -20,6 +22,38 @@ def report(remaining='0'):
     return '<p>as of 9/21/2026 2:24:42 PM; routine weekly updates</p>' + table(['Game Number','Game Name','Dollar Amount','Top Prize','Total Top Prizes','Prizes Remaining'], [['528*','Example','$5','$30,000','3',remaining]])
 
 class DelawareTest(unittest.TestCase):
+    def test_older_report_preserves_previous_bytes(self):
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder) / 'catalog.json'
+            previous = b'{"catalogs":[{"sourceTimestampLocal":"2026-09-21T14:24:43"}]}'
+            target.write_bytes(previous)
+            closeouts = table(['Name','Game Number','Date Launched','Announced End of Sales'], [])
+            cards = ''.join(card().replace('528', str(i)) for i in range(100,120))
+            rows = report().split('<tbody>')[1].split('</tbody>')[0]
+            full = report().replace(rows, ''.join(rows.replace('528', str(i)) for i in range(100,120)))
+            with patch('sys.argv', ['import', str(target)]), patch.object(m, 'fetch', side_effect=[full, cards, closeouts]):
+                with self.assertRaisesRegex(ValueError, 'timestamp regressed'):
+                    m.main()
+            self.assertEqual(target.read_bytes(), previous)
+
+    def test_blank_images_only_for_reviewed_inventory_joins(self):
+        for gid in ('530', '532'):
+            raw = card().replace('528', gid).replace(IMAGE, '')
+            with self.assertRaises(ValueError):
+                m.parse_catalog(raw)
+            catalog = m.parse_catalog(raw, inventory_only=True)
+            stamp, rows = m.parse_report(report().replace('528', gid))
+            game = m.join(catalog, stamp, rows, {}, TODAY)['games'][0]
+            self.assertNotIn('detailImage', game)
+            self.assertIn('No detail image', game['inventoryNote'])
+            self.assertEqual(game['sourceUrl'], m.REPORT)
+            with self.assertRaises(ValueError):
+                m.join(catalog, stamp, {}, {}, TODAY)
+            for bad in (raw.replace(gid, '528'), raw.replace('data-imagedetailinfo', 'unknown'),
+                        raw.replace('info=""', 'info="https://example.com/image"')):
+                with self.assertRaises(ValueError):
+                    m.parse_catalog(bad, inventory_only=True)
+
     def test_zero_and_unknown_timezone(self):
         stamp, rows = m.parse_report(report())
         result = m.join(m.parse_catalog(card()), stamp, rows, {}, TODAY)

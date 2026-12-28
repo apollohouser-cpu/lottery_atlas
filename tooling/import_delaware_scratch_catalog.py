@@ -40,7 +40,7 @@ def parse_report(raw):
     if not result:raise ValueError('Empty report')
     return stamp,result
 
-def parse_catalog(raw):
+def parse_catalog(raw, *, inventory_only=False):
     tree=html.fromstring(raw);games={}
     # Exclude featured navigation duplicates; only the current-game grid owns eligibility.
     cards=tree.xpath('//div[contains(concat(" ",normalize-space(@class)," ")," item ")]/div[@data-toggle="modal"][@data-gamenumber]')
@@ -49,8 +49,13 @@ def parse_catalog(raw):
         if not gid or not gid.isdigit() or not name or card.getparent().get('data-gamenumber')!=gid:raise ValueError('Invalid catalog identity')
         cost=integer(card.get('data-amount',''));top=integer(card.get('data-topprize',''))
         if min(cost,top)<=0:raise ValueError('Invalid catalog prize/price')
-        detail=card.get('data-imagedetailinfo','')
-        if not detail.startswith('https://delotterywebcontent.blob.core.windows.net/delottery-site-assets/images/instant-lottery/instant-details/'):raise ValueError('Unrecognized detail source')
+        detail=card.get('data-imagedetailinfo')
+        # The December 28 grid explicitly leaves these two image fields empty.
+        # Product evidence and image capture still require a reviewed source.
+        if inventory_only and gid in {'530','532'} and detail == '':
+            detail=None
+        elif not detail or not detail.startswith('https://delotterywebcontent.blob.core.windows.net/delottery-site-assets/images/instant-lottery/instant-details/'):
+            raise ValueError('Unrecognized detail source')
         if gid in games:
             old=games[gid]
             if old['cost']!=cost or old['topPrize']!=top or old['detailImage']!=detail or name in old['names']:raise ValueError('Conflicting or duplicate catalog card')
@@ -83,6 +88,9 @@ def join(catalog,stamp,report,closeouts,today):
         if len(c['names'])>1:note+=' Shared game number across ticket designs: '+', '.join(c['names'])+'. The reported prize counts apply once to the game, not once per design.'
         if dates:note+=f' Announced end of sales: {dates["end"]}. Claims are due within one year of the announced end of sales.'
         game=dict(stateName='Delaware',id=gid,name=r['name'],cost=r['cost'],topPrize=r['topPrize'],topPrizesRemaining=r['remaining'],originalTopPrizes=r['original'],ticketDesigns=c['names'],detailImage=c['detailImage'],sourceUrl=REPORT,sourceDate=stamp.date().isoformat(),inventoryNote=note)
+        if game['detailImage'] is None:
+            del game['detailImage']
+            game['inventoryNote']+=' No detail image was listed. Only top-prize inventory is reported.'
         if dates:game.update(startDate=dates['start'].isoformat(),saleEndDate=dates['end'].isoformat())
         games.append(game)
     if not games:raise ValueError('No current matched games')
@@ -93,11 +101,13 @@ def fetch(url):return subprocess.run(['curl','-fsSL','--max-time','30','--retry'
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('output',type=Path);args=p.parse_args()
     now=datetime.now(ZoneInfo('America/New_York'));stamp,report=parse_report(fetch(REPORT))
-    catalog=join(parse_catalog(fetch(SOURCE)),stamp,report,parse_closeouts(fetch(CLOSEOUT)),now.date())
+    catalog=join(parse_catalog(fetch(SOURCE), inventory_only=True),stamp,report,parse_closeouts(fetch(CLOSEOUT)),now.date())
     if len(catalog['games'])<20:raise ValueError('Unexpectedly small current catalog')
     result=dict(source='Delaware official current Instant Games and top-prize report',updatedAt=now.isoformat(),catalogs=[catalog])
     if args.output.exists():
         old=json.loads(args.output.read_text())
+        if stamp < datetime.fromisoformat(old['catalogs'][0]['sourceTimestampLocal']):
+            raise ValueError('Top-prize report timestamp regressed')
         if old.get('catalogs')==result['catalogs']:result['updatedAt']=old['updatedAt']
     temp=args.output.with_suffix('.tmp');temp.write_text(json.dumps(result,indent=2)+'\n');temp.replace(args.output)
     print(f"Validated {len(catalog['games'])} Delaware games")
