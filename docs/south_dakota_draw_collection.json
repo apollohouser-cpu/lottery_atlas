@@ -1,6 +1,6 @@
 {
   "state": "South Dakota",
-  "retrievedAt": "2026-12-27T22:20:02.449486+00:00",
+  "retrievedAt": "2026-12-28T06:43:09.711483+00:00",
   "results": [
     {
       "game": "Powerball",
@@ -161,6 +161,26 @@
     {
       "game": "Million 4 Life",
       "variant": "Regular",
+      "drawId": "309",
+      "rawDrawTime": 1798427700000,
+      "drawDate": "2026-12-27",
+      "dateZone": "America/Chicago",
+      "primary": [
+        "6",
+        "9",
+        "18",
+        "24",
+        "57"
+      ],
+      "secondary": [
+        "4"
+      ],
+      "multiplier": null,
+      "sourceUrl": "https://lottery.sd.gov/game/millionaire-for-life/"
+    },
+    {
+      "game": "Million 4 Life",
+      "variant": "Regular",
       "drawId": "308",
       "rawDrawTime": 1798341300000,
       "drawDate": "2026-12-26",
@@ -174,26 +194,6 @@
       ],
       "secondary": [
         "4"
-      ],
-      "multiplier": null,
-      "sourceUrl": "https://lottery.sd.gov/game/millionaire-for-life/"
-    },
-    {
-      "game": "Million 4 Life",
-      "variant": "Regular",
-      "drawId": "307",
-      "rawDrawTime": 1798254900000,
-      "drawDate": "2026-12-25",
-      "dateZone": "America/Chicago",
-      "primary": [
-        "1",
-        "15",
-        "17",
-        "35",
-        "45"
-      ],
-      "secondary": [
-        "3"
       ],
       "multiplier": null,
       "sourceUrl": "https://lottery.sd.gov/game/millionaire-for-life/"
@@ -241,6 +241,27 @@
     {
       "game": "Xs and Os",
       "variant": "Regular",
+      "drawId": "16",
+      "rawDrawTime": 1798424100000,
+      "drawDate": "2026-12-27",
+      "dateZone": "America/Chicago",
+      "primary": [
+        "1",
+        "2",
+        "13",
+        "16",
+        "20",
+        "23",
+        "30",
+        "32"
+      ],
+      "secondary": [],
+      "multiplier": null,
+      "sourceUrl": "https://lottery.sd.gov/game/xs-and-os/"
+    },
+    {
+      "game": "Xs and Os",
+      "variant": "Regular",
       "drawId": "15",
       "rawDrawTime": 1797819300000,
       "drawDate": "2026-12-20",
@@ -253,27 +274,6 @@
         "14",
         "19",
         "30",
-        "32"
-      ],
-      "secondary": [],
-      "multiplier": null,
-      "sourceUrl": "https://lottery.sd.gov/game/xs-and-os/"
-    },
-    {
-      "game": "Xs and Os",
-      "variant": "Regular",
-      "drawId": "14",
-      "rawDrawTime": 1797214500000,
-      "drawDate": "2026-12-13",
-      "dateZone": "America/Chicago",
-      "primary": [
-        "8",
-        "13",
-        "14",
-        "15",
-        "18",
-        "25",
-        "27",
         "32"
       ],
       "secondary": [],
@@ -721,6 +721,89 @@
       ]
     },
     {
+      "drawId": "309",
+      "drawDate": "2026-12-27",
+      "game": "Million 4 Life",
+      "variant": "Regular",
+      "sourceUrl": "https://lottery.sd.gov/winners/winning-numbers/",
+      "countUnit": "SD Winners (official source label; not unique people or paid claims)",
+      "optionLabel": null,
+      "tiers": [
+        {
+          "sourceTierId": "1",
+          "match": "5/5+MB",
+          "sdWinners": 0,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": null,
+          "prizeLabel": "$1M/YEAR FOR LIFE"
+        },
+        {
+          "sourceTierId": "2",
+          "match": "5/5",
+          "sdWinners": 0,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": null,
+          "prizeLabel": "$100K/YEAR FOR LIFE"
+        },
+        {
+          "sourceTierId": "3",
+          "match": "4/5+MB",
+          "sdWinners": 0,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": 7500,
+          "prizeLabel": null
+        },
+        {
+          "sourceTierId": "4",
+          "match": "4/5",
+          "sdWinners": 0,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": 500,
+          "prizeLabel": null
+        },
+        {
+          "sourceTierId": "5",
+          "match": "3/5+MB",
+          "sdWinners": 3,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": 250,
+          "prizeLabel": null
+        },
+        {
+          "sourceTierId": "6",
+          "match": "3/5",
+          "sdWinners": 7,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": 50,
+          "prizeLabel": null
+        },
+        {
+          "sourceTierId": "7",
+          "match": "2/5+MB",
+          "sdWinners": 15,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": 25,
+          "prizeLabel": null
+        },
+        {
+          "sourceTierId": "8",
+          "match": "2/5",
+          "sdWinners": 74,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": 8,
+          "prizeLabel": null
+        },
+        {
+          "sourceTierId": "9",
+          "match": "1/5+MB",
+          "sdWinners": 117,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": 8,
+          "prizeLabel": null
+        }
+      ]
+    },
+    {
       "drawId": "308",
       "drawDate": "2026-12-26",
       "game": "Million 4 Life",
@@ -797,89 +880,6 @@
           "sourceTierId": "9",
           "match": "1/5+MB",
           "sdWinners": 134,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": 8,
-          "prizeLabel": null
-        }
-      ]
-    },
-    {
-      "drawId": "307",
-      "drawDate": "2026-12-25",
-      "game": "Million 4 Life",
-      "variant": "Regular",
-      "sourceUrl": "https://lottery.sd.gov/winners/winning-numbers/",
-      "countUnit": "SD Winners (official source label; not unique people or paid claims)",
-      "optionLabel": null,
-      "tiers": [
-        {
-          "sourceTierId": "1",
-          "match": "5/5+MB",
-          "sdWinners": 0,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": null,
-          "prizeLabel": "$1M/YEAR FOR LIFE"
-        },
-        {
-          "sourceTierId": "2",
-          "match": "5/5",
-          "sdWinners": 0,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": null,
-          "prizeLabel": "$100K/YEAR FOR LIFE"
-        },
-        {
-          "sourceTierId": "3",
-          "match": "4/5+MB",
-          "sdWinners": 0,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": 7500,
-          "prizeLabel": null
-        },
-        {
-          "sourceTierId": "4",
-          "match": "4/5",
-          "sdWinners": 0,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": 500,
-          "prizeLabel": null
-        },
-        {
-          "sourceTierId": "5",
-          "match": "3/5+MB",
-          "sdWinners": 0,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": 250,
-          "prizeLabel": null
-        },
-        {
-          "sourceTierId": "6",
-          "match": "3/5",
-          "sdWinners": 1,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": 50,
-          "prizeLabel": null
-        },
-        {
-          "sourceTierId": "7",
-          "match": "2/5+MB",
-          "sdWinners": 16,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": 25,
-          "prizeLabel": null
-        },
-        {
-          "sourceTierId": "8",
-          "match": "2/5",
-          "sdWinners": 59,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": 8,
-          "prizeLabel": null
-        },
-        {
-          "sourceTierId": "9",
-          "match": "1/5+MB",
-          "sdWinners": 79,
           "sdOptionWinners": null,
           "prizeAmountDollars": 8,
           "prizeLabel": null
@@ -1053,6 +1053,57 @@
       ]
     },
     {
+      "drawId": "16",
+      "drawDate": "2026-12-27",
+      "game": "Xs and Os",
+      "variant": "Regular",
+      "sourceUrl": "https://lottery.sd.gov/winners/winning-numbers/",
+      "countUnit": "SD Winners (official source label; not unique people or paid claims)",
+      "optionLabel": null,
+      "tiers": [
+        {
+          "sourceTierId": "1",
+          "match": "8/8",
+          "sdWinners": 0,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": null,
+          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
+        },
+        {
+          "sourceTierId": "2",
+          "match": "7/8",
+          "sdWinners": 0,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": null,
+          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
+        },
+        {
+          "sourceTierId": "3",
+          "match": "6/8",
+          "sdWinners": 1,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": null,
+          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
+        },
+        {
+          "sourceTierId": "4",
+          "match": "5/8",
+          "sdWinners": 25,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": null,
+          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
+        },
+        {
+          "sourceTierId": "5",
+          "match": "4/8",
+          "sdWinners": 132,
+          "sdOptionWinners": null,
+          "prizeAmountDollars": null,
+          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
+        }
+      ]
+    },
+    {
       "drawId": "15",
       "drawDate": "2026-12-20",
       "game": "Xs and Os",
@@ -1097,57 +1148,6 @@
           "sourceTierId": "5",
           "match": "4/8",
           "sdWinners": 158,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": null,
-          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
-        }
-      ]
-    },
-    {
-      "drawId": "14",
-      "drawDate": "2026-12-13",
-      "game": "Xs and Os",
-      "variant": "Regular",
-      "sourceUrl": "https://lottery.sd.gov/winners/winning-numbers/",
-      "countUnit": "SD Winners (official source label; not unique people or paid claims)",
-      "optionLabel": null,
-      "tiers": [
-        {
-          "sourceTierId": "1",
-          "match": "8/8",
-          "sdWinners": 0,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": null,
-          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
-        },
-        {
-          "sourceTierId": "2",
-          "match": "7/8",
-          "sdWinners": 0,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": null,
-          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
-        },
-        {
-          "sourceTierId": "3",
-          "match": "6/8",
-          "sdWinners": 1,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": null,
-          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
-        },
-        {
-          "sourceTierId": "4",
-          "match": "5/8",
-          "sdWinners": 31,
-          "sdOptionWinners": null,
-          "prizeAmountDollars": null,
-          "prizeLabel": "See literal prize schedule; official results omit prize amounts"
-        },
-        {
-          "sourceTierId": "5",
-          "match": "4/8",
-          "sdWinners": 167,
           "sdOptionWinners": null,
           "prizeAmountDollars": null,
           "prizeLabel": "See literal prize schedule; official results omit prize amounts"
