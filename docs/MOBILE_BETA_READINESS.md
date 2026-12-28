@@ -1742,3 +1742,16 @@ The signed Lottery Atlas replacement matched all 109 checked JSON assets at
 Carolina drawings across seven game sessions through December 26. Powerball
 runs through December 26 and Mega Millions through December 25. Neither
 replacement has been installed. Connecticut physical checks remain open.
+
+## December 28 UTC — signed builds awaiting installation
+
+Both replacement builds passed local signature verification. Lottery Atlas
+matched all 109 checked JSON assets at 9102b77. The feed preserved the prior
+Ohio and Missouri files after the Ohio winner import failed and Missouri
+Cash Pop reports failed date or session validation.
+
+Draw Atlas matched f792948 with 2,368 South Carolina drawings. December 27
+added four evening results. Sunday had no scheduled midday draws. Powerball
+runs through December 26 and Mega Millions through December 25. All 14 Python
+tests and 10 Flutter tests passed. Installation, Connecticut physical checks
+and native cache verification remain pending.
