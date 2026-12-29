@@ -145,3 +145,14 @@ The invitation arrived separately. A reply confirmed receipt of the invitation
 only, and the original thread shows it in Sent. Access to the shared folder,
 file retrieval and private content review remain pending. No records have been
 integrated from this notice. The agency provided no revised deadline or fee.
+
+## December 28 — closure notice and outstanding Box access
+
+Washington said it was closing the request and asked whether all documents
+had arrived. This supersedes the January 18 response estimate. The reply
+explained that full receipt remains unverified and asked whether Box access
+continues after closure and when it expires. The original thread confirms
+the reply in Sent. No new records or paid work were requested.
+
+The notice supplied no expiration date or promised follow-up. Folder access,
+file retrieval and private review remain pending. No records were integrated.
