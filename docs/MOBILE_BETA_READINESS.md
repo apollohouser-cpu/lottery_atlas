@@ -1794,3 +1794,11 @@ and device eligibility matched their embedded profiles. The device error
 does not distinguish signing, entitlement and profile verification issues.
 Await direct launch observations before treating either app as usable.
 No physical testing or Connecticut acceptance is recorded by this install.
+
+## December 29 — The Lottery Draw Atlas name correction
+
+The owner confirmed the name The Lottery Draw Atlas. The renamed release
+installed in place, the iPhone inventory showed the correct name, and the
+device launch command succeeded. The earlier launch denial for the Draw app
+is resolved at the command line. Physical observations are still pending.
+The separate Lottery Atlas app was unchanged during the rename.
