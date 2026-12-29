@@ -1755,3 +1755,14 @@ added four evening results. Sunday had no scheduled midday draws. Powerball
 runs through December 26 and Mega Millions through December 25. All 14 Python
 tests and 10 Flutter tests passed. Installation, Connecticut physical checks
 and native cache verification remain pending.
+
+## December 29 UTC — replacement build verification
+
+Both local signatures verified. All 109 checked Lottery Atlas JSON assets
+matched ed7ce4e. The Draw Atlas catalog matched 029cdc7, including 2,375
+South Carolina drawings through December 28, Powerball through December 28
+and Mega Millions through December 25. Both prepared profiles expire
+January 1 at 00:03 UTC (December 31 at 7:03 PM Eastern).
+
+Neither replacement is installed. Connecticut still needs physical testing
+and native cache verification. No broader mobile gate has closed.
