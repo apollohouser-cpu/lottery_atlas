@@ -1802,3 +1802,15 @@ installed in place, the iPhone inventory showed the correct name, and the
 device launch command succeeded. The earlier launch denial for the Draw app
 is resolved at the command line. Physical observations are still pending.
 The separate Lottery Atlas app was unchanged during the rename.
+
+## December 29 — first South Carolina midday feed recovery
+
+The 18:09 UTC scheduled run saw only December 28 midday results and retained
+the prior history. At 18:34 UTC a separate check of the official game pages
+verified all three new sessions. Commit 1fce7a3 added only those results.
+The app's download function returned the reviewed 2,636-row feed during the
+Flutter test. The test started with the unchanged bundle, rejected an empty
+response, and recovered the new drawings and citations from mock preferences.
+A separate HTTP cache still returned the prior revision during propagation.
+This verifies app delivery in a test. Automatic publication of a new result
+and physical iPhone retention still require confirmation.
