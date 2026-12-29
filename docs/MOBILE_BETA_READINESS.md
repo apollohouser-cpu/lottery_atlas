@@ -1783,3 +1783,14 @@ A scheduled publication of a new drawing and an offline restart on the
 physical phone still need verification. The Draw app now has Home State and
 System, Light, Dark and Auto appearance settings to check on device. Both
 installs and Connecticut acceptance remain pending.
+
+## December 29 UTC — in-place updates installed, launch blocked
+
+Both apps appeared in the device inventory before and after installation.
+The Draw Lottery Atlas and Lottery Atlas installed in place. The device
+denied both launch requests with a security error on retry. Local signature
+checks passed, and both signing certificates, app identifiers, team identifiers
+and device eligibility matched their embedded profiles. The device error
+does not distinguish signing, entitlement and profile verification issues.
+Await direct launch observations before treating either app as usable.
+No physical testing or Connecticut acceptance is recorded by this install.
