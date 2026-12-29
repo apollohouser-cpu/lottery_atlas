@@ -1766,3 +1766,20 @@ January 1 at 00:03 UTC (December 31 at 7:03 PM Eastern).
 
 Neither replacement is installed. Connecticut still needs physical testing
 and native cache verification. No broader mobile gate has closed.
+
+## December 29 UTC — The Draw Lottery Atlas update
+
+The prepared Draw app now bundles the catalog from ba097f0, superseding
+029cdc7 above. The signed build's catalog matches the reviewed asset. The
+nine maintained histories include 2,375 South Carolina, 155 Powerball and
+103 Mega Millions results from January 1 through the December 28 reporting
+window. Mega Millions last drew December 25. Other state snapshots remain
+outside the automatic update scope.
+
+The hosted feed matched the seed. A Flutter test restored the last draw of
+each series from the hosted bytes, rejected an empty response and reloaded
+the saved results from mock preferences. The initial push workflow passed.
+A scheduled publication of a new drawing and an offline restart on the
+physical phone still need verification. The Draw app now has Home State and
+System, Light, Dark and Auto appearance settings to check on device. Both
+installs and Connecticut acceptance remain pending.
