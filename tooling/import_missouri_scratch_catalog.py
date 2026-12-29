@@ -38,7 +38,7 @@ def build_catalog(fetcher=fetch):
         games = list(pool.map(load,listing))
     return dict(stateCode='MO',sourceUrl=SOURCE,sourceDate=None,
                 updateCadence='Official pages state daily updates; no distinct source verification date supplied.',
-                coverage='Listed Missouri Scratchers estimated unclaimed inventory; includes listed ended games. Advertised prizes remain literal, not verified cash options. No claims, retailer stock or statewide completeness assertion.',
+                coverage='Estimated unclaimed Missouri Scratchers inventory includes ended games with published tiers. Expired games without inventory are excluded. Advertised prizes remain literal, not verified cash options. No claims, retailer stock or statewide completeness assertion.',
                 games=sorted(games,key=lambda g:int(g['id'])))
 
 

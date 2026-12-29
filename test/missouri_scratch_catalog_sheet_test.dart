@@ -57,9 +57,11 @@ void main() {
     await tester.enterText(find.byType(TextField), 'no such game xyz');
     await tester.pumpAndSettle();
     expect(find.text('No matching games.'), findsOneWidget);
-    await tester.enterText(find.byType(TextField), '359');
+    final games = data['games'] as List;
+    final game = games.firstWhere((g) => g['ticketPrice'] != 1);
+    await tester.enterText(find.byType(TextField), game['id'] as String);
     await tester.pumpAndSettle();
-    expect(find.textContaining('1 of 73'), findsOneWidget);
+    expect(find.textContaining('1 of ${games.length}'), findsOneWidget);
     await tester.tap(find.byType(DropdownButton<int>));
     await tester.pumpAndSettle();
     await tester.tap(find.text(r'Ticket price: $1').last);

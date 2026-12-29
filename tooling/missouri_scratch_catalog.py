@@ -3,6 +3,7 @@
 This module does not publish app data or infer cash options, claim dates, or stock.
 """
 from datetime import datetime
+from zoneinfo import ZoneInfo
 import re
 from lxml import html
 
@@ -33,18 +34,23 @@ def source_date(value):
         raise ValueError('Invalid source date') from error
 
 
-def parse_listing(raw):
+def parse_listing(raw, *, today=None):
+    today = today or datetime.now(ZoneInfo('America/Chicago')).date()
     tree = html.fromstring(raw)
     grid = one(tree.xpath('//div[contains(concat(" ",normalize-space(@class)," ")," scratchers-list_big-list ")]'), 'main game grid')
     cards = grid.xpath('./div[@class="scratchers-list__item"]')
     if not cards:
         raise ValueError('Empty game grid')
     games = []
+    seen = set()
     for card in cards:
         gid = plain(one(card.xpath('.//div[@class="scratchers-list__num"]'), 'game ID'))
         if not re.fullmatch(r'#\s*[1-9]\d*', gid):
             raise ValueError('Invalid game ID')
         gid = gid.replace('#', '').strip()
+        if gid in seen:
+            raise ValueError('Duplicate main-grid game')
+        seen.add(gid)
         name = plain(one(card.xpath('.//div[@class="scratchers-list__title"]'), 'game name'))
         fields = {}
         for f in card.xpath('.//div[@class="scratchers-list__feature"]'):
@@ -53,19 +59,28 @@ def parse_listing(raw):
                 raise ValueError('Duplicate listing field')
             fields[key] = plain(one(f.xpath('./div[@class="scratchers-list__value"]'), 'field value'))
         required = {'Start Date:', 'End Date:', 'Ticket Price:', 'Top Prize:', 'Total Won:', 'Total Unclaimed:'}
-        if set(fields) != required or not name:
+        expired = card.xpath('.//*[@class="tag tag_red" and normalize-space(.)="Expired"]')
+        expected = required - {'Total Won:', 'Total Unclaimed:'} if expired else required
+        if set(fields) != expected or not name:
             raise ValueError('Changed listing fields')
         start, end = source_date(fields['Start Date:']), source_date(fields['End Date:'])
         price, top = integer(fields['Ticket Price:'], True), integer(fields['Top Prize:'], True)
         if not start or (end and end < start) or not price or not top:
             raise ValueError('Invalid listing dates or amounts')
         rows = [[plain(n) for n in r.xpath('./td')] for r in card.xpath('.//tbody/tr')]
+        if expired:
+            stamp = plain(one(card.xpath('.//*[@class="scratchers-list__expire"]'), 'expiry date'))
+            match = re.fullmatch(r'Expired (.+)', stamp)
+            expiry = source_date(match[1]) if match else None
+            if len(expired) != 1 or rows or not end or not expiry or not end <= expiry <= today.isoformat():
+                raise ValueError('Invalid expired game')
+            continue
         if not rows or any(len(r) != 3 for r in rows):
             raise ValueError('Invalid listed top tiers')
         games.append(dict(id=gid, name=name, fields=fields, startDate=start, endDate=end,
                           ticketPrice=price, advertisedTopPrize=fields['Top Prize:'], listedTiers=rows))
-    if len({g['id'] for g in games}) != len(games):
-        raise ValueError('Duplicate main-grid game')
+    if not games:
+        raise ValueError('No inventory-bearing games')
     return games
 
 

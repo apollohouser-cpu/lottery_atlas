@@ -862,3 +862,18 @@ retry returned Matinee for both Early Bird and Late Morning on December 26
 with either query parameter order. No rows were relabeled. The December 27
 refresh passed the session checks and published all five sessions for both
 December 25 and 26. The live reports matched the reviewed files at 6a89e8c.
+
+## December 29 UTC — expired listings blocked the state refresh
+
+The scheduled run retained all three files when the Scratchers grid omitted
+inventory for eight games labeled Expired December 28. The retry excluded
+only 421, 497, 506, 509, 511, 518, 521 and 543. All eight had July 1 end
+dates. The parser requires the expired tag, a consistent expiration date
+and no inventory rows for this layout. Other incomplete cards still fail.
+The existing catalog size and identity checks remain in force.
+
+The independent retry verified 72 inventory-bearing games, Show Me Cash
+totals through December 28 and 28 draw reports. All five Cash Pop sessions
+for December 27 and 28 matched the earlier private capture. No inventory
+verification date was inferred. All 27 focused Python and 16 Flutter tests
+passed. The scheduled report retains the outcome of the last automated run.

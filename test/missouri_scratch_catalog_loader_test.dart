@@ -15,7 +15,7 @@ void main() {
         fetchRemote: () async => throw Exception('offline'),
         readBundle: () async => raw,
       ).load();
-      expect((d['games'] as List).length, 73);
+      expect(d['games'], jsonDecode(raw)['games']);
       expect(d['sourceDate'], isNull);
       expect(d['games'][0]['advertisedTopPrize'], r'$2,000,000');
       expect(d['games'][0]['endDate'], '2026-08-06');
