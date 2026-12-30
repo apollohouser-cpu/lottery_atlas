@@ -877,3 +877,10 @@ totals through December 28 and 28 draw reports. All five Cash Pop sessions
 for December 27 and 28 matched the earlier private capture. No inventory
 verification date was inferred. All 27 focused Python and 16 Flutter tests
 passed. The scheduled report retains the outcome of the last automated run.
+
+## December 30, 2026 — Early Bird link returned Late Morning
+
+The December 30 Cash Pop Early Bird report printed Late Morning with either
+query parameter order. The isolated retry reproduced the mismatch. All three
+published files retained their prior bytes and source dates, including the
+Scratch catalog whose independent candidate differed. No report was relabeled.

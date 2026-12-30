@@ -142,3 +142,10 @@ The replacement refresh published the December 21 inventory. Game 805
 again lists separate $50,000 and $50 tiers, each once. The original
 validation passed without assigning a value to either ambiguous December
 20 row. The live combined catalog matched the published file.
+
+## December 30, 2026 — duplicate tier returned
+
+The December 29 inventory for game 805 lists two $50 tiers with different
+starting and remaining counts. The isolated check reproduced the duplicate.
+The published Maryland catalog retains the December 28 inventory unchanged.
+Neither ambiguous row was relabeled or combined.
