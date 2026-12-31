@@ -892,3 +892,10 @@ Early Bird and Late Morning have separate source links and prize tables.
 Each session's tier counts and payouts reconcile with its reported totals.
 The live report matched the published file byte for byte. These counts
 represent prizes and cannot establish distinct tickets or claim dates.
+
+## December 31, 2026 — new Cash Pop session mismatch
+
+The December 31 Early Bird link returned a Late Morning heading. An
+isolated retry reproduced the session validation failure. Publication
+c10c33f preserved all three Missouri files, including the previously
+verified December 30 reports. No report was relabeled.

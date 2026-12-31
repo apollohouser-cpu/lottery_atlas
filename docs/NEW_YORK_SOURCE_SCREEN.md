@@ -138,3 +138,10 @@ Do not count rows as verified distinct tickets, deduplicate identical rows, or
 infer historical selling addresses from current locations. Update/correction
 information remains unstated. No new public claim layer was published. The
 reply had not been reconciled in this source document before this audit.
+
+## December 31, 2026 — draw report refresh
+
+The scheduled draw report step failed and publication c10c33f preserved
+all four New York files. An isolated retry validated 45 reports, including
+the December 31 Take 5 midday drawing. The retry did not establish the
+original cause or replace the published files.
