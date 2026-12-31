@@ -884,3 +884,11 @@ The December 30 Cash Pop Early Bird report printed Late Morning with either
 query parameter order. The isolated retry reproduced the mismatch. All three
 published files retained their prior bytes and source dates, including the
 Scratch catalog whose independent candidate differed. No report was relabeled.
+
+## December 31, 2026 — Cash Pop refresh recovered
+
+The scheduled refresh published all five December 30 sessions in ff88968.
+Early Bird and Late Morning have separate source links and prize tables.
+Each session's tier counts and payouts reconcile with its reported totals.
+The live report matched the published file byte for byte. These counts
+represent prizes and cannot establish distinct tickets or claim dates.
