@@ -1814,3 +1814,13 @@ response, and recovered the new drawings and citations from mock preferences.
 A separate HTTP cache still returned the prior revision during propagation.
 This verifies app delivery in a test. Automatic publication of a new result
 and physical iPhone retention still require confirmation.
+
+## January 1, 2027 — automatic publication across the year boundary
+
+The [scheduled Draw history run](https://github.com/apollohouser-cpu/lottery_atlas/actions/runs/53179698414)
+published South Carolina's January 1 midday Pick 3, Pick 4 and Cash Pop
+results in ac75f8f9. All 2,656 prior rows remained identical, including
+bonus pools and citations. The hosted file matched the 2,659-row revision.
+The live Flutter delivery test passed with a rejected response and recovery
+from mock preferences. This confirms automatic publication for these three
+sessions. Physical iPhone offline retention remains open.
