@@ -41,3 +41,19 @@ export function validateReportContinuity(reports, oldReports = []) {
   }
   for (const p of oldReports) if (!seen.has(key(p))) throw Error('Missing retained report session');
 }
+
+// The first partial day in January can be the only day in the year menu.
+export function priorYearIndex(index, links, base) {
+  if (!links.length || links.some(r => r.drawDate !== links[0].drawDate) ||
+      new Set(links.map(r => r.sourceUrl)).size >= 4 ||
+      !/^\d{4}-01-0[1-3]$/.test(links[0].drawDate)) return null;
+  const previous = Number(links[0].drawDate.slice(0, 4)) - 1;
+  const options = [...index.matchAll(/<option\s+value="([^"]+)"\s*>\s*(\d{4})\s*<\/option>/gi)]
+    .filter(m => Number(m[2]) === previous);
+  if (options.length !== 1) throw Error('Missing or ambiguous prior year index');
+  const url = new URL(options[0][1], base);
+  if (!url.href.startsWith(base) || !/^index\.html_-?\d+\.html$/.test(url.href.slice(base.length))) {
+    throw Error('Unexpected prior year index URL');
+  }
+  return url.href;
+}

@@ -905,3 +905,9 @@ verified December 30 reports. No report was relabeled.
 Publication 854ef0fb includes all five December 31 Cash Pop sessions.
 The prize counts and payouts reconcile with the tiers for each session.
 The hosted report matched the published file byte for byte.
+
+## January 1, 2027 — Early Bird mismatch recurred
+
+Publication 003526ef retained all three files. An isolated check found
+the January 1 Early Bird and Late Morning links both printed Late Morning.
+The session check rejected the mismatch and preserved December 31 data.

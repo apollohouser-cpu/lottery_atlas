@@ -422,3 +422,9 @@ Device refresh and visual confirmation are not inferred from publication.
 The scheduled draw tier step failed. Publication 854ef0fb retained the
 four Kentucky files unchanged. A separate private retry validated ten
 statewide tables. The original failure cause remains unconfirmed.
+
+## January 1, 2027 — scheduled recovery
+
+Publication 003526ef refreshed Kentucky successfully. The hosted ten
+draw tables matched the published file byte for byte and included two
+January 1 reports.

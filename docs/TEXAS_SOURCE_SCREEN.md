@@ -333,3 +333,12 @@ or malformed archives. Two focused tests and8,849-record idempotence checks pass
 public publisher validates36,128 records. No new phone install is necessary for
 the remote-feed restoration; device receipt/visual verification is not inferred.
 This fixes a named accepted-scope defect. Delaware remains sole active/unaccepted.
+
+## January 1, 2027 — All or Nothing year boundary
+
+Publication 003526ef retained all five Texas outputs. The new year index
+had only two January 1 sessions and no complete day. The importer now
+consults the same game's linked prior year archive when the first January
+day is partial. The isolated retry validated nine statewide tables and
+reproduced the published file byte for byte, including all four December 31
+sessions. Scheduled recovery remains to be verified.
