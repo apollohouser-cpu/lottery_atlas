@@ -899,3 +899,9 @@ The December 31 Early Bird link returned a Late Morning heading. An
 isolated retry reproduced the session validation failure. Publication
 c10c33f preserved all three Missouri files, including the previously
 verified December 30 reports. No report was relabeled.
+
+## January 1, 2027 — December 31 reports recovered
+
+Publication 854ef0fb includes all five December 31 Cash Pop sessions.
+The prize counts and payouts reconcile with the tiers for each session.
+The hosted report matched the published file byte for byte.

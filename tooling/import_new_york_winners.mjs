@@ -6,6 +6,7 @@
  * directory; online, unmatched, and ambiguous records are excluded.
  */
 import {readFile, writeFile} from 'node:fs/promises';
+import {checkPressArchive, latestActivityYear} from './new_york_activity_years.mjs';
 import {newYorkReleaseDate} from './new_york_release_date.mjs';
 
 const winnersApiUrl =
@@ -391,26 +392,25 @@ if (!outputPath || !retailerDirectoryPath || !scratchCatalogPath) {
     const duplicateLinesExcluded = activities.length - uniqueActivities.length;
     activities.splice(0, activities.length, ...uniqueActivities);
     activities.sort((left, right) => left.id.localeCompare(right.id));
-    const currentYear = new Date().getUTCFullYear();
-    const years = Array.from(
-      {length: currentYear - 2024 + 1},
-      (_, index) => 2024 + index,
+    const previous = await readFile(outputPath, 'utf8').catch(error => {
+      if (error.code !== 'ENOENT') throw error;
+      return null;
+    });
+    const prior = previous === null ? null : JSON.parse(previous);
+    const lastYear = latestActivityYear(
+      activities, prior?.updatedAt,
     );
-    const activityYears = new Set(
-      activities.map((activity) => new Date(activity.drawDate).getUTCFullYear()),
-    );
+    checkPressArchive(prior?.activities ?? [], pressEntries);
     const scratchCount = activities.filter(
       (activity) => activity.game === 'scratch-off',
     ).length;
     const drawCount = activities.length - scratchCount;
     if (
-      activities.length < 300 || scratchCount < 40 || drawCount < 200 ||
-      !years.every((year) => activityYears.has(year))
+      activities.length < 300 || scratchCount < 40 || drawCount < 200
     ) {
       throw new Error(
         `Insufficient verified activity: ${activities.length} total, ` +
-        `${scratchCount} Scratch-Off, ${drawCount} draw, years ` +
-        `${[...activityYears].sort().join(', ')}`,
+        `${scratchCount} Scratch-Off, ${drawCount} draw`,
       );
     }
     const latest = activities.map((activity) => activity.drawDate).sort().at(-1);
@@ -425,7 +425,7 @@ if (!outputPath || !retailerDirectoryPath || !scratchCatalogPath) {
       sourceLastUpdated,
       coverage:
         `${activities.length} exact retailer-level winner records from 2024 through ` +
-        `${currentYear}: ${scratchCount} physical Scratch-Off claims and ${drawCount} ` +
+        `${lastYear}: ${scratchCount} physical Scratch-Off claims and ${drawCount} ` +
         'draw-game winning-ticket releases. Every point matched one exact active ' +
         'official retailer address and precise coordinate. ' +
         `${onlineExcluded} online-only claims, ${unmatchedExcluded} unmatched addresses, ` +

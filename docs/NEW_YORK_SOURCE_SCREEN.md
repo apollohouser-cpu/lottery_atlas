@@ -145,3 +145,17 @@ The scheduled draw report step failed and publication c10c33f preserved
 all four New York files. An isolated retry validated 45 reports, including
 the December 31 Take 5 midday drawing. The retry did not establish the
 original cause or replace the published files.
+
+## January 1, 2027 — winner archive retention
+
+The scheduled winner step failed. An isolated retry required 2027 activity
+before any qualifying 2027 record appeared. The importer now reports the
+latest verified year, checks every year from 2024 through that year and
+rejects a regression in the latest activity date.
+
+A private candidate omitted 35 prior points despite a net gain of two.
+A subsequent archive check found 24 previously cited press releases absent
+from the returned pages. This does not establish withdrawal. The importer
+now stops before writing if prior press releases are missing. The retry
+preserved the published file byte for byte. No candidate was published.
+All 42 focused New York tests passed.

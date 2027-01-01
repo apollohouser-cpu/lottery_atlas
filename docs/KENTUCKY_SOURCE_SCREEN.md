@@ -416,3 +416,9 @@ validates 35,974 total records. This repairs a named defect in accepted scope;
 it does not establish complete historical claims or activate a second state.
 The normal remote feed can deliver the restoration without a phone install.
 Device refresh and visual confirmation are not inferred from publication.
+
+## January 1, 2027 — draw tier refresh
+
+The scheduled draw tier step failed. Publication 854ef0fb retained the
+four Kentucky files unchanged. A separate private retry validated ten
+statewide tables. The original failure cause remains unconfirmed.
