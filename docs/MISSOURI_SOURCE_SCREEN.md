@@ -911,3 +911,10 @@ The hosted report matched the published file byte for byte.
 Publication 003526ef retained all three files. An isolated check found
 the January 1 Early Bird and Late Morning links both printed Late Morning.
 The session check rejected the mismatch and preserved December 31 data.
+
+## January 2 UTC — scheduled recovery
+
+Publication 3709bd3d passed the session checks for all five January 1
+Cash Pop reports, including Early Bird. The hosted report file matched
+the publication byte for byte. Prize counts remain separate from distinct
+ticket counts.

@@ -342,3 +342,10 @@ consults the same game's linked prior year archive when the first January
 day is partial. The isolated retry validated nine statewide tables and
 reproduced the published file byte for byte, including all four December 31
 sessions. Scheduled recovery remains to be verified.
+
+## January 2 UTC — scheduled recovery
+
+Publication 3709bd3d refreshed Texas successfully. The hosted tier file
+matched the publication byte for byte and included all four January 1
+All or Nothing sessions. The separate winner activity file retained every
+prior activity ID and added 102. Existing location exclusions still apply.
